@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for CODE_OF_CONDUCT.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write CODE_OF_CONDUCT.md
+/code-of-conduct:
+  en: 07781acc828cdc8d
+  zh: 7578c615cc9db219
+/code-of-conduct/our-pledge:
+  en: 66e4c1da1b819cb7
+  zh: fe0d265b28650bf9
+/code-of-conduct/our-standards:
+  en: 9cbe8220db6675fb
+  zh: 5c1dc3c9d373624b
+/code-of-conduct/enforcement-responsibilities:
+  en: 570b0b7f58f97e29
+  zh: b2add41c37177e3d
+/code-of-conduct/scope:
+  en: 18bfc72d1c7ceeed
+  zh: b4cb7682c24b3d7c
+/code-of-conduct/enforcement:
+  en: da3b439395247361
+  zh: 0e150deb59ceefcf
+/code-of-conduct/attribution:
+  en: 20b4dec1e70a3804
+  zh: 265a2dcce17ea708

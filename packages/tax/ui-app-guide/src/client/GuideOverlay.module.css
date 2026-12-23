@@ -1,0 +1,175 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.highlight {
+  position: absolute;
+  border-radius: 8px;
+  /* Spotlight scrim: lighter dim over the day palette, deep dim by night. */
+  box-shadow: 0 0 0 9999px light-dark(rgba(15, 18, 25, 0.35), rgba(0, 0, 0, 0.5));
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 10000;
+  box-sizing: border-box;
+  background: var(--dsw-alias-bg-layer-1, #ffffff);
+  border-radius: var(--dsw-radius-lg, 12px);
+  padding: 20px;
+  width: 320px;
+  max-width: 90vw;
+  /* Never exceed the viewport: on short windows the copy scrolls instead
+     of pushing the actions row off-screen. */
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  box-shadow: var(--dsw-shadow-lv2, 0 8px 24px rgba(0, 0, 0, 0.15));
+  border: 1px solid var(--dsw-alias-border-l2, #e5e7eb);
+  animation: tooltipFadeIn 0.2s ease-out;
+  color: var(--dsw-alias-label-primary, #111827);
+  pointer-events: auto;
+}
+
+/* Scrollbar in the overlay's own palette, only visible when copy overflows. */
+.tooltip::-webkit-scrollbar {
+  width: 8px;
+}
+
+.tooltip::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tooltip::-webkit-scrollbar-thumb {
+  background: var(--dsw-alias-border-l2, #e5e7eb);
+  border-radius: 999px;
+}
+
+.tooltip::-webkit-scrollbar-thumb:hover {
+  background: var(--dsw-alias-label-tertiary, #6b7280);
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tooltipHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.stepIndicator {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--dsw-alias-bg-layer-2, #f3f4f6);
+  color: var(--dsw-alias-label-tertiary, #6b7280);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.closeButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: none;
+  color: var(--dsw-alias-label-tertiary, #6b7280);
+  cursor: pointer;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1;
+  border-radius: var(--dsw-radius-sm, 6px);
+  transition: background 0.15s, color 0.15s;
+}
+
+.closeButton:hover {
+  background: var(--dsw-alias-interactive-bg-hover, var(--dsw-alias-bg-layer-2, #f3f4f6));
+  color: var(--dsw-alias-label-primary, #111827);
+}
+
+.tooltipTitle {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dsw-alias-label-primary, #111827);
+  line-height: 1.4;
+}
+
+.tooltipDescription {
+  margin: 0 0 20px 0;
+  font-size: 14px;
+  color: var(--dsw-alias-label-secondary, #4b5563);
+  line-height: 1.6;
+}
+
+.tooltipActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.skipButton {
+  height: 32px;
+  padding: 0 10px;
+  background: transparent;
+  border: none;
+  border-radius: var(--dsw-radius-md, 8px);
+  color: var(--dsw-alias-label-tertiary, #6b7280);
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.skipButton:hover {
+  background: var(--dsw-alias-interactive-bg-hover, var(--dsw-alias-bg-layer-2, #f3f4f6));
+  color: var(--dsw-alias-label-primary, #111827);
+}
+
+.nextButton {
+  height: 32px;
+  padding: 0 16px;
+  background: var(--dsw-alias-button-primary-fill, var(--dsw-alias-state-business-primary, #2563eb));
+  border: none;
+  border-radius: var(--dsw-radius-md, 8px);
+  color: var(--dsw-alias-label-primary-foreground, #ffffff);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.nextButton:hover {
+  background: var(--dsw-alias-button-primary-hover, var(--dsw-alias-state-business-primary, #2563eb));
+  opacity: 0.95;
+}
+
+.skipButton:focus-visible,
+.nextButton:focus-visible,
+.closeButton:focus-visible {
+  outline: var(--dsw-focus-ring-width, 2px) solid
+    var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary, #2563eb));
+  outline-offset: 2px;
+}

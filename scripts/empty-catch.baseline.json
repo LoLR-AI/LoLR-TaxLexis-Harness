@@ -1,0 +1,32 @@
+{
+  "packages/tax/local-model-center/src/client/pages/HardwarePanel.tsx": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 1,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 1
+  },
+  "packages/tax/local-model-center/src/client/pages/ModelsPanel.tsx": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 1
+  },
+  "packages/tax/local-model-center/src/download/download-manager.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 7,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 1
+  },
+  "packages/tax/local-model-center/src/hardware/detector.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 3,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 1
+  },
+  "packages/tax/local-model-center/src/index.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 7,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 2
+  },
+  "packages/tax/local-model-center/src/market/providers/modelscope.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 1
+  },
+  "packages/tax/local-model-center/src/provider-registry.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 1,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 1
+  },
+  "packages/tax/ui-app-guide/src/client/guide.ts": {
+    "7f56c9fc5cfb07ee20e9dcc90b94cc2d266f09d0cc4c1fa2d6df5ec0d4cdb196": 2,
+    "f293a66e34262b68870eaa8318a9fa78c807774d0cabc51174b54b7476490aeb": 2
+  }
+}

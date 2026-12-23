@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/README.md
+/:
+  en: 0d36989eb614345d
+  zh: a0a1a18c07621393
+/lolr-buddy-personal-desktop:
+  en: 4932b505b4a98517
+  zh: 10bf4f183ef897cf
+/lolr-buddy-personal-desktop/summary:
+  en: 7bc8bf30de693222
+  zh: e85993d8852b6cab
+/lolr-buddy-personal-desktop/table-of-contents:
+  en: 127ea90553cb6af7
+  zh: 7b1c5aec8558c684
+/lolr-buddy-personal-desktop/application-overview:
+  en: dc0ef5afd8601e98
+  zh: 8a6f67cdf21f9806
+/lolr-buddy-personal-desktop/terminal-command:
+  en: 988bf8bb84cf7c9a
+  zh: 28cefc949c7f52ce
+/lolr-buddy-personal-desktop/closing-the-window-and-quitting:
+  en: 568c6f9468b42cbc
+  zh: 7280ea902d27d9a8
+/lolr-buddy-personal-desktop/key-technical-decisions:
+  en: c4352414bfb711ae
+  zh: 7ecdc0cf2a308505
+/lolr-buddy-personal-desktop/key-technical-decisions/bundled-workspace-dependencies:
+  en: 8d3bd80438842e9b
+  zh: f3449ac8742aec5a
+/lolr-buddy-personal-desktop/bundled-command-runtime:
+  en: 372297005b57a08b
+  zh: 074a635ac17e4362
+/lolr-buddy-personal-desktop/installation-ownership:
+  en: b9eff63ca25bb96d
+  zh: 50feb6af9cb8c54d
+/lolr-buddy-personal-desktop/installation-ownership/runtime-and-plugin-activation:
+  en: dbf798f33f42d263
+  zh: 97d728554b256f5c
+/lolr-buddy-personal-desktop/installation-ownership/host-environment:
+  en: 98cf848762482d48
+  zh: 74f9100a39ec8c2f
+/lolr-buddy-personal-desktop/develop:
+  en: 717993fe78c06efa
+  zh: a1127655080072fd
+/lolr-buddy-personal-desktop/develop/startup-onboarding:
+  en: 67dc7ef3e293236a
+  zh: 1b224db684a2d1d7
+/lolr-buddy-personal-desktop/develop/welcome-window-appearance:
+  en: 33f9a804c5b58f5b
+  zh: e07ad738d58b53d3
+/lolr-buddy-personal-desktop/package:
+  en: 7200a35dbed997c3
+  zh: 511d6961530757f1
+/lolr-buddy-personal-desktop/windows-installer-interface:
+  en: 80f8f18b571864b6
+  zh: 45af1d593b7e1b64
+/lolr-buddy-personal-desktop/updates:
+  en: 67f615edb169c8c9
+  zh: a03f706c65005486
+/lolr-buddy-personal-desktop/updates/local-desktop-settings:
+  en: e131306ef07ede50
+  zh: cb3802b8f6538aac
+/lolr-buddy-personal-desktop/updates/mandatory-update-policy:
+  en: 27992faa0c2fc30b
+  zh: d0fcf60a3c776553
+/lolr-buddy-personal-desktop/updates/local-updater-qualification:
+  en: b577fbf5819f94b2
+  zh: 62c42fb057258bad
+/lolr-buddy-personal-desktop/low-level-development-overrides:
+  en: 8264b135871e8978
+  zh: 0939aafb1b2961fc
+/lolr-buddy-personal-desktop/known-limitations:
+  en: b1eeadfefb338056
+  zh: 28683fbdf1e98685
+/lolr-buddy-personal-desktop/dev-note:
+  en: 8e26b460ba31f21b
+  zh: fbcd0307b3867125

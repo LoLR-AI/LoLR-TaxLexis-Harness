@@ -1,0 +1,27 @@
+{
+  "extends": "../../../tsconfig.base.client.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types",
+    "tsBuildInfoFile": "lib/tsconfig.client.tsbuildinfo"
+  },
+  "files": [
+    "src/client/index.ts",
+    "src/client/pages/LocalModelCenterSection.tsx",
+    "src/client/pages/MarketPanel.tsx",
+    "src/client/pages/ModelsPanel.tsx",
+    "src/client/pages/HardwarePanel.tsx",
+    "src/client/locales.ts",
+    "src/client/installed-model-display.ts",
+    "src/client/default-market-models.ts",
+    "src/client/api.ts",
+    "src/css-modules.d.ts"
+  ],
+  "references": [
+    { "path": "../../../vendor/cordis" },
+    { "path": "../../client/ui-slots" },
+    { "path": "../../client/ui-renderer" },
+    { "path": "../../client/ui-settings/tsconfig.client.json" },
+    { "path": "../../client/locale/tsconfig.client.json" }
+  ]
+}
