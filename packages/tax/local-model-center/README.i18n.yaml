@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/tax/local-model-center/README.md
+/:
+  en: 15f222c69e550829
+  zh: 32bf404f6752ddfe
+/deepseek-ai-dsh-local-model-center:
+  en: fbf9061f97882f76
+  zh: 758e5104757f589c
+/deepseek-ai-dsh-local-model-center/summary:
+  en: 07972e08229558fd
+  zh: b056da9f1879adf3
+/deepseek-ai-dsh-local-model-center/use-this-package:
+  en: b23d4bab3c40391a
+  zh: 030933b9e9ac2493
+/deepseek-ai-dsh-local-model-center/what-it-registers:
+  en: 38c67de66f5a5215
+  zh: 9f8d2b4ca219cf6c
+/deepseek-ai-dsh-local-model-center/understand-the-implementation:
+  en: fa3cdf43bd40479b
+  zh: fba81342401bfad4
+/deepseek-ai-dsh-local-model-center/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-local-model-center/model-experience/tool-schema:
+  en: e4c7376d4f29dbd5
+  zh: 6b7a9eaf69c9ea53
+/deepseek-ai-dsh-local-model-center/model-experience/tool-schema/what-the-model-sees:
+  en: 09e701ecba69de6f
+  zh: 3f4da24ceaab2ec2
+/deepseek-ai-dsh-local-model-center/model-experience/tool-schema/token-effect:
+  en: 5a3632d78e91b7eb
+  zh: 33d52ec75a863944
+/deepseek-ai-dsh-local-model-center/model-experience/tool-schema/kv-cache-effect:
+  en: 8970b69a8854f709
+  zh: 5729ea069012648a
+/deepseek-ai-dsh-local-model-center/model-experience/tool-call-history-and-result:
+  en: 9717b983b6a857e3
+  zh: 611a2dadf7c0c706
+/deepseek-ai-dsh-local-model-center/model-experience/tool-call-history-and-result/what-the-model-sees:
+  en: 717e3ed641b74d7a
+  zh: b11acf59a1d2eb86
+/deepseek-ai-dsh-local-model-center/model-experience/tool-call-history-and-result/token-effect:
+  en: 3e3fabe7f8c53a79
+  zh: 799f9644657ba97b
+/deepseek-ai-dsh-local-model-center/model-experience/tool-call-history-and-result/kv-cache-effect:
+  en: e18e6fadd80abfa1
+  zh: 1b76f143bac02867
+/deepseek-ai-dsh-local-model-center/known-limitations-and-deferred-work:
+  en: 5bb0b00edfb34213
+  zh: f98273abc8f4b277
+/deepseek-ai-dsh-local-model-center/dev-note:
+  en: 0d1ac98130f544ae
+  zh: 03a727fc6ac9569b

@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for CONTRIBUTING.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write CONTRIBUTING.md
+/contributing:
+  en: a5abe703067d69ca
+  zh: 3d61bacdab5c8052
+/contributing/ways-to-contribute:
+  en: 0819ae216a0b2ba5
+  zh: 113d708009294c2e
+/contributing/development-setup:
+  en: 89ecd16645073287
+  zh: e6c8876195b94b36
+/contributing/pull-request-workflow:
+  en: 8f8468657ea9925a
+  zh: f75daf85dacf7c0f
+/contributing/code-and-documentation-conventions:
+  en: 28005f6fd5af13d4
+  zh: ea341ba9e72d891f
+/contributing/community:
+  en: b146963dfa6907a8
+  zh: aba9f2c58c77c45a

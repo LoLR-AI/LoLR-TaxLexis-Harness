@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/tax/README.md
+/:
+  en: 47bbb14d8860d9d1
+  zh: 9a7a04b879d55249
+/tax-lolr-buddy-personal-fork-specific-plugins:
+  en: ea5ba6ab5c76126a
+  zh: 753fdc337927e8ac
+/tax-lolr-buddy-personal-fork-specific-plugins/overview:
+  en: aeb2fe4a6aa5c813
+  zh: bfdc5ccf3c0bf50b
+/tax-lolr-buddy-personal-fork-specific-plugins/packages:
+  en: 3a6b960b8b688f5f
+  zh: 8262626b5f60288a
+/tax-lolr-buddy-personal-fork-specific-plugins/related-documentation:
+  en: 563bdc327cdeb84b
+  zh: d370b1310b5bab12
+/tax-lolr-buddy-personal-fork-specific-plugins/dev-note:
+  en: 7a08f0bd44c5d4c4
+  zh: 9dc523cf11d0001c

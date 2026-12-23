@@ -1,0 +1,8 @@
+# Local Model Center packaged as a standalone, installable DSH bundle.
+# The row id matches the in-box base bundle's `local-model-center` row so an
+# external harness replaces its copy instead of mounting the package twice.
+# The same package's `dsh.client` manifest contributes the browser Settings
+# section through this single row.
+- insert:
+    - id: local-model-center
+      name: '@deepseek-ai/dsh-local-model-center'

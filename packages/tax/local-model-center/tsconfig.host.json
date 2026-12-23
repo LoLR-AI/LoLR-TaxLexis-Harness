@@ -1,0 +1,28 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types",
+    "tsBuildInfoFile": "lib/tsconfig.host.tsbuildinfo"
+  },
+  "files": [
+    "src/index.ts",
+    "src/core/types.ts",
+    "src/download/download-manager.ts",
+    "src/hardware/detector.ts",
+    "src/engine/engine-catalog.ts",
+    "src/market/catalog-service.ts",
+    "src/market/providers/index.ts",
+    "src/market/providers/huggingface.ts",
+    "src/market/providers/modelscope.ts",
+    "src/provider-registry.ts"
+  ],
+  "references": [
+    { "path": "../../../vendor/cosmokit" },
+    { "path": "../../../vendor/cordis" },
+    { "path": "../../core/tools" },
+    { "path": "../../host/webserver" },
+    { "path": "../../settings/settings" },
+    { "path": "../../llm/llm" }
+  ]
+}
