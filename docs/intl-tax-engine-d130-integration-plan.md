@@ -3,6 +3,13 @@
 English | [中文](intl-tax-engine-d130-integration-plan.zh.md)
 
 Status: implemented (stages 0–3 complete; on-device acceptance pending). Delivery kit: `../doc/LoLR-IntlTax-Engine-D130.0/` (business baseline frozen at D129.2, adapter 1.1.0-rc.1).
+
+D130.1 upgrade (implemented): the delivery kit is replaced wholesale by `../doc/LoLR-IntlTax-Engine-D130.1/` (same D129.2 business baseline, adapter 1.1.1-rc.1). The engine now keeps the user's selected model; the trusted launcher passes the consulting allowlist through `DSH_INTL_TAX_ALLOWED_MODELS` (JSON array of exact provider/model pairs) and the review posture through `DSH_INTL_TAX_EXPERT_REVIEW=1`, both parsed by `intl-tax-engine-host`. `prepare-intl-tax.ts` falls back to the bundled D130.1 kit when `DSH_INTL_TAX_KIT` is unset, so development and packaging stage the engine by default; sessions, receipts, and user configuration are preserved.
+
+D130.3 upgrade (implemented): the bundled kit is now `../doc/LoLR-IntlTax-Engine-D130.3/` (adapter 1.1.3-rc.1). The consulting policy defaults to `modelAccess: 'selected'` — any DSH-selected model may answer, no allowlist needed; `DSH_INTL_TAX_MODEL_ACCESS=restricted` plus `DSH_INTL_TAX_ALLOWED_MODELS` restores the legacy policy, and `DSH_INTL_TAX_MODEL` binds the preset's initial model choice. Kit discovery in `prepare-intl-tax.ts` is version-agnostic (newest `LoLR-IntlTax-Engine-D*` directory in `../doc` wins), and `pnpm run upgrade:intl-tax <zip>` (`apps/desktop/scripts/upgrade-intl-tax-kit.ts`) verifies, installs, and stages a new kit in one step.
+
+Live-reload persistence fix (implemented): the boot-time `transformPatches` hook alone was not enough — any runtime profile recomposition (config-editor writes, HMR reloads) re-read the patch files without the transform and stopped the engine's rows as "no longer listed", so the preset vanished right after the first-run guidance wrote its provider patch. `runProfile` now publishes its transform into the `profilePatchTransform` context slot (`PROFILE_PATCH_TRANSFORM_KEY`, `@deepseek-ai/dsh-app-boot`), and `recompose()` re-applies it to every disk-read list before judging drops. `intl-tax-engine-host` caches the first passing handshake, so live reloads re-merge the same payload options without re-running the restricted-worker probe; a failed handshake is retried on the next call. Verified end to end: the roster keeps `international-tax` as default across patch-file reloads.
+
 Companion reading: the kit's `docs/DSH-Integration.md` (the "integration guide" below) and `../doc/D130.0-DSH集成与内部时序图.pdf`.
 
 ## 1. Goal and Scope

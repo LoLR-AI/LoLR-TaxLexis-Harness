@@ -3,8 +3,8 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/intl-tax-engine-d130-integration-plan.md
 /international-tax-engine-d130-0-built-in-integration-plan:
-  en: aaa6d4c231bbdea1
-  zh: 81ec34e4e74dad92
+  en: ebc38641bb38936b
+  zh: 341d871cdd57435b
 /international-tax-engine-d130-0-built-in-integration-plan/1-goal-and-scope:
   en: dc24b2c90a51e49b
   zh: 739e329d316dce5c

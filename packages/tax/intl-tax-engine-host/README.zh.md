@@ -23,12 +23,14 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 })
 ```
 
-随后 `runProfile({ transformPatches })` 会把返回的钩子作用于完整叠加后的补丁列表。除非本次启动同时设置了 `DSH_INTL_TAX=1` 与 `DSH_INTL_TAX_RESOURCES`、`DSH_INTL_TAX_USER_DATA`、`DSH_INTL_TAX_SDK_ENTRY`、`DSH_PRIMARY_RUNTIME`，否则钩子为 undefined，启动路径与普通模式逐字节一致。
+随后 `runProfile({ transformPatches })` 会把返回的钩子作用于完整叠加后的补丁列表，并把它发布到 `profilePatchTransform` 上下文槽位，使每次在线 profile 重组都对磁盘读出的列表重跑该钩子——否则运行时的一次配置写入就会把引擎的行当作"不再列出"而停掉。除非本次启动同时设置了 `DSH_INTL_TAX=1` 与 `DSH_INTL_TAX_RESOURCES`、`DSH_INTL_TAX_USER_DATA`、`DSH_INTL_TAX_SDK_ENTRY`、`DSH_PRIMARY_RUNTIME`，否则钩子为 undefined，启动路径与普通模式逐字节一致。
 
 - **面向用户**：握手成功会在预设列表中新增**国际税模式**（`international-tax`，order 12），并把它设为新任务默认。它是本发行版唯一的税务预设；原先的 `intl-tax` 包已删除。
 - **面向运维**：除重复注册外的任何失败都返回原始补丁列表，因此平台不支持、解释器缺失或交付包损坏都会退化为普通桌面体验——默认预设也一并退回组合包自带的 `standard`，因为这次提升绑定在自检通过之上。`INTL_TAX_DUPLICATE` 会原样抛出：profile 已注册过引擎属于必须暴露的配置错误，不能被静默吞掉。
 
 `withInternationalTax(original, host)` 是同一套握手的显式路径版本，供不从环境读取事实的启动器使用。`syntheticCloud` 固定为 `false`：本发行版绝不启用交付包的云端演练。
+
+自 D130.3 交付包起，引擎保持用户选中的模型，咨询策略默认为 `selected`：用户在 DSH 中选择的任何模型都可作答，无需逐模型登记。`DSH_INTL_TAX_MODEL_ACCESS=restricted` 配合 `DSH_INTL_TAX_ALLOWED_MODELS`（精确 `{provider, model}` 对的 JSON 数组）可恢复旧版允许名单策略；只设名单也会隐含 `restricted`。`DSH_INTL_TAX_MODEL`（JSON `{provider, model}` 对象，可选 `reasoningEffort`）绑定预设的初始模型选择，不改全局默认；`DSH_INTL_TAX_EXPERT_REVIEW=1` 进入受控专家评审姿态。未绑定时预设沿用用户当前选择；手动本机工具名为 `LoLR TaxEngine`。策略变量格式错误按 `INTL_TAX_CONFIG` 报告，绝不被静默收窄。
 
 `withInternationalTaxDefault(patches)` 是单独的默认提升步骤，在自检通过后施加。它先折叠已叠加的 `agent-preset-registry` 各行以还原注册表实际启动用的 config，再追加一条覆盖行，把该 config 整体带上并置 `default: 'international-tax'`。之所以要整体带上，是因为非 insert 补丁对 `config` 键是整体替换而非合并。`selectedDefault` 保持叠加后的原值：它优先于部署默认，因此用户在设置页选过的模式仍然生效。未挂载注册表的 profile 原样返回。
 
@@ -55,7 +57,7 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 
 #### KV Cache 影响
 
-握手在启动前只跑一次；它改变的是挂载后的预设列表，而不是进行中会话的上下文。
+握手每次启动只跑一次：变换会缓存首次通过的自检，在线重组只重新合并同一份 payload 选项，不再重跑自检（失败的握手在下次调用时重试）。它改变的是挂载后的预设列表，而不是进行中会话的上下文。
 
 ## 已知限制与延期工作
 
@@ -63,4 +65,5 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 - 新任务默认跟随自检结果而非持久化偏好：握手失败的那次启动会以 `standard` 打开，即使上一次启动打开的是税务模式。
 - 握手失败只通过调用方的诊断出口报告一个归一化的 `INTL_TAX_*` 码；没有面向用户的界面解释原因。
 - 就绪自检会运行交付包真实的受限 worker，因此在已禁止嵌套操作系统沙箱的宿主内无法通过。
+- `restricted` 策略下的咨询允许名单是静态的启动配置：动态加载的本地模型（本地模型中心）不会被自动列入，放行它们需要更新 `DSH_INTL_TAX_ALLOWED_MODELS` 后重新启动。默认的 `selected` 策略没有这个限制。
 - 只有桌面发行版接了该钩子；CLI 与 Web 界面的启动路径保持原样不变。

@@ -3,6 +3,13 @@
 [English](intl-tax-engine-d130-integration-plan.md) | 中文
 
 状态：已实施（阶段 0–3 完成；实机验收待办）。交付包：`../doc/LoLR-IntlTax-Engine-D130.0/`（业务冻结基线 D129.2，适配器 1.1.0-rc.1）。
+
+D130.1 升级（已实施）：交付包整体替换为 `../doc/LoLR-IntlTax-Engine-D130.1/`（业务基线仍为 D129.2，适配器 1.1.1-rc.1）。引擎现在保持用户选中的模型；可信启动器经 `DSH_INTL_TAX_ALLOWED_MODELS`（精确 provider/model 对的 JSON 数组）传入咨询允许名单，经 `DSH_INTL_TAX_EXPERT_REVIEW=1` 传入评审姿态，两者由 `intl-tax-engine-host` 解析。`prepare-intl-tax.ts` 在未设 `DSH_INTL_TAX_KIT` 时回退到内置的 D130.1 交付包，开发与打包默认装配引擎；会话、回执与用户配置保留。
+
+D130.3 升级（已实施）：内置交付包现为 `../doc/LoLR-IntlTax-Engine-D130.3/`（适配器 1.1.3-rc.1）。咨询策略默认 `modelAccess: 'selected'`——用户在 DSH 选择的任何模型均可作答，无需允许名单；`DSH_INTL_TAX_MODEL_ACCESS=restricted` 配合 `DSH_INTL_TAX_ALLOWED_MODELS` 可恢复旧策略，`DSH_INTL_TAX_MODEL` 绑定预设初始模型选择。`prepare-intl-tax.ts` 的交付包发现改为版本无关（自动选 `../doc` 下最新的 `LoLR-IntlTax-Engine-D*` 目录），`pnpm run upgrade:intl-tax <zip>`（`apps/desktop/scripts/upgrade-intl-tax-kit.ts`）一步完成新交付包的校验、安装与装配。
+
+在线重载持久化修复（已实施）：仅靠启动期 `transformPatches` 钩子并不够——运行时的任何 profile 重组（config-editor 写入、HMR 重载）都会绕过变换重读补丁文件，把引擎的行当作"不再列出"而停掉，因此首次运行引导写入 provider 补丁后预设随即消失。现在 `runProfile` 把变换发布到 `profilePatchTransform` 上下文槽位（`PROFILE_PATCH_TRANSFORM_KEY`，`@deepseek-ai/dsh-app-boot`），`recompose()` 在判定移除之前对每个磁盘读出的列表重跑该变换。`intl-tax-engine-host` 缓存首次通过的握手，在线重载只重新合并同一份 payload 选项，不再重跑受限 worker 自检；失败的握手在下次调用时重试。已端到端验证：补丁文件重载前后花名册始终保留 `international-tax` 且为默认。
+
 配套阅读：交付包内 `docs/DSH-Integration.md`（下称"集成指南"）与 `../doc/D130.0-DSH集成与内部时序图.pdf`。
 
 ## 1. 目标与范围

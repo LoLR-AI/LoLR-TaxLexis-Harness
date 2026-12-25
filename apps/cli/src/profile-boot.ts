@@ -26,6 +26,7 @@ import {
   reportBundlePluginWarnings,
   PluginPackages,
   PROFILE_PATCH_FILENAME,
+  PROFILE_PATCH_TRANSFORM_KEY,
   resolveProfileDir,
   type ProfileContext,
   type Profile,
@@ -349,6 +350,9 @@ export async function runProfile(options: RunProfileOptions): Promise<{ ctx: Con
       // Before any config-tree entry mounts, so plugins resolve all launch-time
       // environment values from the same immutable launch snapshot.
       hostCtx.provide(DSH_LAUNCH_ENVIRONMENT_KEY, options.environment)
+      // Live profile recomposition reads patch files alone; publishing the boot
+      // transform keeps its injected rows alive across every later reload.
+      if (options.transformPatches !== undefined) hostCtx.provide(PROFILE_PATCH_TRANSFORM_KEY, options.transformPatches)
       await hostCtx.plugin(PluginPackages, {
         resolution: composed.resolution,
       })

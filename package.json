@@ -49,6 +49,7 @@
     "build:lib:client": "tsc-compat -b tsconfig.client.json && tsdown --config-loader native --env.DSH_BUILD_FACE client",
     "build:web": "pnpm --filter @deepseek-ai/dsh-web-frontend run build",
     "build:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run build",
+    "upgrade:intl-tax": "pnpm --filter lolr-taxlexis-harness-desktop run upgrade:intl-tax",
     "dev:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run dev",
     "start:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run start",
     "prepare:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run prepare:package",

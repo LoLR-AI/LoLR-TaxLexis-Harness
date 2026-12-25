@@ -9,8 +9,8 @@
  */
 
 import { execFileSync } from 'node:child_process'
-import { existsSync, rmSync } from 'node:fs'
-import { isAbsolute, join } from 'node:path'
+import { existsSync, readdirSync, rmSync } from 'node:fs'
+import { isAbsolute, join, resolve } from 'node:path'
 import { INTL_TAX_PAYLOAD_DIRECTORY } from '../../../packages/tax/intl-tax-engine-host/src/index.ts'
 import { resolveDesktopTargetBuildPaths } from './desktop-build-paths.mjs'
 
@@ -18,6 +18,41 @@ import { resolveDesktopTargetBuildPaths } from './desktop-build-paths.mjs'
 export const INTL_TAX_KIT_ENV = 'DSH_INTL_TAX_KIT'
 /** Environment variable naming the build-host Python used to run the kit's packer. */
 export const INTL_TAX_PYTHON_ENV = 'DSH_INTL_TAX_PYTHON'
+
+const REPOSITORY_ROOT = resolve(import.meta.dirname, '..', '..', '..')
+/** Controlled artifact area beside the repository holding the bundled delivery kits. */
+const INTL_TAX_KIT_AREA = resolve(REPOSITORY_ROOT, '..', 'doc')
+
+/**
+ * Newest bundled delivery kit, so a kit upgrade is a drop-in directory change.
+ *
+ * Kits are named `LoLR-IntlTax-Engine-D<major>.<minor>`; the highest numeric
+ * version wins and a directory only counts when it carries the packer entry.
+ * @returns the absolute kit root, or undefined when no bundled kit is present.
+ */
+export function bundledInternationalTaxKit(): string | undefined {
+  if (!existsSync(INTL_TAX_KIT_AREA)) return undefined
+  let best: { kit: string; version: number[] } | undefined
+  for (const entry of readdirSync(INTL_TAX_KIT_AREA, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue
+    const match = /^LoLR-IntlTax-Engine-D(\d+(?:\.\d+)*)$/.exec(entry.name)
+    if (match === null) continue
+    const kit = join(INTL_TAX_KIT_AREA, entry.name)
+    if (!existsSync(join(kit, 'tools', 'pack.py'))) continue
+    const version = (match[1] ?? '').split('.').map(Number)
+    if (best === undefined || compareVersions(version, best.version) > 0) best = { kit, version }
+  }
+  return best?.kit
+}
+
+/** Lexicographic numeric comparison of two dotted version tuples. */
+function compareVersions(a: readonly number[], b: readonly number[]): number {
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    const diff = (a[i] ?? 0) - (b[i] ?? 0)
+    if (diff !== 0) return diff
+  }
+  return 0
+}
 
 /** One staging outcome. */
 export interface InternationalTaxStage {
@@ -27,10 +62,14 @@ export interface InternationalTaxStage {
   readonly resources: string
 }
 
-/** Absolute kit root from the environment, or undefined when the release ships without the engine. */
+/**
+ * Absolute kit root for this build: the environment override when set, else the
+ * bundled delivery kit when present, else undefined so the release ships
+ * without the engine.
+ */
 export function internationalTaxKit(environment: NodeJS.ProcessEnv = process.env): string | undefined {
   const kit = environment[INTL_TAX_KIT_ENV]
-  if (kit === undefined || kit === '') return undefined
+  if (kit === undefined || kit === '') return bundledInternationalTaxKit()
   if (!isAbsolute(kit)) throw new Error(`desktop intl tax: ${INTL_TAX_KIT_ENV} must be an absolute directory`)
   return kit
 }
@@ -53,8 +92,9 @@ function pack(python: string, kit: string, args: readonly string[]): void {
 /**
  * Stage the engine payload for the selected release target.
  *
- * A release without `DSH_INTL_TAX_KIT` ships no engine: the destination is
- * removed so a stale payload from an earlier build cannot reach the artifact.
+ * A release without any kit (no `DSH_INTL_TAX_KIT` and no bundled kit) ships no
+ * engine: the destination is removed so a stale payload from an earlier build
+ * cannot reach the artifact.
  * @param environment - packaging environment.
  * @returns whether a payload was staged, and the resource root that holds it.
  */

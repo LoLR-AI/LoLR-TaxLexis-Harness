@@ -139,8 +139,8 @@ async function main(): Promise<void> {
     target: resolveDesktopBuildTarget(),
   })
   await preparePrimaryRuntime()
-  // Staging is a no-op without DSH_INTL_TAX_KIT, so an ordinary development
-  // launch keeps its current payload set.
+  // Staging falls back to the newest bundled delivery kit, so a development
+  // launch carries the international tax engine without extra environment setup.
   prepareInternationalTax()
   await launchElectron()
 }
