@@ -1,5 +1,5 @@
-LoLR Buddy Personal
-LoLR Buddy Personal
+LoLR TaxLexis Harness
+LoLR TaxLexis Harness
 登录已超时
 重新登录
 添加 API Key

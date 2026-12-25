@@ -219,7 +219,7 @@ function HeroDiagram({ t, active }: { t: TFn; active: boolean }): React.ReactEle
       </g>
       {/* mascot hub */}
       <image x="118" y="102" width="324" height="270" preserveAspectRatio="xMidYMid meet" href={lolaHero} />
-      <FitText x={280} y={397} max={300} anchor="middle" className={css.svgT}>LoLR Buddy Personal</FitText>
+      <FitText x={280} y={397} max={300} anchor="middle" className={css.svgT}>LoLR TaxLexis Harness</FitText>
       {/* the four tax skills flanking the hub */}
       <circle cx="18" cy="257" r="3" className={css.skillDot} />
       <FitText x={28} y={262} max={112} className={css.svgK}>{t('tourSkill1')}</FitText>
@@ -978,12 +978,12 @@ function SetupScene({ t, active, onDone }: { t: TFn; active: boolean; onDone: ()
           <div className={css.mockWindow} ref={windowRef} role="img" aria-label={t('tourMockAria')}>
             <div className={css.mockTitlebar} aria-hidden="true">
               <i /><i /><i />
-              <span>LoLR Buddy Personal</span>
+              <span>LoLR TaxLexis Harness</span>
               <b>{t('tourMockDemoTag')}</b>
             </div>
             <div className={css.mockApp}>
               <aside className={css.mockAppSidebar} aria-hidden="true">
-                <b>LoLR Buddy</b>
+                <b>LoLR TaxLexis</b>
                 <span>＋ {t('tourMockNewChat')}</span>
                 <span>{t('tourMockPlugins')}</span>
                 <span>{t('tourMockAutomation')}</span>
@@ -1292,7 +1292,7 @@ export function WelcomeTour({ t, onDone, scheme, paletteRevision }: WelcomeTourP
           <span className={css.trafficSpacer} aria-hidden="true" />
           <span className={css.brand}>
             <BrandMark className={css.brandTile} />
-            LoLR Buddy Personal
+            LoLR TaxLexis Harness
           </span>
         </span>
         <button type="button" className={css.skipButton} onClick={onDone}>
@@ -1318,7 +1318,7 @@ export function WelcomeTour({ t, onDone, scheme, paletteRevision }: WelcomeTourP
                 <div className={css.intro}>
                   <span className={`${css.brand} ${css.brandBig} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>
                     <BrandMark className={css.brandTile} />
-                    LoLR Buddy Personal
+                    LoLR TaxLexis Harness
                   </span>
                   <h1 className={`${css.heroTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
                     {t('tourHeroTitlePre')}

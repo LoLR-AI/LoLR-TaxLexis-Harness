@@ -1,6 +1,6 @@
-LoLR Buddy Personal
-LoLR Buddy Personal
-Welcome to LoLR Buddy Personal
+LoLR TaxLexis Harness
+LoLR TaxLexis Harness
+Welcome to LoLR TaxLexis Harness
 Build potential. Explore intelligence.
 Sign in
 Add API Key

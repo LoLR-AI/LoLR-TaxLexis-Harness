@@ -13,6 +13,7 @@ import { prepareDevelopmentApp } from './development-app.ts'
 import { prepareDevelopmentState } from './development-state.ts'
 import { nativeBuildEnvironment } from './native-package-builds.mjs'
 import { preparePrimaryRuntime } from './prepare-primary-runtime.ts'
+import { prepareInternationalTax } from './prepare-intl-tax.ts'
 
 const APP_ROOT = resolve(import.meta.dirname, '..')
 const REPOSITORY_ROOT = resolve(APP_ROOT, '..', '..')
@@ -138,6 +139,9 @@ async function main(): Promise<void> {
     target: resolveDesktopBuildTarget(),
   })
   await preparePrimaryRuntime()
+  // Staging is a no-op without DSH_INTL_TAX_KIT, so an ordinary development
+  // launch keeps its current payload set.
+  prepareInternationalTax()
   await launchElectron()
 }
 

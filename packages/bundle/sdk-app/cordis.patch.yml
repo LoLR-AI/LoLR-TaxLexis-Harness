@@ -3,7 +3,7 @@
 - id: system-prompt
   config:
     personaPrefix: >-
-      You are an agent of LoLR Buddy Personal, powered by the {{model}} model.
+      You are an agent of LoLR TaxLexis Harness, powered by the {{model}} model.
     includeHarnessIdentity: false
 
 - id: session-title-llm

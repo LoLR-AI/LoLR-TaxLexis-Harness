@@ -478,8 +478,8 @@ export function apply(ctx: Context): void {
   /** Map of modelId → runtime record for loaded models. */
   const runtimes = new Map<string, RuntimeRecord>()
 
-  // Read-only runtime surface for host consumers (e.g. the intl-tax-agent
-  // automation reconciling its task state at startup).
+  // Read-only runtime surface for host consumers that reconcile their own
+  // state against the models currently loaded here.
   ctx.provide('localModelCenter', {
     runningModels: (): readonly RunningLocalModel[] => [...runtimes.values()]
       .filter(record => record.status === 'running')

@@ -18,7 +18,7 @@ async function fixture(source: boolean, architecture: NativeArchitecture = 'x64'
     await mkdir(dirname(path), { recursive: true })
     await writeFile(path, 'helper', { mode: 0o644 })
   }
-  if (source) await writeFile(join(root, 'package.json'), JSON.stringify({ name: 'lolr-buddy-personal' }))
+  if (source) await writeFile(join(root, 'package.json'), JSON.stringify({ name: 'lolr-taxlexis-harness' }))
   const handle = {
     stdin: undefined, stdout: undefined, stderr: undefined, control: undefined, collected: {},
     done: Promise.resolve({ exitCode, signal: null }), terminate: vi.fn(), waitForExit: vi.fn(async () => true),

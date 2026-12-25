@@ -1,4 +1,4 @@
-# LoLR Buddy Personal
+# LoLR TaxLexis Harness
 
 [English](README.md) | 中文
 
@@ -7,7 +7,7 @@
 [![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh.md)
 
-LoLR Buddy Personal 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`，由 [DeepSeek AI](https://deepseek.com) 开发）深度定制、面向国际税法工作的开源智能体工作台。
+LoLR TaxLexis Harness 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`，由 [DeepSeek AI](https://deepseek.com) 开发）深度定制、面向国际税法工作的开源智能体工作台。
 
 它继承了上游**一切皆插件**的架构，由 [Cordis](https://github.com/cordiverse/cordis) 驱动——其设计参见论文 [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512)——并在此之上新增税法 Agent 预设、完全本地化的模型中心，以及无账号的纯净产品体验。下文每项能力都是插件，无需改动核心代码即可挂载、配置或替换。
 
@@ -59,7 +59,7 @@ LoLR Buddy Personal 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/
 
 - **插件市场与预设**：浏览安装插件、整体导出/导入预设档案，经分层 Cordis patch 装配组合包。
 - **首次启动引导**：四页欢迎导览加四步聚光引导，带新用户直达本地模型中心。
-- **LoLR Buddy Personal 品牌、无账号体系**：定制品牌界面替换官方界面；登录、账号通知与赞/踩反馈由配套 patch 行移除——产品完全本地运行，无需任何账号。
+- **LoLR TaxLexis Harness 品牌、无账号体系**：定制品牌界面替换官方界面；登录、账号通知与赞/踩反馈由配套 patch 行移除——产品完全本地运行，无需任何账号。
 
 ## 运行
 
@@ -72,8 +72,8 @@ LoLR Buddy Personal 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/
 安装 `Node.js`（`^24.22.3 || >=26.13.1`）与 `pnpm`，然后：
 
 ```sh
-git clone https://github.com/LoLR-AI/LoLR-TaxLexis.git
-cd LoLR-TaxLexis
+git clone https://github.com/LoLR-AI/LoLR-TaxLexis-Harness.git
+cd LoLR-TaxLexis-Harness
 pnpm install
 pnpm run build
 pnpm dsh web
@@ -143,7 +143,7 @@ pnpm run package:desktop:win:x64:unsigned     # Windows x64 installer
 
 ## 社区与贡献
 
-- 在 [GitHub 仓库](https://github.com/LoLR-AI/LoLR-TaxLexis/issues)提交 issue 与建议。
+- 在 [GitHub 仓库](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues)提交 issue 与建议。
 - 上游基础项目的社区：[DeepSeek Harness Discord](https://discord.gg/4MrtZUhpxg) 或 [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions)。
 - 贡献流程见 [CONTRIBUTING.md](CONTRIBUTING.zh.md)，漏洞报告见 [SECURITY.md](SECURITY.zh.md)，社区准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.zh.md)；面向 agent 请遵循 [AGENTS.md](AGENTS.md)。
 

@@ -89,7 +89,7 @@ export function apply(ctx: ClientContext, _config?: SyncedConfig<ModelsConfig>):
     schema,
     t,
   })
-  // Welcome notice and DeepSeek onboarding dialogs disabled for LoLR Buddy Personal
+  // Welcome notice and DeepSeek onboarding dialogs disabled for LoLR TaxLexis Harness
 
   // Pushed invalidations converge every open surface without polling. The
   // configForms injection makes ui-settings activate first, and remote
@@ -121,7 +121,7 @@ export function apply(ctx: ClientContext, _config?: SyncedConfig<ModelsConfig>):
       'settings.models.footer': { kind: 'list', scope: 'root' },
     },
   }, ModelsSection))
-  // Welcome notice and DeepSeek onboarding dialogs disabled for LoLR Buddy Personal
+  // Welcome notice and DeepSeek onboarding dialogs disabled for LoLR TaxLexis Harness
   // if (!('dshDesktop' in globalThis)) ctx.slots.inject('settings.onboarding', () => ctx.slots.register({
   //   name: 'settings.onboarding',
   //   id: 'welcome-notice',

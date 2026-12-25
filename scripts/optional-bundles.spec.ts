@@ -316,7 +316,7 @@ describe('Desktop remote configuration delivery', () => {
     }
     visit('@deepseek-ai/dsh')
     expect(visited.has('@deepseek-ai/dsh-remote-config')).toBe(false)
-    visit('lolr-buddy-personal-desktop-host')
+    visit('lolr-taxlexis-harness-desktop-host')
     expect(visited.has('@deepseek-ai/dsh-remote-config')).toBe(true)
   })
 })

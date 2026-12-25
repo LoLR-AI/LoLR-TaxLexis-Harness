@@ -1,5 +1,5 @@
 {
-  "name": "lolr-buddy-personal-desktop-host",
+  "name": "lolr-taxlexis-harness-desktop-host",
   "description": "Private Node-mode host process for the Electron desktop application",
   "version": "0.3.0-rc.2",
   "private": true,
@@ -26,6 +26,7 @@
     "@deepseek-ai/dsh-client-connection": "workspace:*",
     "@deepseek-ai/dsh-host-webserver": "workspace:*",
     "@deepseek-ai/dsh-host-authentication-desktop": "workspace:*",
+    "@deepseek-ai/dsh-intl-tax-engine-host": "workspace:*",
     "@deepseek-ai/dsh-jobs": "workspace:*",
     "@deepseek-ai/dsh-schedule": "workspace:*",
     "@deepseek-ai/dsh-deepseek-account": "workspace:*",

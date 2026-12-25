@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/tax/intl-tax-engine-host/README.md
+/:
+  en: cb65239067016701
+  zh: 2be52495cab4965a
+/deepseek-ai-dsh-intl-tax-engine-host:
+  en: 6440464b42d03d9f
+  zh: f2f540b865c47862
+/deepseek-ai-dsh-intl-tax-engine-host/summary:
+  en: bfc6785705a532b4
+  zh: 8962950568d09333
+/deepseek-ai-dsh-intl-tax-engine-host/use-this-package:
+  en: dac0dbe9b5cffa43
+  zh: e4268642e6a1a3a7
+/deepseek-ai-dsh-intl-tax-engine-host/understand-the-implementation:
+  en: 3cb9da1795b739d0
+  zh: d02f371f5ca1a27e
+/deepseek-ai-dsh-intl-tax-engine-host/dev-note:
+  en: 93f1557bf18aaab3
+  zh: c6fb6b74a67b7a97
+/deepseek-ai-dsh-intl-tax-engine-host/model-experience:
+  en: a3bc963b1521a490
+  zh: 5b3bd73a06939038
+/deepseek-ai-dsh-intl-tax-engine-host/model-experience/kv-cache-effect:
+  en: 943eb8a6be99e78c
+  zh: b32bd2e5c9d524c6
+/deepseek-ai-dsh-intl-tax-engine-host/known-limitations-and-deferred-work:
+  en: bbb19b479aa155d7
+  zh: 8cc0403d2e231b8f

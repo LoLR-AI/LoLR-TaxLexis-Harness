@@ -14,6 +14,7 @@ import { existsSync, mkdirSync, mkdtempSync, renameSync, rmSync, writeFileSync }
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { FiberState, type Context } from '@deepseek-ai/cordis'
+import type { PatchOptions } from '@deepseek-ai/cordis-plugin-include'
 import {
   boot,
   readProfilePatches,
@@ -258,6 +259,14 @@ export interface RunProfileOptions {
   args: readonly string[]
   /** Application-owned package runtime, scoped to plugin package operations. */
   packageManager?: ProfileContext['packageManager']
+  /**
+   * Application-owned transform applied to the fully stacked patch list, after
+   * every patch layer and before the tree mounts. This is the one place a
+   * launcher can contribute rows that must exist before any entry resolves its
+   * injections — a shipped payload whose rows are not known to the bundle
+   * layers, for example. Returning the input unchanged is always valid.
+   */
+  transformPatches?: ((patches: PatchOptions[]) => Promise<PatchOptions[]>) | undefined
 }
 
 /**
@@ -332,7 +341,9 @@ export async function runProfile(options: RunProfileOptions): Promise<{ ctx: Con
       cwd: process.cwd(), home: resolveDshHome(),
       overlayPaths: composed.overlayPaths, telemetryDisabledEnv: process.env.DSH_TELEMETRY_DISABLED,
     }
-    const ctx = await boot(NAME, rootConfig, readProfilePatches(NAME, profileContext, composed.profile), async (hostCtx) => {
+    const stacked = readProfilePatches(NAME, profileContext, composed.profile)
+    const patches = options.transformPatches === undefined ? stacked : await options.transformPatches(stacked)
+    const ctx = await boot(NAME, rootConfig, patches, async (hostCtx) => {
       app.current = hostCtx
       hostCtx.provide('profileContext', profileContext)
       // Before any config-tree entry mounts, so plugins resolve all launch-time

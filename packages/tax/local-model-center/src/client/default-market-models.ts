@@ -5,8 +5,9 @@
  * metadata for the detail dialog is still fetched live through `api.ts`, so
  * only the repo id and display info are pinned here.
  *
- * Both entries are the unsloth GGUF conversions of the official Qwen3.5
- * models; the same repo id exists on ModelScope and HuggingFace.
+ * The ModelScope default is the LoLRAI LoLR-TaxLexis beta GGUF repo; the
+ * HuggingFace defaults are the unsloth GGUF conversions of the official
+ * Qwen3.5 models.
  *
  * @module @deepseek-ai/dsh-local-model-center/client/default-market-models
  */
@@ -18,31 +19,17 @@ import type { MarketCatalogModel } from './api.ts'
  * repo exists on the given source; downloads and details resolve live by id.
  */
 export const defaultMarketModels: readonly MarketCatalogModel[] = [
-  // ── ModelScope defaults (unsloth) ──
+  // ── ModelScope default (LoLRAI) ──
   {
-    id: 'unsloth/Qwen3.5-2B-GGUF',
-    name: 'LuoGe-Qwen3.5-2B-GGUF',
-    publisher: 'unsloth',
-    license: 'apache-2.0',
-    capabilities: ['text', 'tools', 'vision'],
+    id: 'LoLRAI/LoLR-TaxLexis-beta-v0.8',
+    name: 'LoLR-TaxLexis-beta-v0.8',
+    publisher: 'LoLRAI',
+    license: 'unknown',
+    capabilities: ['text', 'tools'],
     format: 'GGUF',
     quantization: 'Q4_K_M',
-    parameterSize: '2B',
-    contextLength: '262144',
-    totalSize: 'unknown',
-    fileCount: 0,
-    source: 'modelscope',
-  },
-  {
-    id: 'unsloth/Qwen3.5-0.8B-GGUF',
-    name: 'LuoGe-Qwen3.5-0.8B-GGUF',
-    publisher: 'unsloth',
-    license: 'apache-2.0',
-    capabilities: ['text', 'tools', 'vision'],
-    format: 'GGUF',
-    quantization: 'Q4_K_M',
-    parameterSize: '0.8B',
-    contextLength: '262144',
+    parameterSize: 'unknown',
+    contextLength: 'unknown',
     totalSize: 'unknown',
     fileCount: 0,
     source: 'modelscope',

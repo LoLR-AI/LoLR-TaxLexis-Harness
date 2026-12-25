@@ -90,7 +90,7 @@ const appPackageFiles: Readonly<Record<string, readonly string[]>> = {
   // Only a complete build stages `docs`; every other reader of this directory
   // sees whatever the checkout holds.
   '@deepseek-ai/dsh': ['lib/*.js', 'lib/*.js.map', 'lib/types/*.d.ts', 'lib/types/*.d.ts.map', 'docs', 'src'],
-  'lolr-buddy-personal-desktop-host': [
+  'lolr-taxlexis-harness-desktop-host': [
     'lib/index.js', 'lib/cli.js', 'cordis.patch.yml',
   ],
   // The worker-preview surface (dist/preview.html and dist/preview/) backs

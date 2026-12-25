@@ -23,7 +23,7 @@
  * `DSH_FRAME_FORWARDING_STRESS_SEEDS=<seed>`.
  *
  * Prerequisites match `event-backlog-native.e2e.ts`: build the addon with
- * `pnpm --filter lolr-buddy-personal-desktop run build:native`, on Windows from a Visual Studio x64 developer
+ * `pnpm --filter lolr-taxlexis-harness-desktop run build:native`, on Windows from a Visual Studio x64 developer
  * environment (vcvarsall); on macOS the Xcode command line tools provide clang++.
  */
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest'

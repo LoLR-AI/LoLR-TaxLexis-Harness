@@ -2,11 +2,11 @@
 
 English | [中文](CONTRIBUTING.zh.md)
 
-Thank you for your interest in contributing to LoLR Buddy Personal! This project is an open-source fork of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), distributed under the [MIT License](LICENSE). Issues, documentation improvements, plugins, and code contributions are all welcome.
+Thank you for your interest in contributing to LoLR TaxLexis Harness! This project is an open-source fork of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), distributed under the [MIT License](LICENSE). Issues, documentation improvements, plugins, and code contributions are all welcome.
 
 ## Ways to contribute
 
-- **Report bugs and request features**: open an issue on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis/issues) with reproduction steps, expected behavior, and your environment (OS, Node.js version, product form).
+- **Report bugs and request features**: open an issue on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues) with reproduction steps, expected behavior, and your environment (OS, Node.js version, product form).
 - **Improve documentation**: user guides, architecture references, and the plugin-development cookbook all live in `docs/` and follow the bilingual conventions described below.
 - **Build plugins and presets**: the everything-is-a-plugin architecture means most new capabilities need no core changes. Share your plugin with the community and tag your repository with the `dsh-plugin` topic so others can find it.
 - **Contribute code**: pull requests are accepted through the workflow below.
@@ -16,8 +16,8 @@ Thank you for your interest in contributing to LoLR Buddy Personal! This project
 Install Node.js (`^24.22.3 || >=26.13.1`) and pnpm (the repository pins `pnpm@11.28.5` through the `packageManager` field; `corepack enable` selects it automatically), then:
 
 ```sh
-git clone https://github.com/LoLR-AI/LoLR-TaxLexis.git
-cd LoLR-TaxLexis
+git clone https://github.com/LoLR-AI/LoLR-TaxLexis-Harness.git
+cd LoLR-TaxLexis-Harness
 pnpm install
 pnpm run build
 pnpm dsh web
@@ -54,6 +54,6 @@ pnpm run verify-translation-pairing --write README.md
 
 ## Community
 
-- Report issues and suggestions on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis/issues).
+- Report issues and suggestions on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues).
 - For the upstream base project, join the [DeepSeek Harness Discord](https://discord.gg/4MrtZUhpxg) or [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
 - Participation is covered by the [Code of Conduct](CODE_OF_CONDUCT.md); report vulnerabilities through the [security policy](SECURITY.md).

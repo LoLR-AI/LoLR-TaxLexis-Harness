@@ -1,4 +1,4 @@
-# LoLR Buddy Personal
+# LoLR TaxLexis Harness
 
 English | [中文](README.zh.md)
 
@@ -7,7 +7,7 @@ English | [中文](README.zh.md)
 [![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-LoLR Buddy Personal is an open-source agent workbench customized for international tax law work, built on top of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) by [DeepSeek AI](https://deepseek.com).
+LoLR TaxLexis Harness is an open-source agent workbench customized for international tax law work, built on top of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) by [DeepSeek AI](https://deepseek.com).
 
 It inherits the upstream **everything-is-a-plugin** architecture powered by [Cordis](https://github.com/cordiverse/cordis) — whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512) — and adds a tax-law agent preset, a fully local model center, and a clean, account-free product experience. Every capability below is a plugin that can be mounted, configured, or replaced without touching core code.
 
@@ -59,7 +59,7 @@ Create and edit real deliverables: editable PPTX generation with template librar
 
 - **Plugin market and presets**: browse and install plugins, export/import whole preset archives, and compose bundles through layered Cordis patches.
 - **First-launch guide**: a four-page welcome tour followed by a four-step spotlight guide walks new users straight to the local model center.
-- **LoLR Buddy Personal branding, no account system**: custom brand surfaces replace the official ones; login, account notifications, and like/dislike feedback are removed by companion patch rows — the product runs fully locally without any account.
+- **LoLR TaxLexis Harness branding, no account system**: custom brand surfaces replace the official ones; login, account notifications, and like/dislike feedback are removed by companion patch rows — the product runs fully locally without any account.
 
 ## Run
 
@@ -72,8 +72,8 @@ Create and edit real deliverables: editable PPTX generation with template librar
 Install `Node.js` (`^24.22.3 || >=26.13.1`) and `pnpm`, then:
 
 ```sh
-git clone https://github.com/LoLR-AI/LoLR-TaxLexis.git
-cd LoLR-TaxLexis
+git clone https://github.com/LoLR-AI/LoLR-TaxLexis-Harness.git
+cd LoLR-TaxLexis-Harness
 pnpm install
 pnpm run build
 pnpm dsh web
@@ -143,7 +143,7 @@ The project inherits the upstream _developer preview_ status: it iterates rapidl
 
 ## Community and contributing
 
-- Report issues and suggestions on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis/issues).
+- Report issues and suggestions on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues).
 - For the upstream base project, join the [DeepSeek Harness Discord](https://discord.gg/4MrtZUhpxg) or [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
 - See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution workflow, [SECURITY.md](SECURITY.md) for vulnerability reporting, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community standards; agents should follow [AGENTS.md](AGENTS.md).
 

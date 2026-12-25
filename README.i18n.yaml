@@ -2,60 +2,60 @@
 # section, a hash of its English and Chinese blocks outside code blocks and generated regions.
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write README.md
-/lolr-buddy-personal:
-  en: 5c5b595222a89a93
-  zh: 302ad5ecb7ce38e0
-/lolr-buddy-personal/features:
+/lolr-taxlexis-harness:
+  en: d32394b70595a9cd
+  zh: 478c3b9f6b9cf28a
+/lolr-taxlexis-harness/features:
   en: 9eb55e137a031f4b
   zh: 85c66c2a5a523e44
-/lolr-buddy-personal/features/international-tax-law-agent:
+/lolr-taxlexis-harness/features/international-tax-law-agent:
   en: f11ca411c18f3274
   zh: a9c15f5e8204865c
-/lolr-buddy-personal/features/local-model-center-fully-offline-inference:
+/lolr-taxlexis-harness/features/local-model-center-fully-offline-inference:
   en: 28a291d0ce8ebba3
   zh: ba5196e5507e1c49
-/lolr-buddy-personal/features/general-agent-capabilities:
+/lolr-taxlexis-harness/features/general-agent-capabilities:
   en: b5c952841d8f0d37
   zh: 16b54e016c52231c
-/lolr-buddy-personal/features/office-document-workflows:
+/lolr-taxlexis-harness/features/office-document-workflows:
   en: 609c6510d78d99b6
   zh: 5f1a4f4aa97ded83
-/lolr-buddy-personal/features/one-product-four-form-factors:
+/lolr-taxlexis-harness/features/one-product-four-form-factors:
   en: 001ef685deac0107
   zh: 7743c5d1207eea5d
-/lolr-buddy-personal/features/plugin-ecosystem-and-clean-experience:
-  en: 86a3012854c92790
-  zh: 7a4ffcd0f5368151
-/lolr-buddy-personal/run:
+/lolr-taxlexis-harness/features/plugin-ecosystem-and-clean-experience:
+  en: d0c6a6ba91bed7e3
+  zh: 6ab27f085c37d215
+/lolr-taxlexis-harness/run:
   en: dc880ba9e0b42b47
   zh: 35a706aa6332f150
-/lolr-buddy-personal/run/run-from-source:
+/lolr-taxlexis-harness/run/run-from-source:
   en: d08a906795964ad0
   zh: 259329dce8b93e0a
-/lolr-buddy-personal/run/desktop-packaging:
+/lolr-taxlexis-harness/run/desktop-packaging:
   en: f7cb28dac3eb7417
   zh: 30861c3ead4fbcb9
-/lolr-buddy-personal/run/configure-a-model:
+/lolr-taxlexis-harness/run/configure-a-model:
   en: f6114ca78489a0b9
   zh: 716a65cbd14aa69a
-/lolr-buddy-personal/run/environment-variables:
+/lolr-taxlexis-harness/run/environment-variables:
   en: 543897d186fe740e
   zh: 20622ac122150a57
-/lolr-buddy-personal/repository-layout:
+/lolr-taxlexis-harness/repository-layout:
   en: f55d59c95654f64c
   zh: 45d609a3499cf803
-/lolr-buddy-personal/relationship-with-upstream:
+/lolr-taxlexis-harness/relationship-with-upstream:
   en: 513c01430439158b
   zh: 8f0bc596ded3f489
-/lolr-buddy-personal/documentation:
+/lolr-taxlexis-harness/documentation:
   en: a190cfd3e2df502e
   zh: 4fcf99a7c333fa36
-/lolr-buddy-personal/community-and-contributing:
-  en: 2728bdeb3037d005
-  zh: 36262ea7675eb7db
-/lolr-buddy-personal/citation:
+/lolr-taxlexis-harness/community-and-contributing:
+  en: d3672897df4aeda0
+  zh: ff636d389f5d82cd
+/lolr-taxlexis-harness/citation:
   en: a059ec823fbec403
   zh: 181372be80ebdca0
-/lolr-buddy-personal/license:
+/lolr-taxlexis-harness/license:
   en: a5be7ce4a252c86e
   zh: 03ee6a6f8c99ca90

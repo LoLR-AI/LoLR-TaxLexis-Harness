@@ -1,5 +1,5 @@
 ---
-description: "First-launch experience for the LoLR Buddy Personal app: a four-page welcome tour followed by a four-step spotlight guide through Settings and the Local inference section."
+description: "First-launch experience for the LoLR TaxLexis Harness app: a four-page welcome tour followed by a four-step spotlight guide through Settings and the Local inference section."
 kind: "package-reference"
 ---
 
@@ -9,7 +9,7 @@ English | [中文](README.zh.md)
 
 ## Summary
 
-First-launch experience for the LoLR Buddy Personal app, in two phases. A full-screen welcome tour (four swipeable pages) introduces the product; finishing or skipping it always leads into a spotlight overlay that walks new users through four steps: the Settings launcher, the Hardware and engine tab, the Model market tab, and the My models tab. The browser plugin mounts one `shell.overlay` entry (`id: app-guide-overlay`); the package has no Host-side logic and its Node entry is an empty `apply()`.
+First-launch experience for the LoLR TaxLexis Harness app, in two phases. A full-screen welcome tour (four swipeable pages) introduces the product; finishing or skipping it always leads into a spotlight overlay that walks new users through four steps: the Settings launcher, the Hardware and engine tab, the Model market tab, and the My models tab. The browser plugin mounts one `shell.overlay` entry (`id: app-guide-overlay`); the package has no Host-side logic and its Node entry is an empty `apply()`.
 
 ## What it does
 

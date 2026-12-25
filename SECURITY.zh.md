@@ -2,7 +2,7 @@
 
 [English](SECURITY.md) | 中文
 
-LoLR Buddy Personal 是一个 agent 工作台：它可以执行 shell 命令、操作浏览器与桌面应用，并下载模型和插件。运行前请阅读[安全说明](SAFETY.zh.md)，并对敏感操作保持审批提示开启。
+LoLR TaxLexis Harness 是一个 agent 工作台：它可以执行 shell 命令、操作浏览器与桌面应用，并下载模型和插件。运行前请阅读[安全说明](SAFETY.zh.md)，并对敏感操作保持审批提示开启。
 
 ## 受支持的版本
 
@@ -17,7 +17,7 @@ LoLR Buddy Personal 是一个 agent 工作台：它可以执行 shell 命令、�
 
 请不要在公开 issue 中包含漏洞利用细节。
 
-1. 通过 GitHub 的[私密漏洞报告](https://github.com/LoLR-AI/LoLR-TaxLexis/security/advisories/new)私下提交（仓库的 **Security** 标签页，然后点 **Report a vulnerability**）。
+1. 通过 GitHub 的[私密漏洞报告](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/security/advisories/new)私下提交（仓库的 **Security** 标签页，然后点 **Report a vulnerability**）。
 2. 附上问题描述、复现步骤、受影响版本与你观察到的影响。
 3. 我们争取在 7 天内确认收到报告，并与你协调修复与披露时间表。
 

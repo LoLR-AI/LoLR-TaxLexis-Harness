@@ -27,7 +27,7 @@ import { en, ja, es, fr, de, ru, pt, zh, type AccountKey } from './locales.ts'
 import { AccountQuotaNotice, type AccountQuotaNoticeInjected } from './AccountQuotaNotice.tsx'
 import { DESKTOP_ONBOARDING_NAMESPACE, type OnboardingSettings } from '../onboarding-settings.ts'
 import { DesktopOnboardingController } from './onboarding-state.ts'
-// DesktopOnboardingEntry disabled for LoLR Buddy Personal
+// DesktopOnboardingEntry disabled for LoLR TaxLexis Harness
 // import { DesktopOnboardingEntry, type DesktopOnboardingInjected } from './DesktopOnboardingEntry.tsx'
 import { readOnboardingApiKeyPresence } from './onboarding-credentials.ts'
 import { refreshAfterReturn } from './account-refresh.ts'
@@ -284,7 +284,7 @@ export function apply(ctx: Context): void {
       ]
       return () => { for (const dispose of disposers) dispose() }
     }, 'account: desktop credential readiness')
-    // Desktop onboarding disabled for LoLR Buddy Personal
+    // Desktop onboarding disabled for LoLR TaxLexis Harness
     // ctx.slots.inject('shell.overlay', () => ctx.slots.register({
     //   name: 'shell.overlay', id: 'desktop-onboarding', locale: 'settings.account',
     //   inject: (): DesktopOnboardingInjected => ({
@@ -301,7 +301,7 @@ export function apply(ctx: Context): void {
     //   }),
     // }, DesktopOnboardingEntry))
   }
-  // Account onboarding dialog disabled for LoLR Buddy Personal
+  // Account onboarding dialog disabled for LoLR TaxLexis Harness
   // ctx.remoteAccess.whenAccess('account/watch', () => ctx.slots.inject('settings.models.sign-in', () => ctx.slots.register({
   //   name: 'settings.models.sign-in', locale: 'settings.account', inject: () => operations,
   // }, AccountOnboarding)))

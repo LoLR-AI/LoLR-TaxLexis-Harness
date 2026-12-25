@@ -3,14 +3,14 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/tax/local-model-center/README.md
 /:
-  en: 15f222c69e550829
-  zh: 32bf404f6752ddfe
+  en: c68372f661f0d63b
+  zh: dc6ae348e4c55986
 /deepseek-ai-dsh-local-model-center:
   en: fbf9061f97882f76
   zh: 758e5104757f589c
 /deepseek-ai-dsh-local-model-center/summary:
-  en: 07972e08229558fd
-  zh: b056da9f1879adf3
+  en: 81fa8bbef4b6d387
+  zh: 840d6f53f8c28eca
 /deepseek-ai-dsh-local-model-center/use-this-package:
   en: b23d4bab3c40391a
   zh: 030933b9e9ac2493

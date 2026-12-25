@@ -39,7 +39,7 @@ function assertSupportedTarget(target) {
  * Return the mutable preparation and artifact directories owned by one release target.
  * @param {'mac-arm64' | 'mac-x64' | 'win-x64' | 'linux-x64'} target - Supported Desktop target name.
  * @param {NodeJS.ProcessEnv} environment - Packaging environment with an optional absolute cache directory.
- * @returns {{ root: string, artifacts: string, unsignedArtifacts: string, unnotarizedArtifacts: string, runtime: string, packageSet: string, dsh: string, dshPnpm: string, electron: string, packedDsh: string, packedVendor: string, packedLandlock: string, downloads: string, pnpmStore: string }} Target paths plus shared download and package caches.
+ * @returns {{ root: string, artifacts: string, unsignedArtifacts: string, unnotarizedArtifacts: string, runtime: string, intlTax: string, packageSet: string, dsh: string, dshPnpm: string, electron: string, packedDsh: string, packedVendor: string, packedLandlock: string, downloads: string, pnpmStore: string }} Target paths plus shared download and package caches.
  */
 export function desktopTargetBuildPaths(target, environment = process.env) {
   assertSupportedTarget(target)
@@ -55,6 +55,9 @@ export function desktopTargetBuildPaths(target, environment = process.env) {
     unsignedArtifacts: join(root, 'unsigned-artifacts'),
     unnotarizedArtifacts: join(root, 'unnotarized-artifacts'),
     runtime: join(root, 'runtime'),
+    // The international tax engine is staged beside the runtime payload: both are
+    // real files outside the asar archive, and both are prepared before signing.
+    intlTax: join(root, 'intl-tax'),
     packageSet: join(root, 'package-set'),
     dsh: join(root, 'dsh'),
     dshPnpm: join(root, 'dsh-pnpm'),
@@ -109,10 +112,10 @@ export function unpackedDesktopPaths(artifacts, target) {
   if (target === 'win-x64' || target === 'linux-x64') {
     const windows = target === 'win-x64'
     const root = join(artifacts, windows ? 'win-unpacked' : 'linux-unpacked')
-    return { executable: join(root, windows ? 'LoLR Buddy Personal.exe' : 'lolr-buddy-personal'), resources: join(root, 'resources') }
+    return { executable: join(root, windows ? 'LoLR TaxLexis Harness.exe' : 'lolr-taxlexis-harness'), resources: join(root, 'resources') }
   }
-  const root = join(artifacts, target === 'mac-arm64' ? 'mac-arm64' : 'mac', 'LoLR Buddy Personal.app', 'Contents')
-  return { executable: join(root, 'MacOS', 'LoLR Buddy Personal'), resources: join(root, 'Resources') }
+  const root = join(artifacts, target === 'mac-arm64' ? 'mac-arm64' : 'mac', 'LoLR TaxLexis Harness.app', 'Contents')
+  return { executable: join(root, 'MacOS', 'LoLR TaxLexis Harness'), resources: join(root, 'Resources') }
 }
 
 /**

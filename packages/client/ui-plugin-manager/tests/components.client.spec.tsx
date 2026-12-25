@@ -872,7 +872,7 @@ describe('PluginManagerPage', () => {
         ...[
           '@deepseek-ai/dsh-base',
           '@deepseek-ai/dsh-web-app',
-          'lolr-buddy-personal-desktop-host',
+          'lolr-taxlexis-harness-desktop-host',
           '@deepseek-ai/dsh-headless',
           '@deepseek-ai/dsh-sdk-app',
           '@deepseek-ai/dsh-sdk-preset',
