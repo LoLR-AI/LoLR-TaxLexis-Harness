@@ -3,8 +3,8 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write CONTRIBUTING.md
 /contributing:
-  en: 9d431bbebced904d
-  zh: d1f3ab44c19f95ff
+  en: c5913439f1e2705d
+  zh: 810642da7e5fce0d
 /contributing/ways-to-contribute:
   en: 2acd0cfd67e2cf70
   zh: 18429cef6d3e95c3

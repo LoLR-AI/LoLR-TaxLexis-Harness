@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: LoLR EULA](https://img.shields.io/badge/License-LoLR_EULA-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?logo=node.js&logoColor=white)](package.json)
 [![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh.md)
@@ -163,8 +163,12 @@ pnpm run package:desktop:win:x64:unsigned     # Windows x64 installer
 
 ## 许可证
 
-[MIT](LICENSE)
+[LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md)
 
-本项目 fork 自 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（Copyright (c) 2026 DeepSeek，MIT），并以 MIT 许可证发布，原版权声明与许可声明保留在 [LICENSE](LICENSE) 中。
+本项目整体依据 [LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md) 发布，[LICENSE](LICENSE) 为许可概览。个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用；商业使用须事先签署书面商用授权协议，见 [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)。
+
+本项目 fork 自 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（Copyright (c) 2026 DeepSeek，MIT）。源自 DeepSeek Harness 的部分继续依 MIT 许可提供，原版权声明与许可声明全文保留在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 中。
+
+LoLR TaxLexis 模型权重单独依《罗拉模型许可协议》（[中文](LICENSE.md) / [English](LICENSE_EN.md)）授权；基座模型 Qwen4-35B-A3B 依 [Apache License 2.0](LICENSE-APACHE-2.0.txt) 许可，来源声明见 [NOTICE](NOTICE)。生成内容为 AI 输出，仅供参考，见 [DISCLAIMER.md](DISCLAIMER.md)。
 
 第三方依赖及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

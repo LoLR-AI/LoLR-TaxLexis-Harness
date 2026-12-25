@@ -1,0 +1,27 @@
+LoLR TaxLexis
+Copyright (c) 2026 北京罗格数据科技有限公司 (Beijing Luoge Data Technology Co., Ltd.)
+
+本模型依据《罗拉模型许可协议》（LICENSE.md / LICENSE_EN.md）发布。
+This model is released under the LoLR Model License (LICENSE.md / LICENSE_EN.md).
+
+------------------------------------------------------------------------
+基座模型 / Base model
+------------------------------------------------------------------------
+
+本模型基于 Qwen4-35B-A3B 构建。Qwen4-35B-A3B 由阿里云（Alibaba Cloud）通义千问团队开发，依据 Apache License, Version 2.0 许可，许可证全文见 LICENSE-APACHE-2.0.txt。
+This model is built on Qwen4-35B-A3B, developed by the Qwen team of Alibaba Cloud and licensed under the Apache License, Version 2.0 (full text in LICENSE-APACHE-2.0.txt).
+Copyright 2026 Alibaba Cloud
+
+原始模型 / Original model: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+------------------------------------------------------------------------
+罗格所做的修改 / Modifications by Luoge
+------------------------------------------------------------------------
+
+修改日期 / Date of modification: 2026 年 12 月 / December 2026
+
+罗格使用国际税收领域数据对基座模型进行了微调，并将模型转换为 GGUF 格式，提供多个量化版本。因此，本模型的权重及相关配置文件已不同于基座模型的原始文件。
+Luoge fine-tuned the base model on international tax data, converted the model to GGUF format and provides several quantized versions. As a result, the model weights and related configuration files differ from the original files of the base model.
+
+提及基座模型名称仅为说明来源，不表示阿里云（Alibaba Cloud）及其关联方对本模型的认可或背书。
+Reference to the base model is made only to describe the origin of this model and does not imply endorsement by Alibaba Cloud or its affiliates.

@@ -2,7 +2,7 @@
   "name": "lolr-taxlexis-harness",
   "version": "0.3.0-rc.2",
   "description": "Open-source agent workbench for international tax law work: tax-law agent preset, fully local model center, and general agent capabilities on the DeepSeek Harness plugin architecture.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN EULA.md",
   "author": "LoLR TaxLexis Harness contributors",
   "homepage": "https://github.com/LoLR-AI/LoLR-TaxLexis-Harness",
   "repository": {

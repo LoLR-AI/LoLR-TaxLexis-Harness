@@ -6,10 +6,11 @@
  *
  * The script verifies the ZIP (and its companion `.sha256` when present),
  * extracts it, runs the kit's own `tools/pack.py verify`, installs the kit into
- * the controlled artifact area beside the repository (`../doc`), and stages the
- * payload for the current desktop build target through `prepare-intl-tax.ts`.
- * Kit discovery is version-agnostic: the newest `LoLR-IntlTax-Engine-D*`
- * directory wins, so later upgrades need no code change.
+ * the git-tracked `kits/intl-tax` area (older kits there are pruned so frequent
+ * upgrades do not pile up; git history keeps them), and stages the payload for
+ * the current desktop build target through `prepare-intl-tax.ts`. Kit discovery
+ * is version-agnostic: the newest `LoLR-IntlTax-Engine-D*` directory wins, so
+ * later upgrades need no code change. Commit the kit directory after upgrading.
  *
  * It never touches user data, sessions, or the host's model configuration. If
  * the new kit changes the adapter API (see its `docs/DSH-Integration.md` §01/§03),
@@ -19,13 +20,14 @@
 
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { isAbsolute, join, resolve } from 'node:path'
 import { prepareInternationalTax } from './prepare-intl-tax.ts'
 
 const REPOSITORY_ROOT = resolve(import.meta.dirname, '..', '..', '..')
-const KIT_AREA = resolve(REPOSITORY_ROOT, '..', 'doc')
+const KIT_AREA = resolve(REPOSITORY_ROOT, 'kits', 'intl-tax')
+const KIT_NAME = /^LoLR-IntlTax-Engine-D(\d+(?:\.\d+)*)$/
 
 interface UpgradeOptions {
   zip: string
@@ -70,6 +72,32 @@ function pack(python: string, kit: string, args: readonly string[]): void {
   execFileSync(python, ['-IB', join(kit, 'tools', 'pack.py'), ...args], { cwd: kit, stdio: 'inherit', timeout: 300_000 })
 }
 
+/** Lexicographic numeric comparison of two dotted version tuples. */
+function compareVersions(a: readonly number[], b: readonly number[]): number {
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    const diff = (a[i] ?? 0) - (b[i] ?? 0)
+    if (diff !== 0) return diff
+  }
+  return 0
+}
+
+/**
+ * Remove kits older than the installed one from the git-tracked area, so
+ * frequent upgrades keep a single current kit in the working tree.
+ * @param installedVersion - dotted version of the kit just installed.
+ */
+function pruneOlderKits(installedVersion: readonly number[]): void {
+  for (const entry of readdirSync(KIT_AREA, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue
+    const match = KIT_NAME.exec(entry.name)
+    if (match === null) continue
+    const version = (match[1] ?? '').split('.').map(Number)
+    if (compareVersions(version, installedVersion) >= 0) continue
+    rmSync(join(KIT_AREA, entry.name), { recursive: true, force: true })
+    console.log(`upgrade intl tax: pruned older kit ${entry.name} (git history keeps it)`)
+  }
+}
+
 function main(): void {
   const { zip, python, force } = parseArguments(process.argv.slice(2))
   if (!existsSync(zip)) throw new Error(`upgrade intl tax: ${zip} does not exist`)
@@ -97,7 +125,9 @@ function main(): void {
       if (!force) throw new Error(`upgrade intl tax: ${destination} already exists; pass --force to replace it`)
       rmSync(destination, { recursive: true, force: true })
     }
+    mkdirSync(KIT_AREA, { recursive: true })
     renameSync(extracted, destination)
+    pruneOlderKits((KIT_NAME.exec(root)?.[1] ?? '').split('.').map(Number))
     console.log(`upgrade intl tax: installed ${destination} (build ${release.build}, adapter ${manifest.adapterVersion ?? 'unknown'})`)
   } finally {
     rmSync(work, { recursive: true, force: true })
@@ -108,6 +138,7 @@ function main(): void {
   if (!staged.staged) throw new Error('upgrade intl tax: staging found no kit after installation')
   console.log(`upgrade intl tax: staged ${join(staged.resources, 'lolr-international-tax')}`)
   console.log('upgrade intl tax: done. Restart the desktop app; repackage installers to ship the new payload.')
+  console.log('upgrade intl tax: commit kits/intl-tax so the new kit ships from a fresh clone.')
   console.log('upgrade intl tax: if the adapter API changed, review docs/DSH-Integration.md §01/§03 and packages/tax/intl-tax-engine-host.')
 }
 

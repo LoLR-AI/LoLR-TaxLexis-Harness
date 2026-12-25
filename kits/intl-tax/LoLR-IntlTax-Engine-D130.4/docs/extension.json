@@ -1,0 +1,711 @@
+{
+  "id": "D130.4 / RC8",
+  "rules": {
+    "cn.connect": {
+      "end": "2027-12-31",
+      "op": "channel_check",
+      "sources": [
+        "cn14"
+      ],
+      "start": "2024-01-01"
+    },
+    "cn.credit": {
+      "op": "min",
+      "scope": "one_country_year",
+      "sources": [
+        "cn3"
+      ],
+      "start": "2019-01-01"
+    },
+    "cn.day": {
+      "hours": 24,
+      "op": "full_day",
+      "scope": "non_domiciled",
+      "sources": [
+        "cn4"
+      ],
+      "start": "2019-01-01"
+    },
+    "cn.payment": {
+      "amount": "50000",
+      "currency": "USD",
+      "op": "gt",
+      "sources": [
+        "cn6",
+        "cn7"
+      ],
+      "start": "2021-06-29",
+      "unit": "single_payment"
+    },
+    "cn.vat": {
+      "op": "scope_check",
+      "sources": [
+        "cn11",
+        "cn12"
+      ],
+      "start": "2026-01-01"
+    }
+  },
+  "skills": [
+    {
+      "id": "accounts",
+      "refs": [
+        "oecd",
+        "cn5",
+        "hk2",
+        "sg3",
+        "us6"
+      ],
+      "rules": [],
+      "title": "账户自证与凭证状态"
+    },
+    {
+      "id": "calendar",
+      "refs": [
+        "cn1",
+        "cn4",
+        "us1",
+        "uk1",
+        "sg2"
+      ],
+      "rules": [
+        "cn.day"
+      ],
+      "title": "行程与税居计日"
+    },
+    {
+      "id": "credit",
+      "refs": [
+        "cn3",
+        "cn2",
+        "us7",
+        "cn15"
+      ],
+      "rules": [
+        "cn.credit"
+      ],
+      "title": "个人境外抵免底稿"
+    },
+    {
+      "id": "dividends",
+      "refs": [
+        "cn3",
+        "us5"
+      ],
+      "rules": [],
+      "title": "股息流向核对"
+    },
+    {
+      "id": "payment",
+      "refs": [
+        "cn6",
+        "cn7",
+        "cn8",
+        "cn9",
+        "cn10",
+        "cn11",
+        "cn12"
+      ],
+      "rules": [
+        "cn.payment",
+        "cn.vat"
+      ],
+      "title": "境内对外支付初筛"
+    },
+    {
+      "id": "research",
+      "refs": [
+        "cn1",
+        "cn2",
+        "cn3",
+        "cn4",
+        "cn5",
+        "cn14",
+        "us1",
+        "us2",
+        "us3",
+        "us4",
+        "us5",
+        "oecd",
+        "hk2",
+        "hk1",
+        "hk4",
+        "cn6",
+        "cn7",
+        "cn8",
+        "cn9",
+        "cn10",
+        "cn11",
+        "cn12",
+        "sg1",
+        "sg2",
+        "sg3",
+        "cn13",
+        "cn15",
+        "us6",
+        "us7",
+        "us8",
+        "hk3",
+        "uk1",
+        "uk4",
+        "uk5",
+        "uk2",
+        "uk3",
+        "ca",
+        "jp"
+      ],
+      "rules": [],
+      "title": "离线政策定位"
+    },
+    {
+      "id": "trades",
+      "refs": [
+        "cn1",
+        "cn2",
+        "cn3",
+        "cn14",
+        "us2",
+        "us3",
+        "us4"
+      ],
+      "rules": [
+        "cn.connect"
+      ],
+      "title": "境外证券交易核验"
+    }
+  ],
+  "official": {
+    "ca": {
+      "checked": "2026-12-25",
+      "id": "ca",
+      "issue": false,
+      "limit": "保留与住所、家庭等相反证据，法定与事实判断分列。",
+      "point": "主要和次要居住联系、视同居民、协定关系。",
+      "rank": "税局解释",
+      "region": "加拿大",
+      "reviewBy": "2027-01-25",
+      "scope": "移居、身份",
+      "status": "review-only",
+      "title": "CRA · Folio S5-F1-C1",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-5-international-residency/folio-1-residency/income-tax-folio-s5-f1-c1-determining-individual-s-residence-status.html"
+    },
+    "cn1": {
+      "checked": "2026-12-25",
+      "id": "cn1",
+      "issue": false,
+      "limit": "单笔测算和年度纳税义务分开。",
+      "point": "先核主体和所得项目，区分财产转让的收入、原值及合理费用，境外抵免另列。",
+      "rank": "法律",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "身份、证券、个人抵免",
+      "status": "review-only",
+      "title": "个人所得税法 · 第1、2、6、7条",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html"
+    },
+    "cn10": {
+      "checked": "2026-12-25",
+      "id": "cn10",
+      "issue": false,
+      "limit": "并列不利因素、例外和证据。收款账户所在地不能代替实质判断。",
+      "point": "对股息、利息和特许权使用费的所得享有人、业务及具体安排作事实核验。",
+      "rank": "公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-25",
+      "scope": "协定待遇",
+      "status": "review-only",
+      "title": "税务总局 2018 年第9号 · 受益所有人",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194781/content.html"
+    },
+    "cn11": {
+      "checked": "2026-12-25",
+      "id": "cn11",
+      "issue": false,
+      "limit": "先定交易时间及对象，再核纳税和扣缴主体。保留较早制度的历史版本。",
+      "point": "2026年1月1日起的境内应税交易判断，单列服务及无形资产的消费地。",
+      "rank": "法律",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "跨境服务",
+      "status": "review-only",
+      "title": "增值税法 · 第4条及扣缴条款",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5237365/content.html"
+    },
+    "cn12": {
+      "checked": "2026-12-25",
+      "id": "cn12",
+      "issue": false,
+      "limit": "条文明确的条件与解释举例分别记录，不能见境内购买方就直接下结论。",
+      "point": "按购买方、境外现场消费例外、直接关联境内货物或不动产等事实细分。",
+      "rank": "行政法规",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "服务与许可",
+      "status": "review-only",
+      "title": "增值税法实施条例 · 第4条",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5246349/content.html"
+    },
+    "cn13": {
+      "checked": "2026-12-25",
+      "id": "cn13",
+      "issue": false,
+      "limit": "对无住所个人分清薪酬归属期间及境内工作日。",
+      "point": "无住所个人工资薪金、数月奖金与股权激励的期间及来源划分。",
+      "rank": "公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-25",
+      "scope": "派驻、股权激励",
+      "status": "review-only",
+      "title": "财政部、税务总局 2019 年第35号",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html"
+    },
+    "cn14": {
+      "checked": "2026-12-25",
+      "id": "cn14",
+      "issue": false,
+      "limit": "核投资者、通道、资产及期间。普通境外券商交易和股息不沿用此项。",
+      "point": "沪深港通及基金互认的特定转让差价优惠，文件所列期限至2027年12月31日。",
+      "rank": "公告",
+      "region": "内地与香港",
+      "reviewBy": "2027-01-19",
+      "scope": "证券通道",
+      "status": "review-only",
+      "title": "2023 年第23号 · 一、二",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5211076/content.html"
+    },
+    "cn15": {
+      "checked": "2026-12-25",
+      "id": "cn15",
+      "issue": false,
+      "limit": "与财税〔2009〕125号及后续规定联读。不得移用到个人。",
+      "point": "企业境外税额抵免的分国或综合方法、方法择定后的期限及间接抵免持股链。",
+      "rank": "政策通知",
+      "region": "中国内地",
+      "reviewBy": "2027-01-25",
+      "scope": "企业抵免",
+      "status": "review-only",
+      "title": "财税〔2017〕84号 · 一至三",
+      "url": "https://shanxi.chinatax.gov.cn/zcfg/detail/sx-11400-3815-1697969"
+    },
+    "cn2": {
+      "checked": "2026-12-25",
+      "id": "cn2",
+      "issue": false,
+      "limit": "题给买卖日汇率仅按约定用途使用。核法定折算时点，不能直接套用。",
+      "point": "分开住所、证券原值、转让费用和外币折合。申报、已预缴与汇算补税分别处理。",
+      "rank": "行政法规",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "身份、证券、汇率",
+      "status": "review-only",
+      "title": "个人所得税法实施条例 · 第2、16、17、32条",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194444/content.html"
+    },
+    "cn3": {
+      "checked": "2026-12-25",
+      "id": "cn3",
+      "issue": false,
+      "limit": "例外核查任一时点是否达50%，含直接及间接。第十二项衔接实施条例第32条。",
+      "point": "境外股息和转让分项。个人抵免按同一国家或地区和同一纳税年度核对合格实缴与限额，超限部分可在以后五个纳税年度内按条件结转。",
+      "rank": "公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "境外所得、转让、抵免",
+      "status": "review-only",
+      "title": "财政部、税务总局 2020 年第3号 · 一（五）（七）、三至七、十二",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html"
+    },
+    "cn4": {
+      "checked": "2026-12-25",
+      "id": "cn4",
+      "issue": false,
+      "limit": "先核无住所前提。自然日、境内工作日和协定计日另走各自规则。",
+      "point": "无住所个人境内停留按当天满24小时核居住天数，另建跨年记录及单次离境中断测试。",
+      "rank": "公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "身份、计日",
+      "status": "review-only",
+      "title": "财政部、税务总局 2019 年第34号 · 一、二",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202334/content.html"
+    },
+    "cn5": {
+      "checked": "2026-12-25",
+      "id": "cn5",
+      "issue": false,
+      "limit": "存量、机构、控制人及例外分别核。区分已寄、收件、审核、报送和交换。",
+      "point": "金融机构、账户和持有人分类。第19条处理新开个人账户的声明与合理性审核。",
+      "rank": "部门规范",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "CRS 自证",
+      "status": "review-only",
+      "title": "2017 年第14号 · 非居民金融账户涉税信息尽职调查管理办法",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html"
+    },
+    "cn6": {
+      "checked": "2026-12-25",
+      "id": "cn6",
+      "issue": false,
+      "limit": "等值临界点、例外、修改状态都要测。不得将备案判断直接转作税负结论。",
+      "point": "服务贸易等项目对外支付备案核单笔金额、项目和除外情形。该条列有严格超过等值5万美元的条件。",
+      "rank": "公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "付汇备案",
+      "status": "review-only",
+      "title": "2013 年第40号 · 修订状态及第一、三项",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194375/content.html"
+    },
+    "cn7": {
+      "checked": "2026-12-25",
+      "id": "cn7",
+      "issue": false,
+      "limit": "先核是否落入范围，关联合同、历史办理记录及适用期间。",
+      "point": "同一笔合同需要多次对外支付时，符合备案条件的，仅需在首次付汇前办理。核对例外及旧条款废止情况。",
+      "rank": "补充公告",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "付汇备案",
+      "status": "review-only",
+      "title": "2021 年第19号 · 第一、二、六项",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207010/content.html"
+    },
+    "cn8": {
+      "checked": "2026-12-25",
+      "id": "cn8",
+      "issue": false,
+      "limit": "分拆合同义务。与增值税消费地、常设机构利润归属分别判断。",
+      "point": "区分提供劳务、权益投资收益、利息、租金和特许权使用费等来源地。",
+      "rank": "行政法规",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "付款定性",
+      "status": "review-only",
+      "title": "企业所得税法实施条例 · 第7条",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194417/content.html"
+    },
+    "cn9": {
+      "checked": "2026-12-25",
+      "id": "cn9",
+      "issue": false,
+      "limit": "按发文机关核对版本，本文件处理非居民享受协定待遇。",
+      "point": "享受协定待遇的判断、申报和备查资料要求。",
+      "rank": "管理办法",
+      "region": "中国内地",
+      "reviewBy": "2027-01-19",
+      "scope": "协定、扣缴",
+      "status": "review-only",
+      "title": "税务总局 2019 年第35号 · 第3、6、7条",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html"
+    },
+    "hk1": {
+      "checked": "2026-12-25",
+      "id": "hk1",
+      "issue": false,
+      "limit": "整合本作检索入口。按适用税种和期间核对各次议定书。",
+      "point": "居民、常设机构、股息、财产收益及受雇所得逐条建条件。",
+      "rank": "官方整合文本",
+      "region": "内地与香港",
+      "reviewBy": "2027-01-19",
+      "scope": "协定、个人派驻",
+      "status": "review-only",
+      "title": "内地与香港避免双重征税安排 · 条款整合本",
+      "url": "https://www.ird.gov.hk/chi/pdf/Consolidated_Text_Mainland_HKSAR.pdf"
+    },
+    "hk2": {
+      "checked": "2026-12-25",
+      "id": "hk2",
+      "issue": false,
+      "limit": "将税务局说明与当地成文法分层，银行个别通知期限只取通知证据。",
+      "point": "新账户及相关资料变更下，账户持有人和控制人的声明资料。",
+      "rank": "税局指引",
+      "region": "中国香港",
+      "reviewBy": "2027-01-19",
+      "scope": "CRS 来函",
+      "status": "review-only",
+      "title": "香港税务局 · 自我证明",
+      "url": "https://www.ird.gov.hk/chi/tax/aeoi/self_cert.htm"
+    },
+    "hk3": {
+      "checked": "2026-12-25",
+      "id": "hk3",
+      "issue": false,
+      "limit": "先审适用主体和版本，不把企业规定移用到个人港股交易。",
+      "point": "跨国企业实体、外地收入类别、在港收取及豁免条件，区分处置收益的适用阶段。",
+      "rank": "税局专题",
+      "region": "中国香港",
+      "reviewBy": "2027-01-25",
+      "scope": "境外收入、集团",
+      "status": "review-only",
+      "title": "香港税务局 · FSIE 外地收入豁免",
+      "url": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm"
+    },
+    "hk4": {
+      "checked": "2026-12-25",
+      "id": "hk4",
+      "issue": false,
+      "limit": "保留原文件与议定书，条款组合后再应用。",
+      "point": "分列签订、生效和两地开始适用的日期。",
+      "rank": "官方文书目录",
+      "region": "内地与香港",
+      "reviewBy": "2027-01-19",
+      "scope": "版本核定",
+      "status": "review-only",
+      "title": "香港税务局 · 安排及各议定书生效表",
+      "url": "https://www.ird.gov.hk/chi/tax/dta_china.htm"
+    },
+    "jp": {
+      "checked": "2026-12-25",
+      "id": "jp",
+      "issue": false,
+      "limit": "日本税法类别与移民身份分开，保留日文条文和期间。",
+      "point": "区分居民、非永久居民和非居民，继续检查境外所得与汇入条件。",
+      "rank": "税局说明",
+      "region": "日本",
+      "reviewBy": "2027-01-25",
+      "scope": "迁居、所得范围",
+      "status": "review-only",
+      "title": "国税厅 No.2010 · 納税義務者となる個人",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2010.htm"
+    },
+    "oecd": {
+      "checked": "2026-12-25",
+      "id": "oecd",
+      "issue": false,
+      "limit": "记录标准版本。当地启用年份、交换关系和期限逐辖区另核。",
+      "point": "报告信息、账户分类、个人与实体尽调、术语和控制人。",
+      "rank": "国际标准",
+      "region": "国际标准",
+      "reviewBy": "2027-01-19",
+      "scope": "CRS 制度解释",
+      "status": "review-only",
+      "title": "OECD · CRS 2025 汇编",
+      "url": "https://www.oecd.org/en/publications/consolidated-text-of-the-common-reporting-standard-2025_055664b1-en.html"
+    },
+    "sg1": {
+      "checked": "2026-12-25",
+      "id": "sg1",
+      "issue": false,
+      "limit": "区分原文、双方匹配修改及生效日期，扣缴税与其他税分别核。",
+      "point": "按常设机构、受雇、股息、利息及反滥用条件组织资料。",
+      "rank": "协定及多边公约资料",
+      "region": "中新",
+      "reviewBy": "2027-01-25",
+      "scope": "派驻、融资、协定",
+      "status": "review-only",
+      "title": "IRAS · 中新协定、议定书与 MLI 对照",
+      "url": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf"
+    },
+    "sg2": {
+      "checked": "2026-12-25",
+      "id": "sg2",
+      "issue": false,
+      "limit": "另核董事、专业人士等排除情况。执行前回链成文法及适用年度。",
+      "point": "按单年、跨两年受雇安排及连续多年情况核查，标明行政宽免适用对象。",
+      "rank": "税局指引",
+      "region": "新加坡",
+      "reviewBy": "2027-01-25",
+      "scope": "身份、派驻",
+      "status": "review-only",
+      "title": "IRAS · Working out my tax residency",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency"
+    },
+    "sg3": {
+      "checked": "2026-12-25",
+      "id": "sg3",
+      "issue": false,
+      "limit": "区分指南适用范围、当地法规和具体报告年度。固定版次。",
+      "point": "金融机构、账户分类、申报义务与尽调流程。",
+      "rank": "税局指引",
+      "region": "新加坡",
+      "reviewBy": "2027-01-25",
+      "scope": "CRS 自证",
+      "status": "review-only",
+      "title": "IRAS · CRS e-Tax Guide 第5版",
+      "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/iras-common-reporting-standard_e-tax-guide-2.pdf"
+    },
+    "uk1": {
+      "checked": "2026-12-25",
+      "id": "uk1",
+      "issue": false,
+      "limit": "英国税年、日数例外和工作定义单列，先核该年修订。",
+      "point": "自动境外、自动英国、充分联系及分年处理测试。",
+      "rank": "成文法",
+      "region": "英国",
+      "reviewBy": "2027-01-25",
+      "scope": "身份、迁居",
+      "status": "review-only",
+      "title": "Finance Act 2013 · Schedule 45",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/29/schedule/45"
+    },
+    "uk2": {
+      "checked": "2026-12-25",
+      "id": "uk2",
+      "issue": false,
+      "limit": "按税年计算剩余窗口，分别处理收入、利得、申领成本和排除项。",
+      "point": "自 2025 年 4 月 6 日起，通常先核成为英国居民之前是否连续 10 个税年为非居民，再定位最初 4 个英国居民税年的申请窗口。按税年核资格和收入类别，不自动适用。",
+      "rank": "官方指引",
+      "region": "英国",
+      "reviewBy": "2027-01-25",
+      "scope": "FIG 资格",
+      "status": "review-only",
+      "title": "HMRC · 四年境外收入与利得制度",
+      "url": "https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime"
+    },
+    "uk3": {
+      "checked": "2026-12-25",
+      "id": "uk3",
+      "issue": false,
+      "limit": "与所得税居民测试、FIG 分开，信托及过渡安排交专项核验。",
+      "point": "区分2025年4月6日前后事件，核长期居住记录与离境后的影响。",
+      "rank": "官方指引",
+      "region": "英国",
+      "reviewBy": "2027-01-25",
+      "scope": "继承、赠与",
+      "status": "review-only",
+      "title": "HMRC · 长期英国居民与遗产税",
+      "url": "https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident"
+    },
+    "uk4": {
+      "checked": "2026-12-25",
+      "id": "uk4",
+      "issue": false,
+      "limit": "示例用于解释，法源回链 Schedule 45。",
+      "point": "按法定测试顺序整理前期居住、工作、住所和联系的证明。",
+      "rank": "官方指引",
+      "region": "英国",
+      "reviewBy": "2027-01-25",
+      "scope": "计日、证据",
+      "status": "review-only",
+      "title": "HMRC · RDR3 法定居民测试",
+      "url": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3"
+    },
+    "uk5": {
+      "checked": "2026-12-25",
+      "id": "uk5",
+      "issue": false,
+      "limit": "链接为颁布版。执行前核适用年度修订，境外资本利得另挂对应法条。",
+      "point": "境外收入救济申请及合资格新居民条件的衔接。",
+      "rank": "成文法颁布版",
+      "region": "英国",
+      "reviewBy": "2027-01-25",
+      "scope": "迁居、境外收入",
+      "status": "review-only",
+      "title": "Finance Act 2025 · Section 37",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/37/enacted"
+    },
+    "us1": {
+      "checked": "2026-12-25",
+      "id": "us1",
+      "issue": false,
+      "limit": "先确认身份年份及排除日。协定、州税和遗产税口径另核。",
+      "point": "永久居民、实质居留、首次选择及例外分支。",
+      "rank": "法典",
+      "region": "美国",
+      "reviewBy": "2027-01-19",
+      "scope": "身份、计日",
+      "status": "review-only",
+      "title": "26 USC §7701(b) · 居民与非居民",
+      "url": "https://uscode.house.gov/us/usc/t26/s7701/"
+    },
+    "us2": {
+      "checked": "2026-12-25",
+      "id": "us2",
+      "issue": false,
+      "limit": "仅凭上市地、券商或收款币种不足以选定来源规则。",
+      "point": "销售人身份、一般来源规则、营业处所及特殊财产等例外。",
+      "rank": "法典",
+      "region": "美国",
+      "reviewBy": "2027-01-19",
+      "scope": "证券、所得来源",
+      "status": "review-only",
+      "title": "26 USC §865 · 动产出售来源",
+      "url": "https://uscode.house.gov/us/usc/t26/s865/"
+    },
+    "us3": {
+      "checked": "2026-12-25",
+      "id": "us3",
+      "issue": false,
+      "limit": "§871 的在美日数条件与 §7701(b) 的身份测试分开。另核其他特别条款及协定。",
+      "point": "区分第(a)款、第(a)(2)项资本利得条件与第(b)款有效关联所得。",
+      "rank": "法典",
+      "region": "美国",
+      "reviewBy": "2027-01-19",
+      "scope": "美国非居民所得",
+      "status": "review-only",
+      "title": "26 USC §871 · 非居民个人",
+      "url": "https://uscode.house.gov/us/usc/t26/s871/"
+    },
+    "us4": {
+      "checked": "2026-12-25",
+      "id": "us4",
+      "issue": false,
+      "limit": "核双方国内法、协定资格、议定书及期间。条号不套用其他协定。",
+      "point": "居民、常设机构、营业利润、股息、特许权使用费和财产收益分支。第12条区分不动产、相关财产、持股和剩余情形。",
+      "rank": "协定原文",
+      "region": "中美",
+      "reviewBy": "2027-01-19",
+      "scope": "证券、付汇、协定",
+      "status": "review-only",
+      "title": "中美所得税协定 · 第4、5、7、9、11、12条",
+      "url": "https://www.irs.gov/pub/irs-trty/china.pdf"
+    },
+    "us5": {
+      "checked": "2026-12-25",
+      "id": "us5",
+      "issue": false,
+      "limit": "先区分个人、实体和中介。表单不替代居民身份裁定或实际扣税证据。",
+      "point": "非美国个人受益所有人身份和协定主张所需的证明。",
+      "rank": "表单说明",
+      "region": "美国",
+      "reviewBy": "2027-01-19",
+      "scope": "股息、表单",
+      "status": "review-only",
+      "title": "IRS · W-8BEN 说明",
+      "url": "https://www.irs.gov/instructions/iw8ben"
+    },
+    "us6": {
+      "checked": "2026-12-25",
+      "id": "us6",
+      "issue": false,
+      "limit": "对照 IRS 指南后，还须按适用年度和具体资产逐项判断。",
+      "point": "提交 Form 8938 不能替代 FBAR。分别核申报人、指定境外金融资产与金融账户、签字权限、门槛和申报渠道。",
+      "rank": "税局对照指引",
+      "region": "美国",
+      "reviewBy": "2027-01-25",
+      "scope": "境外账户申报",
+      "status": "review-only",
+      "title": "IRS · Form 8938 与 FBAR 对照",
+      "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+    },
+    "us7": {
+      "checked": "2026-12-25",
+      "id": "us7",
+      "issue": false,
+      "limit": "固定表单税年及修订号。与收入排除、跨期退款联动。",
+      "point": "所得分类、来源、限额、外税变更和当年填表。",
+      "rank": "表单说明",
+      "region": "美国",
+      "reviewBy": "2027-01-25",
+      "scope": "个人抵免",
+      "status": "review-only",
+      "title": "IRS · Form 1116 说明",
+      "url": "https://www.irs.gov/instructions/i1116"
+    },
+    "us8": {
+      "checked": "2026-12-25",
+      "id": "us8",
+      "issue": false,
+      "limit": "与所得税身份独立判断。资产定性及协定例外保留专业复核。",
+      "point": "非居民非公民遗产申报，资产所在地、申报责任与协定资料。",
+      "rank": "表单说明",
+      "region": "美国",
+      "reviewBy": "2027-01-25",
+      "scope": "遗产、证券",
+      "status": "review-only",
+      "title": "IRS · Form 706-NA 说明",
+      "url": "https://www.irs.gov/instructions/i706na"
+    }
+  }
+}

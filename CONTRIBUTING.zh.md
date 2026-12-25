@@ -2,7 +2,7 @@
 
 [English](CONTRIBUTING.md) | 中文
 
-感谢你愿意为 LoLR TaxLexis Harness 作出贡献！本项目是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的开源 fork，以 [MIT 许可证](LICENSE)发布。欢迎提交 issue、改进文档、开发插件以及贡献代码。
+感谢你愿意为 LoLR TaxLexis Harness 作出贡献！本项目是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的开源 fork，以 [LoLR TaxLexis Harness 软件许可协议](EULA.md)发布（源自上游 DeepSeek Harness 的部分仍依 MIT 许可）。欢迎提交 issue、改进文档、开发插件以及贡献代码。
 
 ## 贡献方式
 

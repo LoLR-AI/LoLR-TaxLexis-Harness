@@ -1,22 +1,37 @@
-MIT License
+LoLR TaxLexis Harness
+Copyright (c) 2026 北京罗格数据科技有限公司 (Beijing Luoge Data Technology Co., Ltd.)
 
-Copyright (c) 2026 DeepSeek
-Copyright (c) 2026 LoLR TaxLexis Harness contributors
+【中文】
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本项目整体依据《LoLR TaxLexis Harness 软件许可协议（免费版）》（EULA.md）授权。
+个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用；商业使用须事先
+签署书面商用授权协议，见 COMMERCIAL_LICENSE.md（商用授权说明）。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本项目 fork 自 DeepSeek Harness（https://github.com/deepseek-ai/deepseek-harness，
+Copyright (c) 2026 DeepSeek，MIT 许可）。源自 DeepSeek Harness 的部分继续依 MIT
+许可提供，原版权声明与许可声明全文保留在 THIRD_PARTY_NOTICES.md 中。第三方开源
+组件适用其各自的许可证，本协议不限制开源许可证授予您的任何权利（EULA 第 5 条）。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+LoLR TaxLexis 模型权重单独依《罗拉模型许可协议》（LICENSE.md / LICENSE_EN.md）
+授权；基座模型 Qwen4-35B-A3B 依 Apache License 2.0 许可（LICENSE-APACHE-2.0.txt，
+来源声明见 NOTICE）。生成内容仅供参考，见 DISCLAIMER.md（使用须知与免责声明）。
+
+【English】
+
+This project as a whole is licensed under the LoLR TaxLexis Harness Software
+License (Free Edition) — see EULA.md (Chinese text controls). Personal study,
+academic research, teaching and internal evaluation of up to 90 days are free;
+commercial use requires a signed written agreement — see COMMERCIAL_LICENSE.md.
+
+This project is a fork of DeepSeek Harness
+(https://github.com/deepseek-ai/deepseek-harness, Copyright (c) 2026 DeepSeek,
+MIT License). Portions derived from DeepSeek Harness remain under the MIT
+License; the original copyright notice and permission notice are retained in
+full in THIRD_PARTY_NOTICES.md. Third-party open-source components remain under
+their own licenses; nothing here limits the rights those licenses grant you
+(EULA Section 5).
+
+The LoLR TaxLexis model weights are licensed separately under the LoLR Model
+License (LICENSE.md / LICENSE_EN.md); the base model Qwen4-35B-A3B is under the
+Apache License 2.0 (LICENSE-APACHE-2.0.txt, origin notice in NOTICE). Generated
+content is for reference only — see DISCLAIMER.md.

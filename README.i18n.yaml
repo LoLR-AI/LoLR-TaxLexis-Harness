@@ -3,8 +3,8 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write README.md
 /lolr-taxlexis-harness:
-  en: d32394b70595a9cd
-  zh: 478c3b9f6b9cf28a
+  en: 93a04bdeec4020da
+  zh: f5e4866e808f7d93
 /lolr-taxlexis-harness/features:
   en: 9eb55e137a031f4b
   zh: 85c66c2a5a523e44
@@ -57,5 +57,5 @@
   en: a059ec823fbec403
   zh: 181372be80ebdca0
 /lolr-taxlexis-harness/license:
-  en: a5be7ce4a252c86e
-  zh: 03ee6a6f8c99ca90
+  en: 86f6973f0e492f93
+  zh: f2704d73a2f6e373

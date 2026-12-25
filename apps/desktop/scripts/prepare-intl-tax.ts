@@ -1,11 +1,13 @@
 /**
  * Stage the LoLR international tax engine payload into a release target.
  *
- * The engine is a sealed delivery kit kept outside this repository. Staging is
- * delegated to the kit's own `tools/pack.py`, which verifies every file against
- * the kit manifest before copying and re-verifies the copy afterwards. This
- * script owns only the destination layout and the interpreter invocation; it
- * never renames, recompresses, or rewrites a payload file.
+ * The engine is a sealed delivery kit, either tracked in the repository's
+ * `kits/intl-tax` area or kept in the legacy artifact area beside the
+ * repository. Staging is delegated to the kit's own `tools/pack.py`, which
+ * verifies every file against the kit manifest before copying and re-verifies
+ * the copy afterwards. This script owns only the destination layout and the
+ * interpreter invocation; it never renames, recompresses, or rewrites a
+ * payload file.
  */
 
 import { execFileSync } from 'node:child_process'
@@ -20,24 +22,36 @@ export const INTL_TAX_KIT_ENV = 'DSH_INTL_TAX_KIT'
 export const INTL_TAX_PYTHON_ENV = 'DSH_INTL_TAX_PYTHON'
 
 const REPOSITORY_ROOT = resolve(import.meta.dirname, '..', '..', '..')
-/** Controlled artifact area beside the repository holding the bundled delivery kits. */
+/** Git-tracked kit area inside the repository; the newest kit here wins. */
+const INTL_TAX_BUNDLED_KIT_AREA = resolve(REPOSITORY_ROOT, 'kits', 'intl-tax')
+/** Legacy controlled artifact area beside the repository, kept as a fallback. */
 const INTL_TAX_KIT_AREA = resolve(REPOSITORY_ROOT, '..', 'doc')
 
 /**
  * Newest bundled delivery kit, so a kit upgrade is a drop-in directory change.
- *
- * Kits are named `LoLR-IntlTax-Engine-D<major>.<minor>`; the highest numeric
- * version wins and a directory only counts when it carries the packer entry.
+ * The git-tracked area wins over the legacy beside-repository area.
  * @returns the absolute kit root, or undefined when no bundled kit is present.
  */
 export function bundledInternationalTaxKit(): string | undefined {
-  if (!existsSync(INTL_TAX_KIT_AREA)) return undefined
+  return newestKitIn(INTL_TAX_BUNDLED_KIT_AREA) ?? newestKitIn(INTL_TAX_KIT_AREA)
+}
+
+/**
+ * Newest kit inside one area.
+ *
+ * Kits are named `LoLR-IntlTax-Engine-D<major>.<minor>`; the highest numeric
+ * version wins and a directory only counts when it carries the packer entry.
+ * @param area - absolute directory holding zero or more delivery kits.
+ * @returns the absolute kit root, or undefined when the area holds no kit.
+ */
+function newestKitIn(area: string): string | undefined {
+  if (!existsSync(area)) return undefined
   let best: { kit: string; version: number[] } | undefined
-  for (const entry of readdirSync(INTL_TAX_KIT_AREA, { withFileTypes: true })) {
+  for (const entry of readdirSync(area, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue
     const match = /^LoLR-IntlTax-Engine-D(\d+(?:\.\d+)*)$/.exec(entry.name)
     if (match === null) continue
-    const kit = join(INTL_TAX_KIT_AREA, entry.name)
+    const kit = join(area, entry.name)
     if (!existsSync(join(kit, 'tools', 'pack.py'))) continue
     const version = (match[1] ?? '').split('.').map(Number)
     if (best === undefined || compareVersions(version, best.version) > 0) best = { kit, version }

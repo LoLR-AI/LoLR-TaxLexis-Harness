@@ -1,0 +1,5309 @@
+{
+ "schema": 1,
+ "aux": [
+  {
+   "id": "BU01",
+   "title": "26 U.S.C. § 6601: Interest on underpayment, nonpayment, or extensions of time for payment, of tax",
+   "locator": "26 USC § 6601(b)(3)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6601/",
+   "sha256": "9e3a68e7c1d1def8580af0f9199d745783737a4ece5ed7c6e44211bf5d88348b",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "BU02",
+   "title": "26 U.S.C. § 1361: S corporation defined",
+   "locator": "26 USC § 1361(b)、26 USC § 1361(c)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s1361/",
+   "sha256": "213ed8c14b9c481330e956c423d2eac762568073d1ffebeaa4d2b2c4ebfb3000",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "BU03",
+   "title": "26 U.S.C. § 108: Income from discharge of indebtedness",
+   "locator": "26 USC § 108(a)、26 USC § 108(b)、26 USC § 108(d)(7)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s108/",
+   "sha256": "f4f00baf00862f4a056693183aecd9d59c87715fa0299811f5261ea7744a9454",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "BU06",
+   "title": "26 U.S.C. § 263: Capital expenditures",
+   "locator": "26 USC § 263(a)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s263/",
+   "sha256": "0b7ef21bafa0948466bc18be5acfe7d154df96837daaf5726c67448b44223bd3",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "BU08",
+   "title": "26 U.S.C. § 7872: Treatment of loans with below-market interest rates",
+   "locator": "26 USC § 7872(c)、26 USC § 7872(f)(2)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s7872/",
+   "sha256": "2a825a53d2058f30707b2a80b73a7db7da7d58f91949271c743c7d7d31b0131d",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "BU09",
+   "title": "26 U.S.C. § 691: Recipients of income in respect of decedents",
+   "locator": "26 USC § 691(a)、26 USC § 691(c)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s691/",
+   "sha256": "c8566fd805bb2a1caf978ed272912e0bfb61580d55d3c94d34ac26e13f44df98",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "BU10",
+   "title": "26 U.S.C. § 501: Exemption from tax on corporations, certain trusts, etc.",
+   "locator": "26 USC § 501(c)(3)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s501/",
+   "sha256": "838129c269f5186fcc40d959a0e1851e55911c719057b111994a388d0f83c4e4",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "COR01",
+   "title": "26 U.S.C. § 7701: Definitions",
+   "locator": "26 USC § 7701(a)(4)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s7701/",
+   "sha256": "7a808f5f6c5f59f6cc7cbdd2f59f536b3b0ba8464cd55c81623ac7571fe34dff",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "COR02",
+   "title": "26 U.S.C. § 1361: S corporation defined",
+   "locator": "26 USC § 1361(b)(1)(C)、26 USC § 1361(b)(1)(D)、26 USC § 1361(c)(4)、26 USC § 1361(c)(5)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s1361/",
+   "sha256": "213ed8c14b9c481330e956c423d2eac762568073d1ffebeaa4d2b2c4ebfb3000",
+   "verifiedAt": "2026-12-24T21:12:34+00:00"
+  },
+  {
+   "id": "COR03",
+   "title": "26 U.S.C. § 245A: Deduction for foreign source-portion of dividends received by domestic corporations from specified 10-percent owned foreign corporations",
+   "locator": "26 USC § 245A(d)(1)、26 USC § 245A(d)(2)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s245A/",
+   "sha256": "9a9a471ad44f38efc96577a51f7aefd49768a0f737c6df5091db4d3ca17ed7fa",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "COR04",
+   "title": "26 U.S.C. § 881: Tax on income of foreign corporations not connected with United States business",
+   "locator": "26 USC § 881(a)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s881/",
+   "sha256": "c368d3c99db1b31d19b21d8a8a6763c76ed72ba52482efb24e3e5c97cfe41c70",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "COR06",
+   "title": "26 U.S.C. § 881: Tax on income of foreign corporations not connected with United States business",
+   "locator": "26 USC § 881(a)(1)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s881/",
+   "sha256": "c368d3c99db1b31d19b21d8a8a6763c76ed72ba52482efb24e3e5c97cfe41c70",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "EA-CAPACITY",
+   "title": "31 CFR § 10.30 Solicitation.",
+   "locator": "31 CFR § 10.30(a)(1)",
+   "edition": "CFR 2025-07-01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol1/xhtml/CFR-2025-title31-vol1-sec10-30.html",
+   "sha256": "9702ce8c3cf8e8886434d669339392d2733e642e87affb2fe7f8bdaf8991ed5c",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "IND07",
+   "title": "26 U.S.C. § 86: Social security and tier 1 railroad retirement benefits",
+   "locator": "26 USC § 86(b)(2)(A)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s86/",
+   "sha256": "bc77096fa5189bd62f21c5788b6951312db4b271dc439b9b6ecdc0046282f8e9",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "IP02",
+   "title": "26 U.S.C. § 135: Income from United States savings bonds used to pay higher education tuition and fees",
+   "locator": "26 USC § 135",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s135/",
+   "sha256": "68b12ab3053e8903d130bd402ffe16243efd4012de30b715ac155e3af66bd7fc",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "REP01",
+   "title": "31 CFR § 1010.350 Reports of foreign financial accounts.",
+   "locator": "31 CFR § 1010.350(a)、31 CFR § 1010.350(f)(1)",
+   "edition": "CFR 2025-07-01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol3/xhtml/CFR-2025-title31-vol3-sec1010-350.html",
+   "sha256": "1e5e42de1defd077c1c439c11670c244ffe84d05f1c2a8d4f85e95a48eca947e",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "USPR06",
+   "title": "26 U.S.C. § 6159: Agreements for payment of tax liability in installments",
+   "locator": "26 USC § 6159(c)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6159/",
+   "sha256": "1a02244328295d3efbebefa18e185f390c57af4a573569e15ade9757c7182cb7",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "USPR07",
+   "title": "26 U.S.C. § 7122: Compromises",
+   "locator": "26 USC § 7122",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s7122/",
+   "sha256": "0aaa31d739ade1d38674e4d3618d43fe9c2ebd3777433644bf745b109d36e04c",
+   "verifiedAt": "2026-12-24T21:12:35+00:00"
+  },
+  {
+   "id": "USPR08",
+   "title": "26 U.S.C. § 6702: Frivolous tax submissions",
+   "locator": "26 USC § 6702(a)、26 USC § 6702(b)(3)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6702/",
+   "sha256": "4dd9491316aa6370418b31826d343b9c6fd532a87b60c39f1a4cd85450f29f50",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "USPR10",
+   "title": "26 U.S.C. § 7525: Confidentiality privileges relating to taxpayer communications",
+   "locator": "26 USC § 7525(a)、26 USC § 7525(b)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s7525/",
+   "sha256": "c31d3cded56283475c87c2a69a0663daa5e65842c2e89c714a7473412967bb4a",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "USPR11",
+   "title": "26 CFR § 1.6662-4 Substantial understatement of income tax.",
+   "locator": "26 CFR § 1.6662-4(d)(3)(iii)",
+   "edition": "CFR 2025-04-01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xhtml/CFR-2025-title26-vol15-sec1-6662-4.html",
+   "sha256": "21fa1b2ab4dd1dab33528dafc5053838f6a66bbb304cef7e011e73aac2e59118",
+   "verifiedAt": "2026-12-24T21:12:37+00:00"
+  },
+  {
+   "id": "supplement:26-USC-6038D",
+   "title": "26 U.S.C. § 6038D: Information with respect to foreign financial assets",
+   "locator": "26 USC § 6038D(a)、26 USC § 6038D(b)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6038D/",
+   "sha256": "6430094474893b3d8f29dbea395fe78c00cacda47c30df47f351fd1761d64e6c",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "supplement:31-USC-5314",
+   "title": "31 U.S.C. § 5314: Records and reports on foreign financial agency transactions",
+   "locator": "31 USC § 5314(a)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t31/s5314/",
+   "sha256": "4fe44f4617bd1fc4bb508bd88e7067d9129eab834c5472da7089f0ad4f4d3f06",
+   "verifiedAt": "2026-12-24T21:12:36+00:00"
+  },
+  {
+   "id": "BU02",
+   "title": "Form 2553, Election by a Small Business Corporation",
+   "locator": "p. 1",
+   "edition": "Rev. December 2017",
+   "url": "https://www.irs.gov/pub/irs-pdf/f2553.pdf",
+   "sha256": "b462579a45e4ce3877019b02ee159b11d5abee6e71a5a8c9d9271daa7ec25b66",
+   "verifiedAt": "2026-12-24T21:15:29+00:00"
+  },
+  {
+   "id": "BU06",
+   "title": "Publication 946, How To Depreciate Property",
+   "locator": "pp. 22, 56 · Section 179 and recapture",
+   "edition": "2025 Returns",
+   "url": "https://www.irs.gov/pub/irs-prior/p946--2025.pdf",
+   "sha256": "07fadfb2a6ee34767d77b9a2d3a28413c4afa2d0bd2f0488fd6a4b1b9b5904c4",
+   "verifiedAt": "2026-12-24T21:15:28+00:00"
+  },
+  {
+   "id": "BU09",
+   "title": "Publication 559, Survivors, Executors, and Administrators",
+   "locator": "p. 13 · Income in Respect of a Decedent",
+   "edition": "2025 Returns",
+   "url": "https://www.irs.gov/pub/irs-prior/p559--2025.pdf",
+   "sha256": "b5ccb4c22799256eed92972cd0fea78f186be0b0d8611ed94ff91af62c9423e9",
+   "verifiedAt": "2026-12-24T21:15:29+00:00"
+  },
+  {
+   "id": "BU10",
+   "title": "Publication 334, Tax Guide for Small Business",
+   "locator": "pp. 26–27 · Direct seller",
+   "edition": "2025 Returns",
+   "url": "https://www.irs.gov/pub/irs-prior/p334--2025.pdf",
+   "sha256": "722639ba7bfd6f5348234b58d21e1afd8cb0c04895138bd5c4539142dde6c60a",
+   "verifiedAt": "2026-12-24T21:09:55+00:00"
+  },
+  {
+   "id": "COR01",
+   "title": "Instructions for Form 1120",
+   "locator": "p. 2 · Who Must File",
+   "edition": "2025",
+   "url": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+   "sha256": "49476a6f69a38a0fdb96fea1d66ddc936404e9b2eebb249da8e20830b0743358",
+   "verifiedAt": "2026-12-24T21:10:23+00:00"
+  },
+  {
+   "id": "COR03",
+   "title": "Instructions for Form 1118",
+   "locator": "pp. 12–13, 25 · Section 245A",
+   "edition": "Rev. December 2025",
+   "url": "https://www.irs.gov/pub/irs-prior/i1118--2025.pdf",
+   "sha256": "27763889bc9241a9b839ebb8137094216bf48dd6795f3d1fbf76263733c33559",
+   "verifiedAt": "2026-12-24T21:15:29+00:00"
+  },
+  {
+   "id": "COR04",
+   "title": "Publication 515, Withholding of Tax on Nonresident Aliens and Foreign Entities",
+   "locator": "p. 12 · Foreign corporations",
+   "edition": "For use in 2025",
+   "url": "https://www.irs.gov/pub/irs-prior/p515--2025.pdf",
+   "sha256": "6a892182fed47dbe5b5404002b305e49d6e34438e618c398d330200fda9ed3c3",
+   "verifiedAt": "2026-12-24T21:15:28+00:00"
+  },
+  {
+   "id": "IND07",
+   "title": "Publication 915, Social Security and Equivalent Railroad Retirement Benefits",
+   "locator": "p. 16 · Worksheet 1, line 5",
+   "edition": "2025 Returns",
+   "url": "https://www.irs.gov/pub/irs-prior/p915--2025.pdf",
+   "sha256": "44c4053dab046c737e4eadff7cf8a8d23fe55d6147bde995c6055b55af6db22b",
+   "verifiedAt": "2026-12-24T21:10:06+00:00"
+  },
+  {
+   "id": "IP02",
+   "title": "Publication 970, Tax Benefits for Education",
+   "locator": "pp. 56–57 · Chapter 9, Education Savings Bond Program",
+   "edition": "2025 Returns",
+   "url": "https://www.irs.gov/pub/irs-prior/p970--2025.pdf",
+   "sha256": "167f3d6df0d9370a3980b25b7a2e7b479ab7f336cce763d1f0c1c4962b18285e",
+   "verifiedAt": "2026-12-24T21:15:28+00:00"
+  },
+  {
+   "id": "REP01",
+   "title": "Comparison of Form 8938 and FBAR requirements",
+   "locator": "Form 8938 / FBAR comparison table",
+   "edition": "Page Last Reviewed or Updated: 19-Sep-2026",
+   "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "sha256": "373b694caf40a926e7f6f98378eaa44ca20feaa9bd86ca688a8eef53d1a3733f",
+   "verifiedAt": "2026-12-24T21:09:48+00:00"
+  },
+  {
+   "id": "USPR06",
+   "title": "IRM 5.14.1 Securing Installment Agreements (Payment Plans)",
+   "locator": "IRM 5.14.1",
+   "edition": "Effective Date (07-20-2026)",
+   "url": "https://www.irs.gov/irm/part5/irm_05-014-001r",
+   "sha256": "f0e1f3c9c8e2018f3779999b072a3bea33522ae4eb52acec31afeeef05252302",
+   "verifiedAt": "2026-12-24T21:15:30+00:00"
+  },
+  {
+   "id": "BU01",
+   "title": "26 U.S.C. § 531: Imposition of accumulated earnings tax",
+   "locator": "26 USC § 531",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s531/",
+   "sha256": "433ecadc3d20d38e6891dfed5286486b0538a196018c668cc2da94f03f18a485",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "BU06",
+   "title": "26 U.S.C. § 179: Election to expense certain depreciable business assets",
+   "locator": "26 USC § 179(d)(10)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s179/",
+   "sha256": "351d514d09d2a03a67b7941dc8dffabcc7e9bd80680b3d2467bdd57c0377a9ca",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "BU06",
+   "title": "26 U.S.C. § 280F: Limitation on depreciation for luxury automobiles; limitation where certain property used for personal purposes",
+   "locator": "26 USC § 280F(b)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s280F/",
+   "sha256": "962f31e875658e9ddb1f316dac888b6c2b1c36b4750597c699ed2888eb21d70b",
+   "verifiedAt": "2026-12-24T21:14:22+00:00"
+  },
+  {
+   "id": "BU08",
+   "title": "26 U.S.C. § 1274: Determination of issue price in the case of certain debt instruments issued for property",
+   "locator": "26 USC § 1274(d)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s1274/",
+   "sha256": "c72fc34170a1387022f36c4c313431f49a04c1c379daaed528ec47c817c6b7d0",
+   "verifiedAt": "2026-12-24T21:14:22+00:00"
+  },
+  {
+   "id": "BU10",
+   "title": "26 U.S.C. § 3508: Treatment of real estate agents and direct sellers",
+   "locator": "26 USC § 3508",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s3508/",
+   "sha256": "08529d5baf3db43bdcb0cb6f8d95feb1254da2f2b2c2f827f9d4880f6f35bf32",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "COR01",
+   "title": "26 U.S.C. § 6012: Persons required to make returns of income",
+   "locator": "26 USC § 6012(a)(2)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6012/",
+   "sha256": "398ae701aed2884999e5fabd7413553d7da21db030d20283da7bd528267088eb",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "COR04",
+   "title": "26 U.S.C. § 1442: Withholding of tax on foreign corporations",
+   "locator": "26 USC § 1442",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s1442/",
+   "sha256": "ecae02fd368d9dd26abe1cd59c5f313801108bbb79c9c1bff9acd6e0acb87c44",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "COR06",
+   "title": "26 U.S.C. § 1442: Withholding of tax on foreign corporations",
+   "locator": "26 USC § 1442(a)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s1442/",
+   "sha256": "ecae02fd368d9dd26abe1cd59c5f313801108bbb79c9c1bff9acd6e0acb87c44",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "USPR07",
+   "title": "26 CFR § 301.7122-1 Compromises.",
+   "locator": "26 CFR § 301.7122-1(b)",
+   "edition": "CFR 2025-04-01",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol20/xhtml/CFR-2025-title26-vol20-sec301-7122-1.html",
+   "sha256": "d2bc99a29ab9d4862e4b0b8b5e4f91921c1c3ca388ef5bdfe8212453650c9800",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "USPR08",
+   "title": "26 U.S.C. § 6330: Notice and opportunity for hearing before levy",
+   "locator": "26 USC § 6330(g)",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6330/",
+   "sha256": "820872fd2ea7d1839c9cd4ffecb4a2f0a8d9f3c4aced43d8f4693d32215abdf2",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  },
+  {
+   "id": "USPR11",
+   "title": "26 U.S.C. § 6664: Definitions and special rules",
+   "locator": "26 USC § 6664",
+   "edition": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "url": "https://uscode.house.gov/us/usc/t26/s6664/",
+   "sha256": "698abfaa80f57b0ec16c287e2e6e52aa63f22b88be5b7c120b386593b8410548",
+   "verifiedAt": "2026-12-24T21:14:23+00:00"
+  }
+ ],
+ "base": "1bbe6ef24b43fb1b7ddc00474b00d132035480ab7d2eae722a9856c1eec9eb7a",
+ "until": "2027-01-19",
+ "registry": {
+  "cn-home": {
+   "id": "cn-home",
+   "region": "CN",
+   "role": "法律",
+   "title": "个人所得税法",
+   "locator": "第一条",
+   "edition": "2018 年修正，2019 年起",
+   "start": 2019,
+   "end": 2026,
+   "point": "先核有无住所。无住所再按纳税年度核境内居住累计天数，不能仅凭护照认定。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html",
+   "sha256": "d528167fd4c3544cbd7c30c24559ad688fd9058caba9e7b8a6bcf615da05a57e",
+   "verified": "2026-12-24",
+   "anchors": [
+    "600163ed18715dfe5e95a4a26f16b20fbddc0ab047ecae74e50242567e96e721",
+    "f563aac46865666e75c0fb71a22a08ba867830348ca028e2f889bcd854010291",
+    "d0ec83718b03e8d20696da1454c5e9f58d07aaf420634b4a54b95d96e399cbf1"
+   ]
+  },
+  "cn-domicile": {
+   "id": "cn-domicile",
+   "region": "CN",
+   "role": "行政法规",
+   "title": "个人所得税法实施条例",
+   "locator": "第二条",
+   "edition": "2019 年起施行",
+   "start": 2019,
+   "end": 2026,
+   "point": "住所看户籍、家庭、经济利益关系形成的习惯性居住，持有住房不自动等同于有住所。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194444/content.html",
+   "sha256": "60e83f5ec71212a76081e925dae5b87bc6b518c7793f348368437323dfe50a55",
+   "verified": "2026-12-24",
+   "anchors": [
+    "3dad868de61ef2cb3d57fc01d49b763f4c5e7277e1d1777aaaafe0dec7c42c01",
+    "b1d8d08209e067b43d68ed1937c1dfb401cc78e69bd6abed128e49715471afff",
+    "b3b7091194ddc54a37ce8de089bc21c985ecb5624827c82d33eaf755ac40ec4a"
+   ]
+  },
+  "cn-days": {
+   "id": "cn-days",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "财政部、税务总局公告 2019 年第 34 号",
+   "locator": "第一、二项",
+   "edition": "自 2019 年起",
+   "start": 2019,
+   "end": 2026,
+   "point": "只对中国境内无住所个人，按每个停留日是否满二十四小时判断计日，另区分连续年度条件。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202334/content.html",
+   "sha256": "c017b2acd25ddbd63d54d596482b2b81cdb3d82f925dd74380402009f08695ef",
+   "verified": "2026-12-24",
+   "anchors": [
+    "d1524b5dbfc2fd4b908a970fe3a51cc0fd5c4531256cf406b0b516b70bb27636",
+    "27adddc3390d8e5e90b2d48cd1cd1a6a5d038e92a7e850e510005cafb836f943",
+    "c11851c4a3a8bf3178496a7475fd87bbe2f6b39af86d4f37c7bdb00480433530",
+    "bdabd28bc08f270cb5dcaa0acfc6c0df5f909613a114c7f58c8c7c5bcc4672b8"
+   ]
+  },
+  "cn-crs": {
+   "id": "cn-crs",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "非居民金融账户涉税信息尽职调查管理办法",
+   "locator": "第二、十九条",
+   "edition": "2017 年第 14 号，2017 年 7 月起",
+   "start": 2017,
+   "end": 2026,
+   "point": "适用于中国境内金融机构。新开个人账户由银行审核税收居民声明的合理性，可参照反洗钱身份资料，不能等同于个人报税或认定已欠税。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html",
+   "sha256": "26ee2096e1c3d792d63f43f77d9858adfe42b33cc479bf5fc01b75300f00d210",
+   "verified": "2026-12-24",
+   "anchors": [
+    "a661697d5833e805ef4727950bcbfacd947cb2beb7decc7bf46301923ce1db83",
+    "8dfd66ee85422cd7a441494c538cc5c42df1e712981dde7a1e2db900298e664a",
+    "d8f2fdf8fab97ee7bf1abfec67c1e6109a1f4a78f68d162719066ebeeedd40f1",
+    "ad30257960bcdc385d6218051be3d99f5ef71bd9f98e93675e31b521bbdfc661",
+    "29aa500dcffb3271ab41e564f19f7d4d996bf49f194b0c7c99f75dab28863324"
+   ],
+   "limit": "本条定位仅涉及内地金融机构及新开个人账户尽调，核对报送金额或认定应税所得须另查对应条文。"
+  },
+  "cn-crs-existing": {
+   "id": "cn-crs-existing",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "非居民金融账户涉税信息尽职调查管理办法",
+   "locator": "第十七、二十、二十一条",
+   "edition": "2017 年第 14 号，存量个人账户",
+   "start": 2017,
+   "end": 2026,
+   "point": "存量个人账户另查账户类别、非居民标识及相应证明，不能把新开户程序直接照搬。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html",
+   "sha256": "26ee2096e1c3d792d63f43f77d9858adfe42b33cc479bf5fc01b75300f00d210",
+   "verified": "2026-12-24",
+   "anchors": [
+    "6d324e3e6eb9f6ed7a8d732551c6e238dc7d1793efeac83775002ddb9dfd4fe5",
+    "ce505cfbb54c79716ecb0118a4aca6f36040b40dd535ca90e3a20e51bb484289",
+    "6deef0ef7038ffb807c9bf8b49a02a42cafb8fd3ba92345297c66836b4e567eb",
+    "e814f1839488905a500917afc0ef945b941e0c733a05887ab6268a422bc0386e"
+   ]
+  },
+  "cn-certificate": {
+   "id": "cn-certificate",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "税务总局公告 2025 年第 4 号",
+   "locator": "第一、二、八项",
+   "edition": "申请日期自 2025-04-01 起",
+   "start": 2025,
+   "end": 2026,
+   "point": "核实拟证明的居民年度、申请主体及申请日期，分支机构等另核申请人资格。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5238262/content.html",
+   "sha256": "b33d7981d013227ff228aadc9c1aec78bbdb0e64886d98a37465015fe90fd8ad",
+   "verified": "2026-12-24",
+   "anchors": [
+    "460ecc0503738fa297dcc3fe455a1adadbb29b4960ecdd5356a12429ff28a978",
+    "bf9ca89680a1bcda13a4880d3c1b97f3d47cf4ea137b91e6ba6bdc7e9b57616b",
+    "8492fda9f9319012c43ae47c93736ffdb6d7764e1c274148600da4200fa7630a"
+   ]
+  },
+  "cn-pay": {
+   "id": "cn-pay",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "税务总局、外汇局公告 2013 年第 40 号",
+   "locator": "第一项、第三项",
+   "point": "中国境内机构或个人对外单笔支付超过等值5万美元，先查是否列入备案范围、是否有例外。备案与扣税分开判断，分次支付合读补充公告。",
+   "start": 2021,
+   "edition": "部分条款已废止，须与后续修订合读",
+   "end": 2026,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194375/content.html",
+   "sha256": "862f86f3b0e36b50652d866b93eb25dd015ea3f9fd25c68e1fb7708c5ebdcedd",
+   "verified": "2026-12-24",
+   "anchors": [
+    "e48b1396039c4f0f1b11e6cdaf146f9f48ac2c0fb3aa52e878ea77cac5393ef0",
+    "ecaf4ff51a8df00360d24aa1f8a03e89edc66a877fb6b6cfc5bae92d2342e994",
+    "2c62a7500ee64f433d83c029095bd76a39f5ccfedfd74070a79282f24e66a86c"
+   ]
+  },
+  "cn-pay-update": {
+   "id": "cn-pay-update",
+   "region": "CN",
+   "role": "补充公告",
+   "title": "税务总局、外汇局公告 2021 年第 19 号",
+   "locator": "第一、二、六项",
+   "edition": "自 2021-06-29 起",
+   "start": 2021,
+   "end": 2026,
+   "point": "同一笔合同有备案义务且分次对外支付的，只需在首次付汇前办一次。另签合同则独立判断是否属于备案范围及有无免办情形。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207010/content.html",
+   "sha256": "f25d37d0ead876c3022a554bade9ab33690357ee053fb023aec45e3721a8f44a",
+   "verified": "2026-12-24",
+   "anchors": [
+    "8ddaffdc2713b17292807a9b35fd8ab18fcb1fc77bb8c43fe4c85e89e9a836ee",
+    "15d7eb2a22aef32101c88288a8c279e039ee3d7807da62dd5761ec929e31052e",
+    "50ed9db08b6b0ec03561e34e2160d04a1f58e6b0e84460dcf27596b4ecd362ac",
+    "4971d88ed4333d980381326aa6ed57f8706c4117f917464180bf826b7525ba5e",
+    "110ee7fecfa76a19f2d7ad1b886202bc23d9efd49ae6e86fdd3a9758b6508f21",
+    "b9b3580b225462fe96b5de1d6c441ec5eae5648fa0e3d1031fb4db590bd72661"
+   ],
+   "limit": "先确认交易属备案范围且无免办情形，再用合同和原备案记录核实分次付款是否确属同一笔合同。"
+  },
+  "cn-foreign": {
+   "id": "cn-foreign",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "财政部、税务总局公告 2020 年第 3 号",
+   "locator": "第三、四、六、十、十四项",
+   "point": "按所得及来源国或地区核抵免限额，另核扣除实际退还或补偿后的合格实缴税额。一般按两者较低者抵免。自取得所得的五个年度内，境外征税主体出具的所属年度凭证所载实缴额变化，按实缴变化复核抵免及补退税。一般提供所属年度完税证明、税收缴款书或纳税记录等。确实无法提供纳税凭证时，申报表或经境外征税主体确认的缴税通知书均须配对应银行缴款凭证。",
+   "start": 2019,
+   "edition": "2019 纳税年度起",
+   "end": 2026,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "sha256": "33f61b5bb0fae507c94ab261c28ee6061d5bf465deaf5535ec7310f9df454511",
+   "verified": "2026-12-24",
+   "anchors": [
+    "cc719b2b2e2efd54ec6171bfc1dd318ccda7b2235b7625110d40051d2830c5cb",
+    "db9f958ecce5a9236f568f6237b5c7154ceb9b008bddf710da873afad5879a79",
+    "118e2bbadcc69bd499a43b81db0cac61ddc427d7f6ecfcac04fece204e1695c2",
+    "fdf89f716c1a347d96b8a87252ca9d217981f1285a50f5219ce90c3f7ca249f2",
+    "ef58246d6b05bfb0c2ee476e25f712b7e841893a2dfa6c80188ba731252e6620",
+    "5e7ebd86f19ac1c93339a6e70be002613e40a25075f4e70cbc2f31d704a29814",
+    "c2f2a60b6c2fd283dea8bb0520a5fce244775e496577ec1cf163ef68a0499ead",
+    "52fc8fee117980f139cb518ba99be37a809448749c227b048556277078beaecc",
+    "056c6ecb1c91819187abbad6cc5058e386d89739096cb14d3a06d95bb4fe63e0",
+    "f2286fa997d3e4e19b95cab0a589dddf77d8bd0e69945e54f6516b96b6933f02",
+    "644dcf2558103c4e187c332a5511300ec8b20349461fd5954604b3cbe2c0e8e8",
+    "51b58ed2c788f8dfe7b899bd2f0fe25df9f3771dbe4253e26a0cdf9471c60324",
+    "1100b292f4f4af517240ed2b8f7f71e9300e91475620261b87ea3a312dae5663",
+    "cc151b10ac05c155c7845742b71c427776d5c775d2a513965b7d904d5b58e991",
+    "1ad62e51edd27dfcc144b5fd70afe94254bf2d5427416d61c82cb78363b8dc87",
+    "53d0eb0d51dc834f49b092eadcbfc2e4fd8b90cb7cd43e5fb7486889c0aff142",
+    "3a9f952e155d6a8b14a9901fa85076058f150e2ec531c2937d25868d05153c8f"
+   ],
+   "limit": "分来源地和所属年度核对退还或补偿后的合格实缴税额，复核抵免结果，实缴变动本身不改变抵免限额。",
+   "limits": [
+    {
+     "kind": "recompute",
+     "subject": [
+      "实缴",
+      "实际缴纳",
+      "已纳税",
+      "已缴税",
+      "退税",
+      "退款",
+      "返还",
+      "补偿"
+     ],
+     "target": [
+      "抵免限额",
+      "抵免上限",
+      "抵免的上限"
+     ],
+     "repair": "区分可计入的实缴税额、抵免上限与最终抵免结果。仅实缴变动时重核抵免结果，说明与上限的比较。"
+    }
+   ]
+  },
+  "cn-iit-credit": {
+   "id": "cn-iit-credit",
+   "region": "CN",
+   "role": "法律",
+   "title": "个人所得税法",
+   "locator": "第七、十三条",
+   "edition": "2018 年修正，2019 年起",
+   "start": 2019,
+   "end": 2026,
+   "point": "个人境外所得的抵免限额和申报义务分开核验。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html",
+   "sha256": "d528167fd4c3544cbd7c30c24559ad688fd9058caba9e7b8a6bcf615da05a57e",
+   "verified": "2026-12-24",
+   "anchors": [
+    "ae874b67dc2cf6a7b3a1aedc1c512979c1b7af7238910eb079b3a8869e1d2f17",
+    "9684e6b128d59a1af09953ac30633124c0d4cf858795a2da3b3d623de4a23803",
+    "7f19e6b5b7314c2c795365546c8229ade1c516722eefe49cb40a2d09f0319384"
+   ],
+   "limit": "申报义务、抵免限额和可抵免税额应分别核对，凭证种类和替代材料另查适用公告。"
+  },
+  "cn-eit-source": {
+   "id": "cn-eit-source",
+   "region": "CN",
+   "role": "行政法规",
+   "title": "企业所得税法实施条例",
+   "locator": "第七条",
+   "edition": "总局法规库现行汇编",
+   "start": 2019,
+   "end": 2026,
+   "point": "服务与特许权使用费适用不同的来源地判断，查清劳务发生地和权利让渡安排。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5194417/content.html",
+   "sha256": "7e85046e08d8354fe9854e3974a9babc9d31740f068708e7ad9e16a781064219",
+   "verified": "2026-12-24",
+   "anchors": [
+    "9ad4a846bae5b25c877d499e8dfe43b1c91e3cb2bcc59da12ca24e89d0c06ad5",
+    "f34d301a35b52db128cf3242b85c18be18cb15fae2f5fbdf46b91712049991b2",
+    "7393f6ad5f01ed694478a2ed1b2af82fe65888a66bdda3acb0fe58e43fdcd642"
+   ],
+   "limit": "先查实际授予的权利再定性，认定来源地时劳务看发生地，特许权使用费看负担或支付方所在地或个人住所地。"
+  },
+  "cn-eit": {
+   "id": "cn-eit",
+   "region": "CN",
+   "role": "法律",
+   "title": "企业所得税法",
+   "locator": "第三、三十七条",
+   "edition": "2018 年修正",
+   "start": 2019,
+   "end": 2026,
+   "point": "先区分非居民企业机构、场所、实际联系与所得来源，再判断源泉扣缴。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193018/content.html",
+   "sha256": "cf5ff1ecf9a8631d056dffc6249f1d1d3d2b7e3ab1f0400006728117aac5b044",
+   "verified": "2026-12-24",
+   "anchors": [
+    "e7b37e5c301ad288d5d044e7f4b327d8082a75de5ab01c96eb36592b8a590096",
+    "9c2f41dd3d2e8eacc8b7281fc1f3dc699792b6a975809c0d34eda9481f0ffd3e",
+    "f1c2d422811bee9dd339b40166cec1a7abfe461a1066c05c84c316397ef7779e",
+    "7ce4a08f115d21a0ea360e82bcd56e3ae05213df295db52fc17436bd2082d660"
+   ]
+  },
+  "cn-treatment": {
+   "id": "cn-treatment",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "非居民纳税人享受协定待遇管理办法",
+   "locator": "第三、七、八条",
+   "edition": "2020 年起施行",
+   "start": 2020,
+   "end": 2026,
+   "point": "协定待遇适用判断与申报、留存备查分开。具体分配条款仍需核对缔约双方和适用版本。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html",
+   "sha256": "f79e067edca59d1e9f8bdf177537a70172966943cbaa71646db3b071bee3117b",
+   "verified": "2026-12-24",
+   "anchors": [
+    "6f64e73530eaa89cfcb53754597c133662ebd9a30a93ad7a66eab8d2d8d5980b",
+    "4218609eb116523a57d92ef5956ecd53b226e89c9fac65996b45a581576501c1",
+    "8401c1bc504b37113b48ad764dd2f2c6ad39b376680af2596275228a1ee9510d"
+   ]
+  },
+  "cn-bo": {
+   "id": "cn-bo",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "税务总局公告 2018 年第 9 号",
+   "locator": "第一、二、十二项",
+   "edition": "2018-04-01 起的适用事项",
+   "start": 2018,
+   "end": 2026,
+   "point": "协定股息、利息或特许权使用费需核实所得享有人和实际支配，不能只看收款账户。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194781/content.html",
+   "sha256": "faa1d1f2f9d940f40a666b4204df83567ae59b546f038ec2ca7dbbd65dadd7e9",
+   "verified": "2026-12-24",
+   "anchors": [
+    "b817023a71332ab632862429b8e005f2d5d865145c9032bcb0a3245eb4711a6c",
+    "5f183a5f6b01f7cf62079b0be2d3149d9588312558cbf03800ca2254cdcf48e5",
+    "23f3f0962ca5d392fbd3a9a9d7e976e85e737ede1d3660bb1155e53414edc190"
+   ]
+  },
+  "cn-corp-credit": {
+   "id": "cn-corp-credit",
+   "region": "CN",
+   "role": "部门文件",
+   "title": "财税〔2009〕125 号",
+   "locator": "第四、八、九项",
+   "edition": "结合后续修订核对",
+   "start": 2017,
+   "end": 2026,
+   "point": "企业复核境外税款性质、实际缴纳、抵免限额及结转。需结合后续选择规则。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5203574/content.html",
+   "sha256": "b1a66c1a7ed7bebab4fcf3d47864b57f73dc869c0d78449e20af5ce8ad22ca49",
+   "verified": "2026-12-24",
+   "anchors": [
+    "ad9823f6881159eb5f704c0a6eebbc9d588c34b82f9e14db028dd4bcf9cfae5d",
+    "e34ecb4f7d646175c56ef31a4a30ed839502712fca66569aab00459561c18060",
+    "0c75157b8f663dd30f275e9cfa7e1949d80c206229d44fd667a617dade63a731",
+    "61e8956a24fb17db39f1c849cd75ce35604887de6e9a9aeb259cd407af0bf6e9"
+   ]
+  },
+  "cn-corp-method": {
+   "id": "cn-corp-method",
+   "region": "CN",
+   "role": "部门文件",
+   "title": "财税〔2017〕84 号",
+   "locator": "第一、四项",
+   "edition": "适用 2017 年度起",
+   "start": 2017,
+   "end": 2026,
+   "point": "企业区分分国与综合两种方法，并核验选择后连续适用的期限。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202488/content.html",
+   "sha256": "a42543adb9ecd9cd0b20dc975ce749c27ced666485898eb41a5c9e6425002901",
+   "verified": "2026-12-24",
+   "anchors": [
+    "d8eb9153e4df71547ad5ea6d1488fd75193d4c7ba84e4e79f9a6afc5a947d0d2",
+    "f1b496aabadbc85feec0363500fd0bf8e09c4e8da527f74503dac84f2afb02de",
+    "d919ecb11705bd7a7e24e81e350f50aef1d0da13b8077d96896bdeb4981648eb"
+   ]
+  },
+  "cn-employ": {
+   "id": "cn-employ",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "财政部、税务总局公告 2019 年第 35 号",
+   "locator": "第一项",
+   "edition": "自 2019 年起",
+   "start": 2019,
+   "end": 2026,
+   "point": "无住所个人要核实任职期间、境内外工作天数和收入归属，奖金与股权激励另拆所属期。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html",
+   "sha256": "183c333501c269b2a483d138e27b15899aaef152e53a2b761fa04aa3faa21eb6",
+   "verified": "2026-12-24",
+   "anchors": [
+    "1c74177f80b0ab32fe37de1efa843cd107d8793fe25226f3b70564cb1a7cd460",
+    "18c2dc8436930c91db90cb8b42814cbe835f0982bcd60294fea04bcff4d56518",
+    "4a8f2df7e63ff36408f897a47497e88eb0f0bb5418a06f44dacb05fa627f0184",
+    "f3fc9fe69fde0744d01d6ad9fbffa4625ac0b9bae75c13c21837eab792a32e48"
+   ]
+  },
+  "cn-hk-connect": {
+   "id": "cn-hk-connect",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "财政部等公告 2023 年第 23 号",
+   "locator": "第一、二项",
+   "edition": "延续政策至 2027-12-31",
+   "start": 2023,
+   "end": 2026,
+   "point": "仅核对列明互联互通渠道和所得种类。不能据此概括全部境外证券收益。",
+   "url": "https://www.mof.gov.cn/jrttts/202308/t20230822_3903656.htm",
+   "sha256": "81defaae0a11a153ecef626b4a25277ee054e614dadef4476e1958062439f997",
+   "verified": "2026-12-24",
+   "anchors": [
+    "647967b44336f60c22a55e4f56e9a0249047765d18020eda61a370991f2d4609",
+    "4c50faa4d3cc55345fd9c1e3ac2bb067ee36f66520dc12e7775e60762ddd6bcf",
+    "0176964a256805e7d491fbd724193e9e5e0eef873a17c2c874790185b2d9f56f"
+   ]
+  },
+  "cn-tp": {
+   "id": "cn-tp",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "特别纳税调查调整及相互协商程序管理办法",
+   "locator": "第十七至十九条",
+   "edition": "2017 年第 6 号",
+   "start": 2018,
+   "end": 2026,
+   "point": "可比非受控价格法、再销售价格法和成本加成法分别有适用条件，应按功能与可比性核对。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194723/content.html",
+   "sha256": "8a2776786d21276691d55a1a3c185ff50ef5867e28b7d525275ea6dfa9ae3a6d",
+   "verified": "2026-12-24",
+   "anchors": [
+    "9152780b6c8cb44f2dcc09d229b79ce6a52c79a7500affc6225811db8dfd56de",
+    "80403fee9893140355c2a645e2a80d9589ef9048f2fac4a484de8f49cd333f94",
+    "4085a7debe100fccd15798b24e4708f7ea5681370ccbee6907c1ae1c1bbf951a",
+    "5b94644d07c23f7631eb6465ba961c75c71707dfb1af1af0770c5ee36b070bc3"
+   ]
+  },
+  "us-status": {
+   "id": "us-status",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · 个人税务居民身份",
+   "locator": "居民身份判别",
+   "edition": "动态指南，需核当年例外",
+   "start": null,
+   "end": 2026,
+   "point": "非美国公民要分别核对绿卡测试和实质居留测试，还需考虑选择、身份例外和适用协定。",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status",
+   "sha256": "f154b3b963411fe94c45977b07d86c2be6f04dd0165eae9d9b3ea19ecb6e24d9",
+   "verified": "2026-12-24",
+   "anchors": [
+    "06454ec70f744e0019062034df2a06fa5fcd0695eb10e439b3e21a63d39d277d",
+    "ed51e9ec8cc90ac4c8bf8e0db98c62baea5853ef71507e0755cfecab1583c492",
+    "14b625876cc4921c80f9b57a86a10a36b7ceebc797474f67dfb30a354d652641"
+   ]
+  },
+  "us-presence": {
+   "id": "us-presence",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · 实质居留测试",
+   "locator": "计入日与例外",
+   "edition": "动态指南，需核当年例外",
+   "start": null,
+   "end": 2026,
+   "point": "核实各年度在美天数和可排除的日子，不能直接套用其他地区的居住天数口径。",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+   "sha256": "db64f1c458f8ee42da9f9eb8e40318f1bd88812c3b4f575e21d0a7e801496cfb",
+   "verified": "2026-12-24",
+   "anchors": [
+    "ed51e9ec8cc90ac4c8bf8e0db98c62baea5853ef71507e0755cfecab1583c492",
+    "3290dc426d8ca6e3a044f328ba37d2c2bc9844d17498460782f851432d4eb75d",
+    "1c78a0970aa0bf039acad5583cf31a3d92e510efab41d33266d136581a682136"
+   ]
+  },
+  "us-fbar": {
+   "id": "us-fbar",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · FBAR",
+   "locator": "Who must file",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "分别检查美国人身份、境外金融账户、财务权益或签字权以及合计价值门槛和例外。",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+   "sha256": "539ea7e8f5d6e9cb9f7cf027a2af1bff28a3f150454e6e2859d00812de770df9",
+   "verified": "2026-12-24",
+   "anchors": [
+    "1a2fc26dc7ea5a2a4748b7cb2b1ef193d96ab2c99f93092f69e63075b28d1278",
+    "ee3c65b5c7f4dd0ebed8bf046725e273e3eeed3c6776b0667b9deb6432f6c3ea",
+    "5a2bbf458101030f7759a83c6df1dd18b8b346e6583cc1f03b1756a224be9ed5",
+    "3cbfd9a7fbc76438d06458cbebd90644f69f7fa4dd8b5545fe8bcd6ad06c0d83"
+   ]
+  },
+  "us-compare": {
+   "id": "us-compare",
+   "region": "US",
+   "role": "税局对照指南",
+   "title": "IRS · Form 8938 与 FBAR",
+   "locator": "申报对象、资产和递交渠道",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "FBAR 看美国人士对境外金融账户的财务权益、签字或其他权限，按日历年内任一时点账户合计价值核门槛，另向 FinCEN 申报。Form 8938 看指定境外金融资产，随所得税申报表提交。主体、门槛和例外分别判断，不能相互替代。",
+   "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "sha256": "373b694caf40a926e7f6f98378eaa44ca20feaa9bd86ca688a8eef53d1a3733f",
+   "verified": "2026-12-24",
+   "anchors": [
+    "33df9baa20994951a9710dad0a05558b7b6bccbc7680ae47f350014f9129b305",
+    "d7c3191e4f4d4b4a43b0de75314280ac646e68e41110dc2c6f933b0480d84afe",
+    "70180ee324cd14e7fe48a28ded23d0dc81a59047da6b8011d5465d4847f71db6",
+    "4ecc0f520f1f34a1bfd7ae600ee55accbe58ab2497f5a6966f33ca7c191ab020",
+    "75eb6224d3db03d60e086ff50a2466ede784a8e7075d38f8d9fd81ad4e23bccd",
+    "1a2fc26dc7ea5a2a4748b7cb2b1ef193d96ab2c99f93092f69e63075b28d1278",
+    "654783eac93f48621f425eb1c585903505a327a539a0fb5c14b035769cc533c9",
+    "ee3c65b5c7f4dd0ebed8bf046725e273e3eeed3c6776b0667b9deb6432f6c3ea",
+    "4bbc5a631c23468ab77165f2dfc3007f48342dd9d3456178a5c7f51bfb52c156",
+    "91e02d73f53c7818e64311b21fe032eb35c8627d1948fba573161fe1df060862"
+   ],
+   "limit": "先分清申报主体，汇总全部适用境外账户核对权益或权限，再按指定境外金融资产另核门槛和例外。"
+  },
+  "us-credit": {
+   "id": "us-credit",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · Foreign Tax Credit",
+   "locator": "境外所得排除与抵免",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "先核实国外税款是否合格，再剔除已排除收入对应的税额，避免重复享受。",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit",
+   "sha256": "b82a0f08d6f486132aaf6b97606ae3b2e0675ae50c5ed82d4fc20da853828132",
+   "verified": "2026-12-24",
+   "anchors": [
+    "4e4998f85704c50d496ea9b94d3397c88effda8507938e16b46d36429145ac8a",
+    "56898622aa0cd946bde420a449427176fdffcc1c599b4092a2c1ed33aa3d2268"
+   ]
+  },
+  "us-fbar-rule": {
+   "id": "us-fbar-rule",
+   "region": "US",
+   "role": "联邦法规",
+   "title": "31 CFR § 1010.350",
+   "locator": "(a)、(f)(1)",
+   "edition": "年度汇编 2025 版，需核变动",
+   "start": 2025,
+   "end": 2025,
+   "point": "境外账户的财务权益及签字或其他权限分别核对，并核实列明的例外。",
+   "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol3/xhtml/CFR-2025-title31-vol3-sec1010-350.html",
+   "sha256": "1e5e42de1defd077c1c439c11670c244ffe84d05f1c2a8d4f85e95a48eca947e",
+   "verified": "2026-12-24",
+   "anchors": [
+    "27a1d60c5e8d165f41786dbbd72c2014994bdb8616a63372ff700204870cb06b",
+    "51fdb9ac46b5f2ec770f0503c6007a676594fae613ea434f41b7a0d258e9e160"
+   ]
+  },
+  "us-8938-law": {
+   "id": "us-8938-law",
+   "region": "US",
+   "role": "成文法",
+   "title": "26 USC § 6038D",
+   "locator": "(a)、(b)",
+   "edition": "众议院汇编截至 2026-12-17，119-155 除外",
+   "start": 2026,
+   "end": 2026,
+   "point": "核对指定境外金融资产及报告范围，另查门槛和适用例外。",
+   "url": "https://uscode.house.gov/us/usc/t26/s6038D/",
+   "sha256": "6430094474893b3d8f29dbea395fe78c00cacda47c30df47f351fd1761d64e6c",
+   "verified": "2026-12-24",
+   "anchors": [
+    "1745340b0daf2c256dc7b3da132a47bf53a5f8473743847cce038ed96b712c51",
+    "434956680da48bce0261dae78cbd991c96a29940f7a68d16292094d2477d75a2"
+   ],
+   "limit": "本处仅列个人报告原则和指定资产范围，涉及实体时另核实体资格条款及适用申报指引。"
+  },
+  "us-5314-law": {
+   "id": "us-5314-law",
+   "region": "US",
+   "role": "成文法",
+   "title": "31 USC § 5314",
+   "locator": "(a)",
+   "edition": "众议院汇编截至 2026-12-17，119-155 除外",
+   "start": 2026,
+   "end": 2026,
+   "point": "核对境外金融机构关系的法定报告依据，申报细节需结合实施法规。",
+   "url": "https://uscode.house.gov/us/usc/t31/s5314/",
+   "sha256": "4fe44f4617bd1fc4bb508bd88e7067d9129eab834c5472da7089f0ad4f4d3f06",
+   "verified": "2026-12-24",
+   "anchors": [
+    "a8abea46c48f105b9a5635b5e18b29512c67159b6fe0e77546661b0f46bb3b83",
+    "7f26104f77a7ce477546cd1ea99b6c99b5eb079e3ec9238583314eccea00440a"
+   ]
+  },
+  "sg-crs": {
+   "id": "sg-crs",
+   "region": "SG",
+   "role": "税局指南",
+   "title": "IRAS · 账户持有人与 CRS",
+   "locator": "账户持有人应提供的信息及按需补证",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "先核对适用的税务居民地区及相应税号（如适用）。金融机构可能要求解释或补充证明材料，按具体要求提供。",
+   "url": "https://www.iras.gov.sg/taxes/international-tax/common-reporting-standard-%28crs%29/basic-information-for-account-holders-of-financial-institutions",
+   "sha256": "13501f99e5116eaff767b2d6927069dfdd8a7a166c4ab4123c0e978af5733d69",
+   "verified": "2026-12-24",
+   "anchors": [
+    "2deac29c9782f7c612279ab0d2d1000274fc6f209c7ec521a98cd74cc15e6570",
+    "2eca726dfb3759471a118b5b140c8873195b36fc598c93f50b80e4a856413b57",
+    "adc31d818526cfe313a86479e1f116c68609b97fcbe71be0742b09801cfb8d2f",
+    "a53ecd1642f24497dc48d61d2db5beacc6bd0a323e5fe6eb648058b1f6b08196",
+    "2c58601ab8b1c2f11fd14f863451bafecab80a15f2aaab4eade338b2132736a1"
+   ],
+   "limit": "区分自证所需的全部税务居民地信息与银行按需索取的佐证，按具体来函核实需补充的材料。",
+   "limits": [
+    {
+     "kind": "mandatory",
+     "subject": [
+      "必须",
+      "一律",
+      "务必",
+      "均须",
+      "都要",
+      "都须",
+      "必交",
+      "必需"
+     ],
+     "target": [
+      "佐证",
+      "证明",
+      "附件"
+     ],
+     "repair": "把身份信息与按需补证区分开，不要把可能索取的证明一律写成必交。"
+    }
+   ]
+  },
+  "sg-status": {
+   "id": "sg-status",
+   "region": "SG",
+   "role": "税局指南",
+   "title": "IRAS · 个人税收居民身份",
+   "locator": "按在新加坡工作或停留情形判断",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "应结合实际停留、受雇期间等核实适用的居民判定路径，区分一般规则与特殊情形。",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+   "sha256": "06f5d54dcd1c581c9c274db8ec6ac507e8dbe00b1ab0134563f5cfd0931abea6",
+   "verified": "2026-12-24",
+   "anchors": [
+    "bac796fd530fce4f8089b79e15bcb69270603d84c4de698725e98e39aa940cce",
+    "6be5a3f4552ef8a0e707f21526df0cd3a3a1278b8d67414694f1f0bb1a25fe98",
+    "712bd11ec99589f484fcc716a9f1d2c0e9d85fab6b80ae7f23b9c20adf14b494"
+   ]
+  },
+  "hk-crs": {
+   "id": "hk-crs",
+   "region": "HK",
+   "role": "税局问答",
+   "title": "香港税务局 · 金融账户资料自动交换",
+   "locator": "自我证明及税务居民身份",
+   "edition": "动态指南",
+   "start": null,
+   "end": 2026,
+   "point": "香港金融机构的账户尽调与个人纳税申报分开，按涉及地区核对税务居民及自我证明。",
+   "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "sha256": "8e7e0bc35292ef8d508bf74f99c3792a9f8b928cb3f6fee0cf855d0309858ace",
+   "verified": "2026-12-24",
+   "anchors": [
+    "2deac29c9782f7c612279ab0d2d1000274fc6f209c7ec521a98cd74cc15e6570",
+    "2eca726dfb3759471a118b5b140c8873195b36fc598c93f50b80e4a856413b57",
+    "bcd3a888401fba8a4b040456cbc53acfab3c7e1de94a1a4d55ba5a8f852a4ea6"
+   ]
+  },
+  "uk-fig": {
+   "id": "uk-fig",
+   "region": "UK",
+   "role": "税务指南",
+   "title": "HMRC · 四年境外收入与利得制度",
+   "locator": "Who can claim relief",
+   "edition": "自 2025-04-06 起",
+   "start": 2025,
+   "end": 2026,
+   "point": "先核英国居民起始税年与此前连续非居民期间，按税年核适用窗口和申领选择。",
+   "url": "https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime",
+   "sha256": "6530728ac25e74c9e393ae2868f85651f4b4353fb1c7d546d61efcde63145ecf",
+   "verified": "2026-12-24",
+   "anchors": [
+    "88766ce0da218bd1aeb3d0e2ab37a02049b69a4220277cdbb0232b8695e3e894",
+    "1c7c653e3a2d39f915f9dbfbdc0223c6fbf51c81347607f4199d89c7a6569e79",
+    "5151d8d53f1f39dd4893c03c70ab9e0ecf8e5ec0749d5f68de35e243b0df4b75"
+   ]
+  },
+  "cn-classified": {
+   "id": "cn-classified",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "财政部、税务总局公告 2020 年第 3 号",
+   "locator": "第一项第五目、第二项第三目、第三至四、七、十项",
+   "point": "中国居民个人取得境外公司股息，这类股息单独计税，在取得所得次年3月1日至6月30日申报。境外已扣税不免除申报义务。按来源国或地区核对依法实缴的所得税、抵免限额和相应凭证。",
+   "start": 2019,
+   "edition": "2019 纳税年度起",
+   "end": 2026,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "sha256": "33f61b5bb0fae507c94ab261c28ee6061d5bf465deaf5535ec7310f9df454511",
+   "verified": "2026-12-24",
+   "anchors": [
+    "6a726fcbcaa417555db87f98d92e73664739ea315b0fe8eea6f1288e6c8df87e",
+    "b4954c862f3fa92803197fc9c733ced66be737182239eeafac5dda892f1bce5d",
+    "4ece5302c0ed2c921026423ca0f7b2e84e8fbecfbbc40eaac6e1172275813159",
+    "541361cd41ac7867927bbc2fee83c967a1a9ab28e37831bd20870d8d18b6bc21",
+    "55d229a9767a5da789012f4a351853942fef22597625dc98928962bc55eaa84a",
+    "db9f958ecce5a9236f568f6237b5c7154ceb9b008bddf710da873afad5879a79",
+    "d2f01069dc5ad3e80fda04bfba6f878dc43a7be45c3a4fc69caecadde983369c",
+    "660f165a91844703bfe9bfef84f8878e6e188111f48498646d84b9b7cede2e1d",
+    "5777e87973c845291a3f332ec19fe654fa55583d86190f527b362d95d225b118",
+    "0bebbcf0af8fa07c8351329f72450de004e25bceb6762b87e04543c85fd2adaa"
+   ],
+   "limit": "先按所得类别判断合并或单独计税，境外股息的处理不能推广至境外综合所得或经营所得。",
+   "limits": [
+    {
+     "kind": "generalized",
+     "subject": [
+      "境外所得",
+      "境外收入",
+      "海外收入",
+      "境外收益"
+     ],
+     "target": [
+      "单独计税",
+      "单独计算税款",
+      "分开计税"
+     ],
+     "repair": "陈述该类所得的具体规则，勿扩大至其他所得类型。"
+    },
+    {
+     "kind": "merge",
+     "subject": [
+      "股息",
+      "分红",
+      "红利"
+     ],
+     "target": [
+      "综合所得",
+      "工资",
+      "汇算清缴"
+     ],
+     "repair": "分类所得申报与综合所得汇算分开解释。"
+    }
+   ]
+  },
+  "hk-disclosure": {
+   "id": "hk-disclosure",
+   "region": "HK",
+   "role": "税局指南",
+   "title": "香港税务局 · 税务居民身分及税务编号",
+   "locator": "多地税务居民与自我证明",
+   "point": "一人可能同时是多个税务管辖区的居民。填写自我证明时须列明全部税务居民地和相应税务编号（如适用），分别核对当地规则。",
+   "start": null,
+   "edition": "现行办事说明",
+   "end": 2026,
+   "url": "https://www.ird.gov.hk/chs/tax/aeoi/res_tin.htm",
+   "sha256": "11fe7819b23d7c3dd33efeec5660ff4957df970008fa63fd938b6e1d88035f60",
+   "verified": "2026-12-24",
+   "anchors": [
+    "8f098062405479302ec3ba489947239fb8782df2d1a7f2bf5320899e4c67c437",
+    "4ed773b6e782e08b3a4822af149f77d8a4f35937b4ce7b460726519ad7f66b81"
+   ],
+   "limit": "逐地核实税务居民身份并列全适用地区及对应税号，身份证号码用作税号不能证明只有一处税务居民地。"
+  },
+  "us-day-exclusion": {
+   "id": "us-day-exclusion",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · Substantial presence test",
+   "locator": "Exempt individual",
+   "point": "此处豁免指特定在美日期不计入实质居留测试，不能推出免征所得税。学生须另核签证类别、遵守签证要求及适用年限等条件。",
+   "start": null,
+   "edition": "现行办事说明",
+   "end": 2026,
+   "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+   "sha256": "db64f1c458f8ee42da9f9eb8e40318f1bd88812c3b4f575e21d0a7e801496cfb",
+   "verified": "2026-12-24",
+   "anchors": [
+    "1c78a0970aa0bf039acad5583cf31a3d92e510efab41d33266d136581a682136",
+    "bb02983af4ecf28a73931532b5d53da257470ee4c1faa642a4dd29aaf1c437d3",
+    "ebb83ddac9209da193e98445a74dafa3fac76eef91f0f740f8a3031084ef3801"
+   ]
+  },
+  "us-fbar-filing": {
+   "id": "us-fbar-filing",
+   "region": "US",
+   "role": "税局指南",
+   "title": "IRS · FBAR",
+   "locator": "When to file / How to file",
+   "point": "一般通过 FinCEN 的 BSA E-Filing 系统提交 Form 114。通常于次年4月15日到期，未赶上会自动延至10月15日，无须单独申请。纸质申报须先获准，旧表已废止，特定延期另核。",
+   "start": 2025,
+   "edition": "2025 年度起的普通申报查阅，特殊延期另核",
+   "end": 2026,
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+   "sha256": "539ea7e8f5d6e9cb9f7cf027a2af1bff28a3f150454e6e2859d00812de770df9",
+   "verified": "2026-12-24",
+   "anchors": [
+    "834664b754c88674b0908c2e91649003fd5adcb4fbeca92d64ede59007141220",
+    "5c12b02ff1b76678a8bc33c1c3e83d3aec5036202e30fb2825b55a74754011b5",
+    "afa0cefb7acaf7782cd02ad4a81e29fc72a97ddad962e46f6e925d1f6d871860",
+    "4b55e30e53eb3d248cb794ffee3120d1c1299eaf64700df99290d75adf8fbc83",
+    "adbdc5b9cb878bef978507a622127c7258fb3d7b9c6823529ce28775b07fffb0",
+    "8b7ff387d513cd56756ffea09d0dc50950efb2f2bf143e489e146463cec20730",
+    "b80cd861051aa5903ae63197c8a1e586800bfb3c45b8e3ab44e5892aa93f5975"
+   ]
+  },
+  "crs-standard": {
+   "id": "crs-standard",
+   "region": "INT",
+   "role": "国际组织说明",
+   "title": "OECD · Tax residency",
+   "locator": "Tax residency 开头三段",
+   "point": "居留权或国籍不能自动确定税务居民地。按各地法律判断，CRS 自我证明披露所有税务居民地。此处为标准说明，属地办理另查。",
+   "start": null,
+   "end": 2026,
+   "edition": "公开页面核读，非属地法规",
+   "url": "https://www.oecd.org/en/networks/global-forum-tax-transparency/resources/aeoi-implementation-portal/tax-residency.html",
+   "sha256": "38a29e19d1468ee6419b8d5ce9d310f80acfb901e17527cdd4adcc46c2da7c87",
+   "hashScope": "public-reader-excerpt",
+   "verified": "2026-12-24",
+   "anchors": [
+    "09e015cf5c1d193cd4d9a81368e804fcd5754409320e9b7bcc96ca6d3be822d1",
+    "1d37b4d6dad7c3d489b6ffa58417fbabf2af073cd6745a0af6fc79a2f48d417b",
+    "0434eb556e5ade7729eeb2ec66315025d56a1e0888c0da9b9a481e62d54d6442"
+   ]
+  },
+  "uk-fig-origin": {
+   "id": "uk-fig-origin",
+   "region": "UK",
+   "role": "税务指南",
+   "title": "HMRC · 四年境外收入与利得制度",
+   "locator": "制度实施日期",
+   "edition": "仅用于核对实施起点",
+   "start": 2025,
+   "end": 2026,
+   "point": "英国四年境外收入与利得制度自 2025 年 4 月 6 日实施。不能据此确定更早年度适用的其他规则。",
+   "url": "https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime",
+   "sha256": "6530728ac25e74c9e393ae2868f85651f4b4353fb1c7d546d61efcde63145ecf",
+   "verified": "2026-12-24",
+   "anchors": [
+    "0841dd246f8f791f9aa9cc7acbc1318419336e3b71e4c987e51c8171d70488ad"
+   ],
+   "boundaryOf": "uk-fig",
+   "names": [
+    "FIG",
+    "四年境外收入与利得制度"
+   ]
+  },
+  "cn-crs-proceeds": {
+   "id": "cn-crs-proceeds",
+   "region": "CN",
+   "role": "部门公告",
+   "title": "非居民金融账户涉税信息尽职调查管理办法",
+   "locator": "第三十五条第五项",
+   "edition": "2017 年第 14 号，2017 年 7 月起",
+   "start": 2017,
+   "end": 2026,
+   "point": "内地报送机构以代理人、中间人或名义持有人身份办理时，托管账户中的相关销售或赎回收入按总额报送。该字段本身不证明投资净收益或漏报。",
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html",
+   "sha256": "26ee2096e1c3d792d63f43f77d9858adfe42b33cc479bf5fc01b75300f00d210",
+   "verified": "2026-12-24",
+   "anchors": [
+    "9d0c220b62c6a30c6f4e49dd9696add49c74d984b60a6c2dd79f923f757e7cd1",
+    "b34547adb79967e0f9a71b1440558266f1b8d66d04eb1a1e04dfb3ee63d8ece7",
+    "aa03f0256860bac4350fbac4da84264e33526089cdbfb8cff4df357d4de40b2e",
+    "812e7b723ed88dc1bf5a91478ef7f4d4bfc33d15b3994abab0a7c586e78ae9ca"
+   ],
+   "limit": "区分金融机构报送金额与当事人应税所得。账户、交易、成本费用和实际申报需另行核实。"
+  },
+  "us-irc-6213": {
+   "id": "us-irc-6213",
+   "region": "US",
+   "role": "法律",
+   "title": "26 U.S.C. § 6213 · 向美国税务法院请愿",
+   "locator": "§6213(a)及(b)(1)",
+   "edition": "美国众议院法典汇编至 2026-12-12 公法 119-162（119-155 除外），按通知寄发年度核对",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://uscode.house.gov/us/usc/t26/s6213/",
+   "point": "法定补税通知寄发后通常90日内向美国税务法院请愿，寄给身在境外者为150日。末日周末或华盛顿特区法定假日顺延，不晚于通知列明的请愿截止日也视为及时。",
+   "limit": "核对寄发日、收件人境外事实及通知所列日期。特殊中止、延期与逾期救济另核。",
+   "terms": [
+    "6213",
+    "6212",
+    "法定补税通知",
+    "补税通知书",
+    "税款差额通知",
+    "Notice of Deficiency",
+    "90日",
+    "150日",
+    "寄发日",
+    "请愿期限",
+    "税务法院",
+    "纳税法院",
+    "境外收件人",
+    "顺延",
+    "CP3219A"
+   ],
+   "anchors": [
+    "254dc1bb6bc87e5105dda0c10bf2b22aa4e08bb4f7e107534cfbf88a0ab9dcbe",
+    "ad30e7e2a1394b49d4ade6500cf199a55d652e274f594f29c8fecd3363ab654a",
+    "830581c9834ab9d9c64c0501986a3e15107e293d372707b31ae831c0f0ed1251"
+   ],
+   "sha256": "24b4bfbc8c1fa386271d57017a826ad801b2d09ea14d83934c57e2127ec36522",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "90日",
+    "150日"
+   ],
+   "operator": {
+    "kind": "days_after",
+    "durations": [
+     "90日",
+     "150日"
+    ]
+   }
+  },
+  "us-aur-cp3219a": {
+   "id": "us-aur-cp3219a",
+   "region": "US",
+   "role": "官方解释",
+   "title": "TAS · Notice CP3219A – AUR Notice of Deficiency",
+   "locator": "What does this mean to me?、第3–4项及 Respond to the Letter",
+   "edition": "纳税人权益服务局，2023-12-06 发布，2026-05-12 更新",
+   "start": 2024,
+   "end": 2026,
+   "url": "https://www.taxpayeradvocate.irs.gov/notices/cp-3219a/",
+   "point": "CP3219A为法定调整通知，应核对完整报告。未解决异议可及时直接向美国税务法院请愿。回函或与国税局协商不延长请愿期限。",
+   "limit": "限此类通知。具体寄发日、90日或150日及例外查第6213条，逾期争议另核。",
+   "terms": [
+    "CP 3219-A",
+    "CP3219A",
+    "90-Day Letter",
+    "法定补税通知",
+    "漏报",
+    "税务审查",
+    "回函",
+    "争议税款",
+    "协商",
+    "税务法院",
+    "请愿书",
+    "Form 5564",
+    "放弃异议"
+   ],
+   "anchors": [
+    "81ee1e000339c39a4ff323b8a24b8d7110c546917c7ea8fb715af8381a0bb223",
+    "d9e309bc010ca2eba34f63cef0a882231374b72eaa2a45efc51255f08b67ddb7",
+    "62f22addd0edd62f316ec84ef30fea25b8dcf598e1f49e011cfcea26a9ff7ca8"
+   ],
+   "sha256": "8606a8c2289548fb6dbf0144bf26509f64de454ee3e3cd09729003995d25870f",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-tax-court-filing": {
+   "id": "us-tax-court-filing",
+   "region": "US",
+   "role": "法院办事指引",
+   "title": "United States Tax Court · Frequently Asked Questions",
+   "locator": "Filing（请愿截止日、递交渠道）及 Representation（自诉、法院执业资格）",
+   "edition": "美国税务法院在线指引，2026-12 查阅，按实际递交时规则核实",
+   "start": 2026,
+   "end": 2026,
+   "url": "https://www.ustaxcourt.gov/petitioners-help/",
+   "point": "个人可自行请愿或委托获准在该院执业者。普通授权书不赋予出庭资格，电子提交按美国东部时间核期并保留回执。",
+   "limit": "境外邮戳及私人递送条件须另核。IRS的2848表不能代替法院执业资格。",
+   "terms": [
+    "United States Tax Court",
+    "美国税务法院",
+    "纳税法院",
+    "请愿",
+    "提交时间",
+    "东部时间",
+    "DAWSON",
+    "电子递交",
+    "邮戳",
+    "出庭",
+    "自诉",
+    "代理资格",
+    "2848",
+    "授权书"
+   ],
+   "anchors": [
+    "32d2b1d136c567ca341562e90a296707f92d72cdb143de9b6104aae4d44aa8ec",
+    "1036eca55a820a1b0426d5e39177fbc1a34e3a8d7dba6f0537b913a7dcb58284",
+    "de721b199874ebaadec33aacfdc35131e60ea6d41ae00195d948470db9ef5aac"
+   ],
+   "sha256": "3b752c69eea61ac20c8df7dc1b89fa8937d04d8da258feaa0606d5db1fe4742a",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-irs-8821": {
+   "id": "us-irs-8821",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · Instructions for Form 8821",
+   "locator": "Purpose of Form",
+   "edition": "IRS 2021年9月修订版，2026年12月核对在线说明",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.irs.gov/instructions/i8821",
+   "point": "8821表仅限列明事项和期间的信息查阅与接收，不能据此代为辩护、签署同意书或代理交涉。",
+   "limit": "协助处理国税局税务事项时不适用上述120日要求。代理须另核2848表及资格。",
+   "terms": [
+    "Form 8821",
+    "8821表",
+    "Tax Information Authorization",
+    "信息授权",
+    "税务资料",
+    "查阅",
+    "接收资料",
+    "税务代理",
+    "转委托",
+    "签署豁免",
+    "120日",
+    "2848"
+   ],
+   "anchors": [
+    "923c8bad5fcfcc54d38b23183225f757debb6611d6dc96ee45e91a7f610d2af1",
+    "b50f00925e31ff911f8d8c13d92a7e02cf533b49da061e5489ca777da358d208",
+    "d42111e63dab434c616d7053b8e8a53330940a1090567276b2edad56ff451c9a"
+   ],
+   "sha256": "726921e2f054800e78fe85a8676dfc8c988fb038d9f0806fabb18f4fe3b7d481",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "8821表"
+   ]
+  },
+  "us-irs-2848": {
+   "id": "us-irs-2848",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · Instructions for Form 2848",
+   "locator": "Purpose of Form",
+   "edition": "IRS 2021年9月修订版，2026年12月核对在线说明",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.irs.gov/instructions/i2848",
+   "point": "在美国国税局前代理须核实代理人资格和列明事项、期间的有效授权，一般使用2848表。法院代理资格另核。",
+   "limit": "仅查阅可用8821表。无签字栏时核实际编制人，法院出庭资格另查。",
+   "terms": [
+    "Form 2848",
+    "授权委托书",
+    "Power of Attorney",
+    "IRS代理",
+    "代理权限",
+    "未注册报税人",
+    "未注册制表人",
+    "行政上诉",
+    "报税员",
+    "PTIN",
+    "AFSP",
+    "8821",
+    "代签"
+   ],
+   "anchors": [
+    "fca1ab84783b6b3f9eb5035861c07168d3c1d7acaf3e17c9f8bef59709124b6b",
+    "5fd25de48143f130d40bafd50155e07efcb92ffc20fa9f8a0b845cbb5678f4ce",
+    "e4073a110e23412374ca364a3abfa08dc027563765bef4ab425c1ae77aa88c58"
+   ],
+   "sha256": "d547a3cef40c135f39c7f79c41bc15763be26762d659d715582a4c5190ae0623",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "2848表"
+   ]
+  },
+  "ca-regulation-105": {
+   "id": "ca-regulation-105",
+   "region": "CA",
+   "role": "税务机关解释",
+   "title": "CRA · Tax treatment of non-residents who perform services in Canada",
+   "locator": "第105条扣缴、缴解与T4A-NR年报",
+   "edition": "CRA 2009-10-30 页面，普通非雇佣服务扣缴规则与 RC4445 Rev. 26 交叉核对",
+   "start": 2010,
+   "end": 2026,
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/rendering-services-canada/tax-treatment-non-residents-who-perform-services-canada.html",
+   "point": "非居民在加拿大履行的非雇佣服务通常按毛额预扣15%，减免需税局书面通知。次月15日或之前缴解，次年2月底前报T4A-NR及汇总表。预缴不同于最终税额。",
+   "limit": "按服务履行地点判断。雇员、特殊演艺及简化减免另查，不凭协定主张直接停扣。",
+   "terms": [
+    "Regulation 105",
+    "Reg 105",
+    "R105",
+    "第105条",
+    "加拿大非居民",
+    "服务费",
+    "境内履约",
+    "劳务费",
+    "佣金",
+    "毛额",
+    "15%",
+    "代扣代缴",
+    "预扣",
+    "书面减免",
+    "T4A-NR",
+    "预缴",
+    "最终税负"
+   ],
+   "anchors": [
+    "6a2dcb8065f3ae699d142d68e8b5ef81065ec0a491dada31e64a35a643d1bed1",
+    "f6405a20095d4ae0783ed187b66e67de52f77fa5ab369266b7e7dabfbc5d1e4b",
+    "10b02c9273ee072c1ea718eacba85dd51f10cba2b0ec7a336b551c662d599b60"
+   ],
+   "sha256": "b2aaaf9bb3d55214116664767db6a5b80d7a754b7a2ac90663d82c310f3700e3",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "15%",
+    "次月15日",
+    "次年2月底"
+   ],
+   "operator": {
+    "kind": "withholding",
+    "percent": "15%",
+    "unit": "加元",
+    "region": "加拿大",
+    "local": [
+     "加拿大",
+     "在加",
+     "安大略",
+     "不列颠哥伦比亚",
+     "阿尔伯塔",
+     "魁北克",
+     "温哥华",
+     "多伦多",
+     "蒙特利尔",
+     "卡尔加里",
+     "渥太华"
+    ],
+    "currencies": [
+     "cad"
+    ]
+   }
+  },
+  "ca-ic75-allocation": {
+   "id": "ca-ic75-allocation",
+   "region": "CA",
+   "role": "税务行政通函",
+   "title": "CRA · IC75-6R2 非居民在加服务付款预扣",
+   "locator": "Part I 第1–3、24–26、29、32–34、60段",
+   "edition": "2005-02-23 修订通函，RC4445 Rev. 26 仍引为参考。仅取分摊、差旅及申请指引",
+   "start": 2005,
+   "end": 2026,
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic75-6/required-withholding-amounts-paid-non-residents-providing-services-canada.html",
+   "point": "跨境合同可凭合同及相关文件作有依据的合理分摊并留存，仅加拿大境内服务部分通常预扣15%。无法分摊并留证时，税局建议按全部款项预扣。",
+   "limit": "全额扣缴是无分摊佐证时的建议。勿沿用第4段已被美加第五议定书删除的旧协定条款。",
+   "terms": [
+    "IC75-6R2",
+    "非居民服务",
+    "Regulation 105",
+    "跨境合同",
+    "履行地",
+    "合理分摊",
+    "加拿大境外",
+    "加拿大境内",
+    "差旅费",
+    "报销",
+    "付款凭证",
+    "混合合同",
+    "安装服务",
+    "预扣减免",
+    "R105",
+    "30日",
+    "T4A-NR"
+   ],
+   "anchors": [
+    "99825c54395c7cb02405d02a0e956bc5bfd66506fbc7d13f219b71589ada5ab9",
+    "60df132f21f85e1505fde1cdda715d686aafb51dc64959f96e27369acf44e79f",
+    "ccddbfe1b548237106fa6d78b4614b048792696356f85b41baa39cb14c89dadf"
+   ],
+   "sha256": "50d1082febff44870ea9e36b328395e4746fcba2b5dbbb450332b2bbf94db6aa",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "ca-t4a-nr": {
+   "id": "ca-t4a-nr",
+   "region": "CA",
+   "role": "官方填表说明",
+   "title": "CRA · RC4445 T4A-NR – Payments to Non-Residents for Services Provided in Canada",
+   "locator": "Is this guide for you、Due date、When to remit、Boxes 18/20/22/23、收款人副本及申报期限段",
+   "edition": "RC4445(E) Rev. 26，2026年版",
+   "start": 2026,
+   "end": 2026,
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4445/t4a-payments-non-residents-services-provided-canada.html",
+   "point": "在加非雇佣服务扣款通常最迟于支付或贷记次月15日汇达，年中结业则限结业后7日。次年2月底前报T4A-NR并给收款人两份副本，申报末日逢周末顺延。18栏报境内服务毛额，合理代付或报销差旅单列20栏，22栏报实扣税，未扣留空。23栏书面减免填1，双方办妥适用的R105-S简化减免填2。",
+   "limit": "按支付年度核版本。普通雇员薪酬、董事费查T4，非居民影视演员的相关表演费查NR4。",
+   "terms": [
+    "RC4445",
+    "T4A-NR",
+    "T4ANR",
+    "次月15日",
+    "次年2月底",
+    "收入凭单",
+    "收款人副本",
+    "汇缴",
+    "汇总表",
+    "服务费",
+    "毛额",
+    "差旅",
+    "减免",
+    "R105-S",
+    "Box 18",
+    "Box 20",
+    "Box 22",
+    "Box 23"
+   ],
+   "anchors": [
+    "d07ce00705545176051a0d01a6c438b2fec9b323a33b43ff90778f5006048946",
+    "b618197a66b147e42d54e6923baeb21036793643b2d039995c3f5fef21d2c46a",
+    "1910a6b6ea12ac8a0348c736c80809c6dc8d6045f2c61aabab5e293fe88cb877"
+   ],
+   "sha256": "caa214ac3be42da06f93e07e06f062765665d9b6ea83269c5a9c857c0aafeb6f",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-ca-protocol-2007": {
+   "id": "us-ca-protocol-2007",
+   "region": "US-CA",
+   "role": "税收协定议定书",
+   "title": "美加所得税协定第五议定书 · Income from Employment",
+   "locator": "第10条 · 第12页",
+   "edition": "2007-09-21 签署，2008-12-15 生效（美国财政部 HP-1327）。一般其他税种适用于2009年起开始的税年，源扣一般自2009-02-01起支付或贷记",
+   "start": 2010,
+   "end": 2026,
+   "url": "https://home.treasury.gov/system/files/131/Treaty-Canada-Pr2-9-21-2007.pdf",
+   "point": "第五议定书第10条修改受雇所得条款。停留日数按在有关财政年度开始或结束的任意12个月合计，不以跨年归零。金额条件与日数等条件是替代关系。",
+   "limit": "另核协定居民、保留征税权及特殊职业。第12条删除原第XVII条，勿沿用旧预扣例外。",
+   "terms": [
+    "美加税收协定",
+    "加美协定",
+    "美国加拿大",
+    "Article XV",
+    "第十五条",
+    "第15条",
+    "受雇所得",
+    "受雇报酬",
+    "雇佣所得",
+    "工资薪金",
+    "跨境工作",
+    "183天",
+    "183日",
+    "任意十二个月",
+    "10000",
+    "一万元",
+    "常设机构负担",
+    "代付",
+    "第五议定书",
+    "2007修订"
+   ],
+   "anchors": [
+    "97a3caaefb5b3065cd2d880f9eb8ea2949c7903416f9c0eb617a800ce317a80a",
+    "967e0c70be1af1e8291ac650659059930f4f404af926997c4b351dab6c4e557e",
+    "194594b75653c8d0cb8288b38ed60de97834181ce4e21f429df0991e0306cb61"
+   ],
+   "sha256": "18c8ccc8f21079f5d3fd87d8976928f603f027571735d3ae17bea4ad7f000030",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-irc-6038a": {
+   "id": "us-irc-6038a",
+   "region": "US",
+   "role": "法律",
+   "title": "26 U.S.C. § 6038A · 外资持有公司的信息与记录",
+   "locator": "§6038A(a)–(d)",
+   "edition": "美国众议院法典汇编至 2026-12-12 公法 119-162（119-155 除外），选取2017年修订后的年度",
+   "start": 2018,
+   "end": 2026,
+   "url": "https://uscode.house.gov/us/usc/t26/s6038A/",
+   "point": "外国人直接或间接持有至少25%的表决权或价值时核查关联交易信息申报。未按要求申报或留存资料，通常每个违规年度罚25000美元，接到通知后持续违规还可能追加。",
+   "limit": "须再核应报告交易及填表例外。获认可的合理原因可影响履行期限及90日起点。",
+   "terms": [
+    "6038A",
+    "Form 5472",
+    "美国公司",
+    "外资持有",
+    "外国股东",
+    "25%",
+    "投票权",
+    "股票价值",
+    "归属持股",
+    "关联方",
+    "关联交易记录",
+    "罚款",
+    "25000美元",
+    "逾期未报",
+    "合理原因",
+    "90天"
+   ],
+   "anchors": [
+    "9ec4079ed39fa1650c23efbfc2c7002690ff4749307456aef26d193c16cd1d8e",
+    "a7cf43c2cd9653658c930ef165bdda75cdc339a452073e05ba607b13a3a54242",
+    "f0bc16947c6fb1657563b8e95b4c61a52e8049d205bc7424373f0314cde72990"
+   ],
+   "sha256": "935e19772416f3ced1044470d6d958246d7db6b55b6faf3bdb4b88cc0ff853a7",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "25%",
+    "25000美元"
+   ]
+  },
+  "us-irs-5472": {
+   "id": "us-irs-5472",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · Instructions for Form 5472",
+   "locator": "Who Must File / Part IV",
+   "edition": "2024年12月修订，配用2023年12月版表。逐方申报及附报规则与2026年12月版交叉核对，栏次按实际表版",
+   "start": 2024,
+   "end": 2026,
+   "url": "https://www.irs.gov/pub/irs-prior/i5472--2024.pdf",
+   "point": "达到外资门槛的美国公司无豁免时，对每个有应报交易的关联方分别填5472表。购销及服务费分列，随所得税表按时提交，含有效延期。",
+   "limit": "区分报告公司、关联方和应报告交易。忽略实体办延期用7004表填1120代码，并核专用递交方式。",
+   "terms": [
+    "Form 5472",
+    "信息申报",
+    "关联交易",
+    "报告公司",
+    "境外关联方",
+    "外国母公司",
+    "每一关联方",
+    "reportable transaction",
+    "25%",
+    "单成员LLC",
+    "忽略实体",
+    "出资",
+    "分配",
+    "形式1120",
+    "pro forma",
+    "7004",
+    "延期",
+    "漏报",
+    "借款",
+    "贷款",
+    "利息",
+    "关联融资"
+   ],
+   "anchors": [
+    "963777cde55016540853ebf0f3e4989c390e3d8cf22cffb1169946ef2120abb2",
+    "718ad671af63969ae9388c4549e5b54a16ff64063e9a9255399bc5834223d300",
+    "1c3e598af977af205093a4151d4e3295ac45af2a0cfff2d09b03e70913379188"
+   ],
+   "sha256": "a2493d8dd967b9ec085984d1e6123dc408522d1f03fe19c9acfe546e755b7ac3",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "5472表"
+   ]
+  },
+  "us-irs-1120": {
+   "id": "us-irs-1120",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · Instructions for Form 1120 (2025)",
+   "locator": "Who Must File / When To File",
+   "edition": "2025纳税年度版，按税年选用，含2026年到期的2025年度申报",
+   "start": 2025,
+   "end": 2025,
+   "url": "https://www.irs.gov/instructions/i1120",
+   "point": "普通美国境内公司即使亏损通常仍须报1120表。一般为税年结束后第4个月15日，周末或法定假日顺延。特殊税年另核。",
+   "limit": "先核实体税务分类及会计期。单成员LLC通常忽略，外资全资持有者另核5472附报。",
+   "terms": [
+    "Form 1120",
+    "美国公司所得税",
+    "C公司",
+    "无应税收入",
+    "零申报",
+    "日历年",
+    "会计年度",
+    "财年",
+    "第4个月15日",
+    "六月结账",
+    "短税年",
+    "7004",
+    "申报截止日",
+    "5472",
+    "LLC"
+   ],
+   "anchors": [
+    "4287c450c4277fc8865debf1a5d5664b75b1a5ddbf0fef318175d5ed6041e91a",
+    "2c8b04ea4dccd337f0be297de00a0162bd05c991dcc8222f3a9061b3a9c5293f",
+    "c7eb488116331a717729b96b03c063c520e089c31d186237fd0db042b7fb92d4"
+   ],
+   "sha256": "3c26624c84801d4c03c893ee833311200bc6a7897d9a40bf7a32953dbb4cc375",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "1120表"
+   ],
+   "operator": {
+    "kind": "due_month",
+    "month": 4,
+    "day": 15
+   }
+  },
+  "us-irs-7004": {
+   "id": "us-irs-7004",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · Instructions for Form 7004",
+   "locator": "Purpose of Form / When To File",
+   "edition": "2025年12月修订，含2026年开始的税年及6月结账过渡规定",
+   "start": 2025,
+   "end": 2026,
+   "url": "https://www.irs.gov/instructions/i7004",
+   "point": "一般按申报表在原到期日或之前正确提交7004表申请自动延期，通常延6个月。缴税期限不随申报延期，特殊结账期另核。",
+   "limit": "1120-POL及特定境外主体另核。核对实体名称、识别号和表格代码，按原到期日缴税。",
+   "terms": [
+    "Form 7004",
+    "1120",
+    "公司所得税",
+    "自动延期",
+    "延期申报",
+    "延期缴税",
+    "缴税期限",
+    "6个月",
+    "六个月",
+    "7个月",
+    "六月结账",
+    "短税年",
+    "估税",
+    "原截止日"
+   ],
+   "anchors": [
+    "5df7482bb2af7454572e742e16126dc9eba6a0c101d29751305b4897dc2e39e1",
+    "627f3efe99dd9453bad0a9cfe3039f83ff8be36394f0ab5abc0134cc53db8bc8",
+    "f6a80eb1e7c3273499412f0f3644e64a4fc995115286418c5e960bc5e28b5aeb"
+   ],
+   "sha256": "a8b4984f8d887fba4d20b6c266176e68f680b1f0b35ff1a586d11eb21666c712",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "7004表",
+    "6个月"
+   ],
+   "operator": {
+    "kind": "extend",
+    "duration": "6个月"
+   }
+  },
+  "us-irc-911": {
+   "id": "us-irc-911",
+   "region": "US",
+   "role": "法律",
+   "title": "26 U.S.C. § 911 · 境外劳动所得排除",
+   "locator": "§ 911(a)、(b)(1)–(2)、(d)(1)–(4)、(d)(6)–(7)",
+   "edition": "美国众议院法典汇编至 2026-12-12 公法 119-162（119-155 除外），年度限额依所属年度核定",
+   "start": 2018,
+   "end": 2026,
+   "url": "https://uscode.house.gov/us/usc/t26/s911/",
+   "point": "美国公民须有境外税务工作地及相应境外居所，并满足涵盖完整税年的真实居住测试或连续12个月内至少330个完整境外日测试，方可选择合格境外劳动所得排除。",
+   "limit": "另核条约下居民资格、战区支持等例外及选择效力。排除额与住房项目合计受限。",
+   "terms": [
+    "IRC 911",
+    "§911",
+    "FEIE",
+    "Foreign earned income exclusion",
+    "Form 2555",
+    "海外自雇",
+    "境外劳务",
+    "外国劳动所得排除",
+    "税务工作地",
+    "生活居所",
+    "真实居住",
+    "330天",
+    "330个完整日",
+    "利息",
+    "境外所得",
+    "外国税收抵免"
+   ],
+   "anchors": [
+    "57d608af7dd22900218ae81b671938cb187abe9703d878e67f5e2f9915d225b3",
+    "f5e0203a46b6a0101900b419d675dc53720e6a2a9a60eda86c25ac4998c01655",
+    "6125bc1e0b545d8596601e73852615dba0a7ad0d126a577a20a3f395cc26cb03"
+   ],
+   "sha256": "48ef35ef2bad8e7c20649ce34decb28c72f0bdf60e23c9142ae2ae7873eabd8a",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "12个月",
+    "330个完整境外日"
+   ]
+  },
+  "us-irc-1402": {
+   "id": "us-irc-1402",
+   "region": "US",
+   "role": "法律",
+   "title": "26 U.S.C. § 1402 · 自雇净收益与自雇收入",
+   "locator": "§ 1402(a) 首段、(a)(11)–(12)、(b)(1)–(2) 及 (c)",
+   "edition": "美国众议院法典汇编至 2026-12-12 公法 119-162（119-155 除外），仅取自雇一般规则",
+   "start": 2018,
+   "end": 2026,
+   "url": "https://uscode.house.gov/us/usc/t26/s1402/",
+   "point": "自雇收益须按经营净收益和法定调整单独核算。境外劳动所得排除不减少美国自雇收益。",
+   "limit": "先核自雇或雇员身份。非居民外国人、社保协定、教会雇员等另核，勿用营业额直接套门槛。",
+   "terms": [
+    "IRC 1402",
+    "1402(a)(11)",
+    "911(a)(1)",
+    "海外自雇",
+    "自雇税",
+    "SE tax",
+    "自雇净收益",
+    "境外劳动所得排除",
+    "FEIE",
+    "400美元",
+    "工资占用",
+    "社保上限",
+    "Schedule SE",
+    "净利润"
+   ],
+   "anchors": [
+    "e0078708171cd9902c2fca061c6b299081a436dca1daec86dff2b7f590e5aa4d",
+    "615a97b1a3964ddc5805dd1c61f91a6abacc44998bcb496453cfd27890ef2a0c",
+    "beca5acc5b3b87870d166ffbfc0732b90ac56f1f10efd2e6239a00cc107cd82a"
+   ],
+   "sha256": "2b6e83fb4f11118fb99982df38b13289a8ef0b24bbe61bcaf6e25b80f5817a05",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-schedule-se-2025": {
+   "id": "us-schedule-se-2025",
+   "region": "US",
+   "role": "官方填表说明",
+   "title": "IRS · 2025 Instructions for Schedule SE (Form 1040)",
+   "locator": "PDF第1页 What’s New、Who Must File Schedule SE，第2页 U.S. Citizens or Resident Aliens Living Outside the United States 及 Exception",
+   "edition": "2025纳税年度，限额、协定国清单及申报栏次均限本年",
+   "start": 2025,
+   "end": 2025,
+   "url": "https://www.irs.gov/pub/irs-prior/i1040sse--2025.pdf",
+   "point": "在境外自雇的美国公民或居民通常仍须核算自雇税，按2025年Schedule SE核算预留。社保协定豁免须另核适用范围和参保证明。",
+   "limit": "协定国清单不证明个人免税，须核协定覆盖及生效期。境外机构不发证明时按说明联系美国社保署。",
+   "terms": [
+    "Schedule SE",
+    "SE附表",
+    "1040",
+    "400美元",
+    "176100",
+    "自雇税",
+    "海外自雇",
+    "社保协定",
+    "社会保障协定",
+    "双重缴纳",
+    "参保证明",
+    "Certificate of Coverage",
+    "豁免",
+    "Schedule 2",
+    "911",
+    "境外所得排除"
+   ],
+   "anchors": [
+    "da237298c24256ee05219e096de7c04ee3e9ce3124c841a80b0942c9b6e87f4b",
+    "0b6a3577e5719fb2dace314818da8d9317e2917710d1d4278cd28f90902b8790",
+    "0de6f4366ecd4a1f860ee43032d8f6ac8725e3e4fca93435156895405875e76c"
+   ],
+   "sha256": "ea9e3120706f9d5e21ce1c6cbec256b5e2e2bf02c44759773d9236462cf4d800",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "cn-remit-40": {
+   "id": "cn-remit-40",
+   "region": "CN",
+   "role": "税务规范性文件",
+   "title": "服务贸易等项目对外支付税务备案公告（2013年第40号）",
+   "locator": "效力注释，第1条第1款、第2条第1款、第3、9、12条",
+   "edition": "2013-09-01施行，2018年第31号修改，2021-06-29部分条款废止",
+   "start": 2013,
+   "end": 2026,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194375/content.html",
+   "point": "单笔超过等值5万美元的规定项目原则上备案。境内机构在境外发生的差旅、会议、商品展销等费用属于免办项目，备案与税款缴纳须分开判断。",
+   "limit": "等值5万美元本身未超标。2021年6月29日起勿套用原第2条第2款逐次备案规定。",
+   "terms": [
+    "对外支付税务备案",
+    "对外付汇",
+    "服务贸易",
+    "备案金额",
+    "5万美元",
+    "免办",
+    "境外会议费",
+    "进出口佣金",
+    "专有权利使用",
+    "源泉扣缴",
+    "40号公告"
+   ],
+   "anchors": [
+    "4352a23ee7e5ff9359fb5f1bfda27a5808210c310a41b839c9734430a1364b07",
+    "fa07b51322c8b5393e7cc851dd445d4598fcdb28c74ae3300bfd2d10d10933ef",
+    "b690d93126bec61e16ba7bb233dae5b7b9b2cdcd68fcf981129d6b5c69e1d39d"
+   ],
+   "sha256": "862f86f3b0e36b50652d866b93eb25dd015ea3f9fd25c68e1fb7708c5ebdcedd",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "5万美元"
+   ]
+  },
+  "cn-remit-19": {
+   "id": "cn-remit-19",
+   "region": "CN",
+   "role": "税务规范性文件",
+   "title": "服务贸易等项目对外支付税务备案补充公告（2021年第19号）",
+   "locator": "第1至6条，特别是第1、2、6条",
+   "edition": "国家税务总局、国家外汇管理局2021-06-29发布并施行",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207010/content.html",
+   "point": "同一合同多次支付只在首次符合条件的付汇前备案一次，可在线或到办税厅办理。自2021年6月29日起原逐笔备案条款废止。",
+   "limit": "须合读40号公告的单笔门槛及既有例外。银行付汇审核与实际纳税义务需另核。",
+   "terms": [
+    "19号公告",
+    "对外支付税务备案",
+    "同一笔合同",
+    "分期支付",
+    "首次付汇",
+    "多次付汇",
+    "境内再投资",
+    "非贸易非经营性付汇",
+    "免备案",
+    "电子税务局",
+    "验证码"
+   ],
+   "anchors": [
+    "6edcd442f141b41348a6c505e7c5d31d9671e8557f84a50541acd7a4b3efdd3c",
+    "e90bef8bb1dbe383049eca430620cc725479da99e1993ec3855f3c805224bfad",
+    "7a4a74e2f221b00db4b335a725fe9ac441189718c2e1f9ee840f05fb2964dae7"
+   ],
+   "sha256": "f25d37d0ead876c3022a554bade9ab33690357ee053fb023aec45e3721a8f44a",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "2021年6月29日"
+   ]
+  },
+  "cn-remit-guidance": {
+   "id": "cn-remit-guidance",
+   "region": "CN",
+   "role": "税务总局政策解读",
+   "title": "国家税务总局办公厅解读对外支付税务备案补充公告",
+   "locator": "第2至4问及第6、7问",
+   "edition": "2021-07-02发布，解释2021年第19号公告",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810760/c5166114/content.html",
+   "point": "单笔不超过等值5万美元无需备案。同一合同首次超过门槛的支付前办理，已办后续不重复，不能按总价或累计金额判断。",
+   "limit": "适用于列入备案范围且无免办事由的付款。须先确认是否同一合同，解读未授予拆分支付的许可。",
+   "terms": [
+    "首次付汇含义",
+    "对外支付税务备案",
+    "同一合同多次支付",
+    "第一次超过",
+    "单笔支付",
+    "5万美元",
+    "累计金额",
+    "新旧衔接",
+    "备案表修改",
+    "作废"
+   ],
+   "anchors": [
+    "89ca36347f0db9fd044588446f005fa6d49f0de12c8985456bf02f7acd883390",
+    "b99c4f0a03e46a4c565f8b56e47e958454f9d8262a19743d36a8390dc8ecb7ff",
+    "c0dc5c9cb3c4257f10e7aae4687aefb3d879a96f90e71c77494cc3cc4816ece9"
+   ],
+   "sha256": "1aa0fea4ee5b8593cec23d747e5bdb01e89caaa406b37c9f9545f0c145203ea8",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-dac7-operator": {
+   "id": "eu-dac7-operator",
+   "region": "EU",
+   "role": "欧盟指令",
+   "edition": "理事会指令(EU) 2021/514，平台规则自2023-01-01适用",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/eli/dir/2021/514/oj/eng",
+   "title": "DAC7 数字平台运营者与相关活动",
+   "locator": "第2条第1款，新增附件V第I节A(1)至(11)、第III节A(3)至(4)",
+   "point": "核查平台是否实际连接买卖双方、促成应报活动。仅处理付款、刊登广告或跳转引流的纯技术服务有排除条件。",
+   "limit": "须核运营者与欧盟的联系、逐年证明无应报卖方的排除及合格非欧盟运营者、等效交换安排。",
+   "terms": [
+    "DAC7",
+    "平台运营者",
+    "非欧盟平台",
+    "支付处理",
+    "广告引流",
+    "个人服务",
+    "有偿活动",
+    "不动产出租",
+    "交通工具出租",
+    "商品销售",
+    "欧盟平台报送"
+   ],
+   "anchors": [
+    "dd3c7bd3f3594beafebaf225e19141d13fbdb6438380ee566d72d27097f25db0",
+    "5e1508f6fc36184e989e2d2d4b456fc86768b40cbddd12056ac145e17225407f"
+   ],
+   "sha256": "9560c4dd47a83829a1ad1e82a7fecb62120de7c8b30e79d4848ec506c080b70d",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-dac7-exclusions": {
+   "id": "eu-dac7-exclusions",
+   "region": "EU",
+   "role": "欧盟指令",
+   "edition": "理事会指令(EU) 2021/514，平台规则自2023-01-01适用",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/eli/dir/2021/514/oj/eng",
+   "title": "DAC7 应报卖方与商品销售排除",
+   "locator": "新增附件V第I节A(10)、B(1)至(4)、C(6)至(9)，第II节A、D、E",
+   "point": "适格平台上个人销售商品的排除须同年同时满足少于30次且总对价不超过2000欧元。个人短租不适用该商品排除。其他卖方排除条件另核。",
+   "limit": "30次本身不满足次数条件，恰好2000欧元满足金额条件。此项排除不适用于个人服务，也不规定免税额。",
+   "terms": [
+    "DAC7",
+    "应报卖方",
+    "活跃卖家",
+    "Excluded Seller",
+    "商品销售",
+    "有形商品",
+    "30笔",
+    "少于30次",
+    "2000欧元",
+    "平台对价",
+    "日历年",
+    "租赁房源"
+   ],
+   "anchors": [
+    "dea0cfbec02f830355d1d3910f1f6c707853255504f9439099342077d7ac9d0b",
+    "f5e0ffd13c22dd258375ab299a4a770bef76e9572883f03a5bf7351da741c3a4"
+   ],
+   "sha256": "9560c4dd47a83829a1ad1e82a7fecb62120de7c8b30e79d4848ec506c080b70d",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "30次",
+    "2000欧元"
+   ]
+  },
+  "eu-dac7-data": {
+   "id": "eu-dac7-data",
+   "region": "EU",
+   "role": "欧盟指令",
+   "edition": "理事会指令(EU) 2021/514，平台规则自2023-01-01适用",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/eli/dir/2021/514/oj/eng",
+   "title": "DAC7 年度报送、季度对价与卖方副本",
+   "locator": "新增附件V第I节A(10)、第II节B至F、第III节A(1)至(7)、B(1)至(3)",
+   "point": "平台核报身份、税收居民国、季度对价、活动次数与费用等，出租按房源核查。对价按平台已知或合理可知的实付或记账口径，法定扣减项目另核。",
+   "limit": "分季度列数，按年报送。身份认证服务、重复报送豁免及等效交换须核适用年度规则和国内法。",
+   "terms": [
+    "DAC7",
+    "平台年度报送",
+    "卖方副本",
+    "1月31日",
+    "季度汇总",
+    "净对价",
+    "费用佣金税款",
+    "TIN",
+    "账户标识",
+    "出租天数",
+    "税收居民国",
+    "入账"
+   ],
+   "anchors": [
+    "a5195c867d238f7e4c7bda3a8d19c2c9f1cb1af6a869f3b08a226d62f5e846e1",
+    "5d265db8cd85ab0fef4a5b51fe6b53b4cdd9de427e7937052ddbd435a3360c2d"
+   ],
+   "sha256": "9560c4dd47a83829a1ad1e82a7fecb62120de7c8b30e79d4848ec506c080b70d",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-dac7-followup": {
+   "id": "eu-dac7-followup",
+   "region": "EU",
+   "role": "欧盟指令合并参考文本",
+   "title": "DAC7 卖方资料缺失与平台漏报后续程序",
+   "locator": "指令2011/16/EU附件V第II节C(3)、第III节A(3)、第IV节A(2)、B至D、F(7)",
+   "edition": "2026-01-01合并本，所摘第IV节程序自2023-01-01适用",
+   "start": 2026,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/eli/dir/2011/16/2026-01-01/eng",
+   "point": "平台首次索取尽调资料后又提醒两次，卖方仍未提供，且已满60天，平台应关户并阻止重新注册，或暂扣对价至补齐。平台须留存尽调和报送记录，期限为报告期末后5至10年。报送不全或不准由成员国跟进。第III节A(3)所指非欧盟平台经单一注册国两次催报仍未履行，注册国须在第二次提醒后满30天至90天内撤销注册。",
+   "limit": "卖方欠资料与平台逾期未报各有程序，不可混用时间窗。补报、更正、处罚须查成员国实施法。",
+   "terms": [
+    "DAC7",
+    "平台漏报",
+    "卖方资料缺失",
+    "尽职调查",
+    "60天",
+    "两次提醒",
+    "暂停付款",
+    "关户",
+    "更正",
+    "补报",
+    "撤销注册",
+    "记录保存"
+   ],
+   "anchors": [
+    "82544b8c2c0bf35dcacfab2e284a38b2fddc4ec84709748c47230f91e72ba742",
+    "47259e5c30ff918502c2cd0cde563e03585abc68819ac7973c6c11007a43cbd8",
+    "4b11467bc320adee35ac82f5f0b94531706fc6c86b027644eba1124afc4abe25"
+   ],
+   "sha256": "e2da8fd7d328dda98d9dfeb7f6c1360ccf11532bd4a1dbeec7ccb4ae663cd7ad",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-dac7-tax": {
+   "id": "eu-dac7-tax",
+   "region": "EU",
+   "role": "欧盟委员会官方说明",
+   "title": "欧盟委员会 DAC7 平台数据与卖方所得征税",
+   "locator": "Main provisions、Rationale、Taxation of income earned by sellers",
+   "edition": "欧委会税务与关税同盟总司动态说明，涉及2023年起平台报送",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/dac7_en",
+   "point": "DAC7约束信息报送与交换，不直接判定卖方应税所得。应按成员国国内法另核实际所得和申报情况。",
+   "limit": "平台报送状态不足以认定卖方应税或免税，也不能仅凭平台对价计算应税利润、税额。",
+   "terms": [
+    "DAC7",
+    "信息交换",
+    "国家税法",
+    "平台报送数据",
+    "卖方所得",
+    "所得税",
+    "增值税",
+    "应税利润",
+    "免税",
+    "税负",
+    "不新增税种"
+   ],
+   "anchors": [
+    "cd195d7db7ff5acef0e81b2ff4a285e476566648365bc394ff24b2b8b830dffe",
+    "7d2aace7a7c9b516a31a6546a5c74d3aa1e8caabfef2c812d6e1761527ba9a70"
+   ],
+   "sha256": "01d38e1ec38cb20c43410d7acf4c386bfc0e34ea1690a9ebe0d819637a5e0705",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-vat-virtual-2025": {
+   "id": "eu-vat-virtual-2025",
+   "region": "EU",
+   "role": "欧盟修正指令",
+   "title": "理事会指令(EU) 2022/542 虚拟活动供应地修订",
+   "locator": "欧盟公报L 107/1，第1条第(1)、(2)项、第3条第1款、第5条",
+   "edition": "2022-04-06公布生效，第53、54条修订自2025-01-01适用",
+   "start": 2025,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022L0542",
+   "point": "自2025年1月1日起，虚拟出席不适用第53条实体入场规则。非应税客户的虚拟活动另查第54条。",
+   "limit": "2025年前的供应另查当期文本与成员国实施法。B2B排除第53条后仍须判断第44条等规定。",
+   "terms": [
+    "欧盟VAT",
+    "2022/542",
+    "活动入场",
+    "线上参会",
+    "虚拟参加",
+    "线上直播",
+    "B2B",
+    "B2C",
+    "非应税人",
+    "活动供应地",
+    "2025年1月1日",
+    "第53条",
+    "第54条"
+   ],
+   "anchors": [
+    "83331855c4f840dfd4af9896353850c9b9ecd21205f040473060b069009ab1d3",
+    "b3185ca6e73bd2d271e373ce52fa9dcf0941981ffb3a36a7ddc5e2f5b709df80",
+    "1fc241cd9cb76e302fe9e83c7650126cd4631e0bd13b4077c2204b1633347d5b"
+   ],
+   "sha256": "d3c2bf66cb379044ec13fae962608e21b664546aa37cbdadd02acffae55f111b",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "2025年1月1日"
+   ]
+  },
+  "eu-vat-events": {
+   "id": "eu-vat-events",
+   "region": "EU",
+   "role": "欧盟指令合并参考文本",
+   "title": "增值税指令2006/112/EC 活动供应地与接收方缴税",
+   "locator": "第43至45、53、54(1)、59a、192a、193、194、196条",
+   "edition": "2025-03-20英文合并本，活动条款按2025-01-01起适用的修订",
+   "start": 2025,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006L0112-20250320",
+   "point": "应税企业购买实体活动入场按活动地判断。虚拟参会无其他特别规则时依第44条看企业受领机构所在地。非应税客户适用不同规则。",
+   "limit": "第196条不自动适用于实体入场。一般B2C按第45条看提供方营业地或提供服务的固定机构，先核特别条款及属地实施法。",
+   "terms": [
+    "欧盟增值税",
+    "VAT",
+    "实体入场",
+    "展会",
+    "线上参会",
+    "活动举办地",
+    "B2B",
+    "B2C",
+    "固定机构",
+    "客户营业地",
+    "反向征税",
+    "反向计税",
+    "第44条",
+    "第53条",
+    "第54条",
+    "第196条"
+   ],
+   "anchors": [
+    "993a22416170788cb856d26ccf0131310a850a1dba7211d32e09b0e860e609ff",
+    "59f0321a95ac70fd760ff1f423437a67e3de2392aace5a2bd40af756cb8f6ed8",
+    "dca716dc7e8a4596c159ae95992ddd133cdeb6fc798554ae9aabb8aa7a496e6e"
+   ],
+   "sha256": "f91b5922cd9029d0b5133fddd7fa048aec4d4552e99dd37eb7fac84a4613a733",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-vat-education": {
+   "id": "eu-vat-education",
+   "region": "EU",
+   "role": "欧盟实施条例合并参考文本",
+   "title": "实施条例(EU) 282/2011 入场、电子服务与远程教学",
+   "locator": "第7条第1款、第2款(f)、第3款(j)，第32、33条及附件I第5项(a)至(b)，第65条",
+   "edition": "2025-04-14英文合并本，所摘定义自2011-07-01适用",
+   "start": 2011,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2011/282/2025-04-14/eng",
+   "point": "凭票或付款取得参加特定活动的权利包括参加会议和研讨会。单纯使用场馆、实时授课和自动电子服务应分别定性。",
+   "limit": "先辨实际交付方式。电子服务定义不能代替活动供应地判断，虚拟参加另核2025年起的第53、54条。",
+   "terms": [
+    "VAT",
+    "活动入场",
+    "门票",
+    "辅助服务",
+    "中介",
+    "线上培训",
+    "线上授课",
+    "录播",
+    "自动化教学",
+    "远程教学",
+    "电子服务",
+    "人工干预",
+    "虚拟课堂",
+    "研讨会",
+    "282/2011"
+   ],
+   "anchors": [
+    "a7f8eb47222ffa719d82d6fecee069e7ae6a2a72b222316f3a3f867efb37b139",
+    "7b7499e33e725c76f29edca4a96b7d28ac5e504a9e822ea63e9b6a5961a859dd",
+    "49fe2a691aa75311aed27a01f98d0bb417308cf71d2925d54d4a1a2b1b8d4035"
+   ],
+   "sha256": "a0095479d3cac160c5cd8cef9fc2ee0ddcb2194358203fb28ece0cd0f87b0e69",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "eu-vat-srf": {
+   "id": "eu-vat-srf",
+   "region": "EU",
+   "role": "欧盟法院判决",
+   "title": "Skatteverket v Srf konsulterna AB（C‑647/17）",
+   "locator": "第13至15、21至36段及判决主文，重点第24至28、35至36段",
+   "edition": "2019-03-13欧盟法院第五庭，解释经2008/8/EC修订的第53条",
+   "start": 2019,
+   "end": 2026,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0647",
+   "point": "C-647/17案确认，须到场的专业培训可属付费入场。预先报名付款不改变该定性。虚拟出席须核交易时适用的另行规定。",
+   "limit": "判决基于现场参与，不能扩张至全部培训、定制咨询或虚拟参加。线上供应须另核适用年度法律。",
+   "terms": [
+    "欧盟VAT",
+    "Srf konsulterna",
+    "C-647/17",
+    "教育活动",
+    "研讨会",
+    "培训课程",
+    "现场参加",
+    "预先登记",
+    "预付款",
+    "入场权",
+    "供应地",
+    "第53条"
+   ],
+   "anchors": [
+    "a8d43049e95f8f56cc43f1ca359eb32759d35a236e8ddcc68d273004b3b687dc",
+    "aefd365aa889a64a155b484fc6b038dfadf72b85808c64349a74dc540c331ab8",
+    "0338315fa408b5cd24d7965aaab67a0e3064ba8b0b04ec2210c8f712e8e9c24b"
+   ],
+   "sha256": "333b2b45915c3cf25cdc6e8c068433f61fad8d3f86c697c4cbd81a2a1be1c484",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-feie-2025": {
+   "id": "us-feie-2025",
+   "url": "https://www.irs.gov/pub/irs-prior/i2555--2025.pdf",
+   "title": "Instructions for Form 2555",
+   "role": "官方操作说明",
+   "locator": "第1页及第七部分",
+   "edition": "2025 税年",
+   "start": 2025,
+   "end": 2025,
+   "region": "US",
+   "point": "2025年全年合格的境外劳动所得排除上限为130000美元。用2555表选择，按合格期间与可归属费用核算。",
+   "limit": "年度上限不是自动免税额。",
+   "terms": [],
+   "anchors": [
+    "a0337a650ec85c558f728d843cef13f65a2b105e03af0bba4fd40a76628f2f76",
+    "8b12c2d5ff7ebebb0d45a49b2a12593ac87b906ce1db59804123f8b96a8b0151"
+   ],
+   "sha256": "69408819d6fc40b146035eaa17d7072c67854986492161f3cb20635d759bde3f",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "2555表",
+    "130000美元"
+   ]
+  },
+  "us-services-place": {
+   "id": "us-services-place",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income",
+   "title": "Foreign earned income exclusion – what is foreign earned income",
+   "role": "官方解释",
+   "locator": "Source of earned income",
+   "edition": "IRS 现行办事说明",
+   "start": 2025,
+   "end": 2026,
+   "region": "US",
+   "point": "劳动所得来源看本人实际提供服务的地点，收款账户或付款人所在地不改变劳务履行地。普通存款利息不属于劳动所得。",
+   "limit": "单独核实经营所得、资本性收入及利息。",
+   "terms": [],
+   "anchors": [
+    "ad27db482d97a4d2b03a226e808e1c0778d968fbb6beb3bb0fef84c397607dad",
+    "828408e40d4fe651488b14696b60b613c9683ab9862e03f4e72aec7c1fda7635"
+   ],
+   "sha256": "01389f1b4b696adab7c48765ac7d37b6f6b60ca2dc7b6cf325e421006f34cb0c",
+   "verified": "2026-12-24",
+   "practice": true
+  },
+  "us-ca-wages": {
+   "id": "us-ca-wages",
+   "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+   "title": "Convention between Canada and the United States of America with Respect to Taxes on Income and on Capital",
+   "role": "协定合并参考文本",
+   "locator": "第十五条第1、2款",
+   "edition": "含2007年议定书的合并文本",
+   "start": 2010,
+   "end": 2026,
+   "region": "US-CA",
+   "point": "受雇工作地国原则上可征。若按当地货币全年报酬不超过10000元，或同时满足任意相关12个月停留不超过183天、非当地居民支付或代付、非当地常设机构负担，原则上仅居民国可征。",
+   "limit": "核协定居民、保留征税条款、特殊职业，分别判断替代路径。",
+   "terms": [],
+   "anchors": [
+    "967e0c70be1af1e8291ac650659059930f4f404af926997c4b351dab6c4e557e",
+    "5b6fa508b0100df675847ee48618a11428a9d3650016bffedb7fd499f378e6b0"
+   ],
+   "sha256": "a387b8e381d3b026ad0fc872e2aeb9fa93c8de81c9d1a7c31216e16b1dba090d",
+   "verified": "2026-12-24",
+   "practice": true,
+   "literals": [
+    "10000元",
+    "12个月",
+    "183天"
+   ],
+   "aliases": {
+    "10000元": [
+     "10000加元",
+     "1万加元",
+     "10000美元",
+     "1万美元"
+    ]
+   },
+   "operator": {
+    "kind": "sum_days",
+    "maxMonths": "12个月"
+   }
+  }
+ },
+ "paths": {
+  "BU01": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/6601",
+   "digest": "3f8826e9dbb70026aa657c73c89765eaa8dc1fc1f471b138836e8224dbc84f4a",
+   "path": "https://uscode.house.gov/us/usc/t26/s6601/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "9e3a68e7c1d1def8580af0f9199d745783737a4ece5ed7c6e44211bf5d88348b",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU02": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/1361",
+   "digest": "412082d3800f5ec9d520b5cc4b1be48943c33c83c5310b87658c1ddff390f3a9",
+   "path": "https://uscode.house.gov/us/usc/t26/s1361/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "213ed8c14b9c481330e956c423d2eac762568073d1ffebeaa4d2b2c4ebfb3000",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU03": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/108",
+   "digest": "f742e2ee547666a03931adbabff4283d995d400f66ab64cb1da5ee26fdd0577a",
+   "path": "https://uscode.house.gov/us/usc/t26/s108/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "f4f00baf00862f4a056693183aecd9d59c87715fa0299811f5261ea7744a9454",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU04": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf",
+   "digest": "f46a61fceb81d5a25d084fa60d3aab30e14bb4ca12205bf984dfd116c2f800c2",
+   "path": "https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "eab655cff9226dbc6d80213350bac050009ba90daf621c182d31c541bc62c3f2",
+   "collected": "2026-12-24T21:09:55+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    40
+   ]
+  },
+  "BU05": {
+   "original": "https://www.irs.gov/pub/irs-prior/p334--2025.pdf",
+   "digest": "21b3146e5dbf4a27003d5abafacff4468dc809072143d92078e1e29b24c3b682",
+   "path": "https://www.irs.gov/pub/irs-prior/p334--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "722639ba7bfd6f5348234b58d21e1afd8cb0c04895138bd5c4539142dde6c60a",
+   "collected": "2026-12-24T21:09:55+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    16,
+    21
+   ]
+  },
+  "BU06": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/263",
+   "digest": "7e26817054d2daaff2fccce1ca7094d5de9be6d612a61eabb630e03ba18818de",
+   "path": "https://uscode.house.gov/us/usc/t26/s263/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "0b7ef21bafa0948466bc18be5acfe7d154df96837daaf5726c67448b44223bd3",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU07": {
+   "original": "https://www.irs.gov/pub/irs-prior/p334--2025.pdf",
+   "digest": "59e80666b339df398bd8b02f17d5cfa77727cc28af6e6afe774ad1b9a800c19a",
+   "path": "https://www.irs.gov/pub/irs-prior/p334--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "722639ba7bfd6f5348234b58d21e1afd8cb0c04895138bd5c4539142dde6c60a",
+   "collected": "2026-12-24T21:09:55+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    16
+   ]
+  },
+  "BU08": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/7872",
+   "digest": "1f111b35657b1bc5d4ce36e11045995cd93e2a1343443aa61f1db7b71ad7de54",
+   "path": "https://uscode.house.gov/us/usc/t26/s7872/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "2a825a53d2058f30707b2a80b73a7db7da7d58f91949271c743c7d7d31b0131d",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU09": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/691",
+   "digest": "42cccc1b17f31e3fbc2df06c3ec5d6fedfbbfc24aa24b0431a22914c96337c70",
+   "path": "https://uscode.house.gov/us/usc/t26/s691/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "c8566fd805bb2a1caf978ed272912e0bfb61580d55d3c94d34ac26e13f44df98",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "BU10": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/501",
+   "digest": "197b27aa8bba59fe312e261191b98babd1f398507e0ae2b561486022b577bdf1",
+   "path": "https://uscode.house.gov/us/usc/t26/s501/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "838129c269f5186fcc40d959a0e1851e55911c719057b111994a388d0f83c4e4",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "CN01": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5200723/content.html",
+   "digest": "1dcf79158dc9f6533e8ca4b2be8612b82b42296e21e27e775c1db30964015ff5",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5200723/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "9b22dabe25f1da4445fd63ebcbcb936276e8142a422ae40b0f028af7c21c6536",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN02": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5200723/content.html",
+   "digest": "d451320782e5e9ef94271baf945677ce73a4f3f6172887e194298594af84fcbe",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5200723/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "9b22dabe25f1da4445fd63ebcbcb936276e8142a422ae40b0f028af7c21c6536",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN03": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html",
+   "digest": "e17d5360806c9e9dbca8da173c7c37bb90d67dc5cc81e6371d2fd5999c1943b5",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "183c333501c269b2a483d138e27b15899aaef152e53a2b761fa04aa3faa21eb6",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-employ"
+   ]
+  },
+  "CN04": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html",
+   "digest": "7268a499cad9d07b462508fad787adf01bd5b67cafcb6106832c04a85cf89c48",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202332/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "183c333501c269b2a483d138e27b15899aaef152e53a2b761fa04aa3faa21eb6",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-employ"
+   ]
+  },
+  "CN05": {
+   "original": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "digest": "960342ab9eb6246aa039c5059df0c9028565544b3fe3650ac1b75fd1f9a63bb9",
+   "path": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e512e2f6e288fe334b7e2d8039bb8ce584ff611b4d53b9841d0475d6e28f43e",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN06": {
+   "original": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "digest": "96fee15fa58c31b0310c1e7eb11934de1ea074fc63470b87c91ddb6e01baa5ef",
+   "path": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e512e2f6e288fe334b7e2d8039bb8ce584ff611b4d53b9841d0475d6e28f43e",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN07": {
+   "original": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "digest": "1b3f822fceebf07d1de6ff6890650b45850be7bddfaf6061a9feea265852dade",
+   "path": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e512e2f6e288fe334b7e2d8039bb8ce584ff611b4d53b9841d0475d6e28f43e",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN08": {
+   "original": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "digest": "7ab8cde42e7db8ccd2d6f19796d96165501fd46c578b48c317bb06e3830930de",
+   "path": "https://m.mof.gov.cn/zcfb/202001/t20200122_3463137.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e512e2f6e288fe334b7e2d8039bb8ce584ff611b4d53b9841d0475d6e28f43e",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "CN09": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194755/content.html",
+   "digest": "3eab7d02484202d1babd1504ac5b112b8ecd69168b4a2215e4d1157c814adbb1",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194755/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "5886bb6fac463dd74fd25f3d7e015dc909ab6c12bc80cf117a08bcbe7bb37c14",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "COR01": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/7701",
+   "digest": "a8a08a7423c2f71aa17739eda1cc26889f471915707587b5a78eaedf37b7c51b",
+   "path": "https://uscode.house.gov/us/usc/t26/s7701/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "7a808f5f6c5f59f6cc7cbdd2f59f536b3b0ba8464cd55c81623ac7571fe34dff",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "COR02": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/1361",
+   "digest": "07e19cc7f614fa54a0c1e10a9bb96b0cf88f54c33a658f0b9c15d18bbebf87f7",
+   "path": "https://uscode.house.gov/us/usc/t26/s1361/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "213ed8c14b9c481330e956c423d2eac762568073d1ffebeaa4d2b2c4ebfb3000",
+   "collected": "2026-12-24T21:12:34+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "COR03": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/245A",
+   "digest": "5c48868281bb9b73e1cac0c977653a70874f7cc561b25878462aaa0c0b49176d",
+   "path": "https://uscode.house.gov/us/usc/t26/s245A/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "9a9a471ad44f38efc96577a51f7aefd49768a0f737c6df5091db4d3ca17ed7fa",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "COR04": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/881",
+   "digest": "678f7503f2a5aaee40dfa7db21c610f3b4a1367b5fafd275ef580a8f1fd1a64d",
+   "path": "https://uscode.house.gov/us/usc/t26/s881/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "c368d3c99db1b31d19b21d8a8a6763c76ed72ba52482efb24e3e5c97cfe41c70",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "COR05": {
+   "original": "https://www.gov.uk/government/publications/usa-tax-treaties/2001-uk-usa-double-taxation-convention-as-amended-by-the-2002-protocol-in-force",
+   "digest": "688bdf5f8e28dd3d2389498ba9a05e1646b1bc218532c6b5f70ea199bfdde905",
+   "path": "https://www.gov.uk/government/publications/usa-tax-treaties/2001-uk-usa-double-taxation-convention-as-amended-by-the-2002-protocol-in-force",
+   "last": "原始资料登记位置",
+   "sha256": "176120c219254cf7a623ab8798c0e146463d03e6fd602107764781622aa8049a",
+   "collected": "2026-12-24T21:09:58+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "COR06": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/881",
+   "digest": "8b93cd3ec682e0b900e4e49098f6e68b301b69eb6f56b363d97ab842832a23b5",
+   "path": "https://uscode.house.gov/us/usc/t26/s881/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "c368d3c99db1b31d19b21d8a8a6763c76ed72ba52482efb24e3e5c97cfe41c70",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "COR07": {
+   "original": "https://www.irs.gov/businesses/international-businesses/hungary-tax-treaty-documents",
+   "digest": "2edb20e53481c74e70ba2c4053f949bcbe5c4ea65a8b6c72cc8157c20bdb514b",
+   "path": "https://www.irs.gov/businesses/international-businesses/hungary-tax-treaty-documents",
+   "last": "原始资料登记位置",
+   "sha256": "fb06a4643a341e35fe2aa7f3ac6adcd87ac2aa8c5800412895fe2ba1599f0a76",
+   "collected": "2026-12-24T21:09:58+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "DOC01": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/form-8802-application-for-united-states-residency-certification-additional-certification-requests",
+   "digest": "237c3f750de3645a3f45ca65006c2cbebed438e5b72e64e7d8ecad2bf9a237a2",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/form-8802-application-for-united-states-residency-certification-additional-certification-requests",
+   "last": "原始资料登记位置",
+   "sha256": "e3cfcac399c4a093793353732239c3801431e5254cd4ff0849c267dd12f73823",
+   "collected": "2026-12-24T21:09:58+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "DOC02": {
+   "original": "https://www.irs.gov/forms-pubs/about-form-8805",
+   "digest": "ee4156a05d4d454508fe5f0a144ec37b271808c8f1a4ba8b18986223c54279cc",
+   "path": "https://www.irs.gov/forms-pubs/about-form-8805",
+   "last": "原始资料登记位置",
+   "sha256": "57d2676a4826a466c3940defb441fc647555bad3524cadea60b7e0c219f896d3",
+   "collected": "2026-12-24T21:09:58+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "DOC03": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/form-8802-application-for-united-states-residency-certification-additional-certification-requests",
+   "digest": "775e96ad3b76bf67be1e49711072cc5e74d8602a0f9fe58ba83f48a64b209829",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/form-8802-application-for-united-states-residency-certification-additional-certification-requests",
+   "last": "原始资料登记位置",
+   "sha256": "e3cfcac399c4a093793353732239c3801431e5254cd4ff0849c267dd12f73823",
+   "collected": "2026-12-24T21:09:58+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "EA-CAPACITY": {
+   "original": "https://www.law.cornell.edu/cfr/text/31/10.30",
+   "digest": "1787ced4ac8b37f032220d88abf8713ca5c0f0c446e0a33233bead7b2d34d20b",
+   "path": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol1/xhtml/CFR-2025-title31-vol1-sec10-30.html",
+   "last": "CFR 2025-07-01",
+   "sha256": "9702ce8c3cf8e8886434d669339392d2733e642e87affb2fe7f8bdaf8991ed5c",
+   "collected": "2026-12-24T21:12:36+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "HISTORY-EXEMPT": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/exempt-individual-who-is-a-student",
+   "digest": "416ec89db64ff27722427c493e93086d89a4cb20335b31c6c66163c15687178f",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/exempt-individual-who-is-a-student",
+   "last": "原始资料登记位置",
+   "sha256": "a7aee7de0271b35371adfea52f154229574bf0d7daae6f7b914c7c454820a1c7",
+   "collected": "2026-12-24T21:09:59+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "HK01": {
+   "original": "https://www.ird.gov.hk/eng/pdf/dipn22.pdf#page=13",
+   "digest": "3001d716d8f7471d87ecf0939e1fca22a2689ecc9bff31f7209ba619829cda11",
+   "path": "https://www.ird.gov.hk/eng/pdf/dipn22.pdf#page=13",
+   "last": "原始资料登记位置",
+   "sha256": "5d9e9312e08d516863f86c6e55bfbcd8509dfcdf80707c06754ba8ba1b4df2e2",
+   "collected": "2026-12-24T21:09:59+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    13,
+    15,
+    16
+   ]
+  },
+  "HK02": {
+   "original": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm",
+   "digest": "fb2fb1444946a33b67ce3f983b587cf367fc6669d98646997150ad2035045918",
+   "path": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm",
+   "last": "原始资料登记位置",
+   "sha256": "17759e053e59472f50bb2bcf94b97d03be6a50032acce725df6eda73547e7edb",
+   "collected": "2026-12-24T21:09:59+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "HK03": {
+   "original": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm",
+   "digest": "aa736028c0b7455d0814e57d8711152003d0ae49e9f05c72fe014c6f02a6a2af",
+   "path": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm",
+   "last": "原始资料登记位置",
+   "sha256": "17759e053e59472f50bb2bcf94b97d03be6a50032acce725df6eda73547e7edb",
+   "collected": "2026-12-24T21:09:59+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "INCOME-OWNER": {
+   "original": "https://www.irs.gov/publications/p559",
+   "digest": "8d5cfea4e273f4d8c6411308c852abf94950deebbc2782608171807968d03679",
+   "path": "https://www.irs.gov/publications/p559",
+   "last": "原始资料登记位置",
+   "sha256": "14e717930d03951a07813ab58309f2db67f4630d426c0c39d2c27dfcef2edea0",
+   "collected": "2026-12-24T21:10:00+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "IND01": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+   "digest": "f127d971f351d1810081ecc94761ec23a90405efcf1f38cac1142f50c3431e82",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+   "last": "原始资料登记位置",
+   "sha256": "db64f1c458f8ee42da9f9eb8e40318f1bd88812c3b4f575e21d0a7e801496cfb",
+   "collected": "2026-12-24T21:09:48+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "us-presence",
+    "us-day-exclusion"
+   ]
+  },
+  "IND02": {
+   "original": "https://www.irs.gov/pub/irs-prior/f8843--2025.pdf",
+   "digest": "40654caa85d06ef1e6d7f56fa95573a350a293748d13451159564eb67c1dbf41",
+   "path": "https://www.irs.gov/pub/irs-prior/f8843--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "b685fcb296ae6a86ee47d82ceaa5a7b64f0a04e1749420e89d6ddde5ab5a63c8",
+   "collected": "2026-12-24T21:10:00+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1,
+    4
+   ]
+  },
+  "IND03": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse",
+   "digest": "cc833d19f5f89ccfd1698aa4d2b54756e0722b316e79683c9bc6260ee1a02f70",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse",
+   "last": "原始资料登记位置",
+   "sha256": "83b03709bd2fcee6dd3a4c3cf8e7b2150ba1ad91cf7969a941a08eecde358289",
+   "collected": "2026-12-24T21:10:00+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "IND04": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income",
+   "digest": "7724dd81eb462452bd67d937c3422a378d85f7a4f160b4fda665bbfdad2d1d5d",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income",
+   "last": "原始资料登记位置",
+   "sha256": "01389f1b4b696adab7c48765ac7d37b6f6b60ca2dc7b6cf325e421006f34cb0c",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "IND05": {
+   "original": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "digest": "662e93f1c7685435e170e54d7fb3209ca01592cc2e5859294593ea11b8f06702",
+   "path": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "979a90f0f83723a43f7ae8600f38892d5b8e9d85683d357c7c5e4282654fad6a",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    3
+   ]
+  },
+  "IND06": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+   "digest": "6d82661bf373e4acc9a60f9ae7aac0401ac873e776712b438136094cea6d22f7",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "05bc2b3e1dfca65d8c6fc6d652af4fa3736e953c6575d6e9f82590484677d347",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    1
+   ]
+  },
+  "IND07": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/86",
+   "digest": "e9fd636822108046684b75e31ff98e20bd7b46eaa3bc655f3544c7dd9af14071",
+   "path": "https://uscode.house.gov/us/usc/t26/s86/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "bc77096fa5189bd62f21c5788b6951312db4b271dc439b9b6ecdc0046282f8e9",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "IP01": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8863--2025.pdf",
+   "digest": "d96372cd0f7e3aebc066acf7ad5ae8ed9bdcc4e34fd08b5bd81e751f60ff3480",
+   "path": "https://www.irs.gov/pub/irs-prior/i8863--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "195cfd5e93892f0db4162c5b8882236c4d27b26e2934ed99493743ceccf9ea29",
+   "collected": "2026-12-24T21:10:02+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "cross-reference",
+   "pages": [
+    2
+   ]
+  },
+  "IP02": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/135",
+   "digest": "cbd85e71caa5acc140224388dff09a8efc9aaa64fdb607d79e926fcc52a7f3e6",
+   "path": "https://uscode.house.gov/us/usc/t26/s135/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "68b12ab3053e8903d130bd402ffe16243efd4012de30b715ac155e3af66bd7fc",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "IP03": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8962--2025.pdf",
+   "digest": "de14c382a158ed45531421c15b5778956eaccabb26c5278c5355be9b1a31133e",
+   "path": "https://www.irs.gov/pub/irs-prior/i8962--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "f4ac86ada178e8aaaf98124b3450cad0cd5d84f7b16bcadd2dd47910e07bf9a2",
+   "collected": "2026-12-24T21:10:03+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    3
+   ]
+  },
+  "IP04": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8995--2025.pdf",
+   "digest": "378b4da2a1933853f146ad0cb6cb2aa85d9eab442c7d16f7680280d7e6a6f763",
+   "path": "https://www.irs.gov/pub/irs-prior/i8995--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "875843baead68f6fa9aa7c3f6f27d6c1f37cb971ac334bcf414acdb4c1487684",
+   "collected": "2026-12-24T21:10:04+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "different-heading",
+   "pages": [
+    1
+   ]
+  },
+  "IP05": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf",
+   "digest": "164910f549a879283e4d6bf735ecde0272a46db8b7499c93653d1fb43e7ee8b6",
+   "path": "https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "372a0f683aa10650889d4ddcbe96b33bc0998ab31fdbf6e36d2262e3f1542dce",
+   "collected": "2026-12-24T21:10:04+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "IP06": {
+   "original": "https://www.irs.gov/pub/irs-prior/p501--2025.pdf",
+   "digest": "baa3b1be2b764dbdc062f7e3e9b526819c3a005cc6e9fc5ccd1380bf167d1440",
+   "path": "https://www.irs.gov/pub/irs-prior/p501--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "288b62a4917f3bc3df0bade7a22c23a8ae648ba9eb5086df5b8b50e881148ff6",
+   "collected": "2026-12-24T21:10:05+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    23
+   ]
+  },
+  "IP07": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+   "digest": "1fd46a162b5f6dbd494e5a18893132c72224c7255c5384c4c7b357c1f281514e",
+   "path": "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "b0999b12d9dc4b13868501a9c1879011c00d2fc035f13a1391251d355a6242c8",
+   "collected": "2026-12-24T21:10:05+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "cross-reference",
+   "pages": [
+    4
+   ]
+  },
+  "IP08": {
+   "original": "https://www.irs.gov/pub/irs-prior/p915--2025.pdf",
+   "digest": "e294d16d1475b9001025367db60c4a4a307e4f5ba6846fbce83b059d48d42eef",
+   "path": "https://www.irs.gov/pub/irs-prior/p915--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "44c4053dab046c737e4eadff7cf8a8d23fe55d6147bde995c6055b55af6db22b",
+   "collected": "2026-12-24T21:10:06+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    16
+   ]
+  },
+  "IP09": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8615--2025.pdf",
+   "digest": "b4f243b87398f6aceade3d1dc315d18374694b6f248f8dfbb14ed6d9d22742cf",
+   "path": "https://www.irs.gov/pub/irs-prior/i8615--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "902ca736f1205e726e80211c40630178c88fa5d57ca9b9bbdbb89189166fc780",
+   "collected": "2026-12-24T21:10:06+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    1
+   ]
+  },
+  "IP10": {
+   "original": "https://www.irs.gov/pub/irs-prior/p547--2025.pdf",
+   "digest": "f03573adccc0882c72ab97b3e46fca0fcdbd20dcce49a4db38418458a03ff9b4",
+   "path": "https://www.irs.gov/pub/irs-prior/p547--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "1389cd83618e75eb8294190fef200af688d876e6bcd850409e274dba00bd73d8",
+   "collected": "2026-12-24T21:10:07+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "document-only",
+   "pages": [
+    1
+   ]
+  },
+  "IP11": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8960--2025.pdf",
+   "digest": "f448263da4290a373a0a350c1136d0568c686f569793303c41874dc041768a24",
+   "path": "https://www.irs.gov/pub/irs-prior/i8960--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "b10fbb23ff4a053db197285497a00914c558e3ae0cdf5c956b7c0c7867376428",
+   "collected": "2026-12-24T21:10:08+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "cross-reference",
+   "pages": [
+    1
+   ]
+  },
+  "LAW-ARRANGE-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/Consolidated_Text_Mainland_HKSAR.pdf",
+   "digest": "548285efa9ecdc2642394e7319314ab1cc576402fc2c9a268d9a355bbb09bc31",
+   "path": "https://www.ird.gov.hk/eng/pdf/Consolidated_Text_Mainland_HKSAR.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c9f3b53fdc03441f24e8b6fe5148e69c1b50ad26e361e60589fa20983f775baf",
+   "collected": "2026-12-24T21:10:09+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    12,
+    13,
+    19,
+    27
+   ]
+  },
+  "LAW-BANDS-1": {
+   "original": "https://www.gov.uk/income-tax-rates/previous-tax-years",
+   "digest": "7a78d604d56a66a478e1e0636c44e140a9c56197e61b92848cc84d7cfdbcafe5",
+   "path": "https://www.gov.uk/income-tax-rates/previous-tax-years",
+   "last": "原始资料登记位置",
+   "sha256": "517d149f1eab1785724479ecebf22897e432c28460368e70b2fd9b968bda3601",
+   "collected": "2026-12-24T21:10:09+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-BANDS-1-GAIN": {
+   "original": "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances",
+   "digest": "f25ba8856eeb1b4c93656a0f8d0353a442c8b02e87ab3c13149e90e7f6e43ce6",
+   "path": "https://www.gov.uk/guidance/capital-gains-tax-rates-and-allowances",
+   "last": "原始资料登记位置",
+   "sha256": "14f02d536d9ec1587421c6f752b58ca302514f4e43595ee6f78c423f31441056",
+   "collected": "2026-12-24T21:10:10+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CERT-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/Admin_arrangement_e.pdf",
+   "digest": "534ea85b84ca3c95bfe41e5947ebe5e003c56ee64628b5776c0a3a54aa690493",
+   "path": "https://www.ird.gov.hk/eng/pdf/Admin_arrangement_e.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c53906df5c458574124d7d76ca7b29710c2270223590185924f0957dadd8e5a2",
+   "collected": "2026-12-24T21:10:10+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "LAW-CNACCOUNT-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html",
+   "digest": "74b9bd259fb4ab3829dd4fcd82c603c941d7c99364881226bd0adb972164f6a8",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5207016/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "26ee2096e1c3d792d63f43f77d9858adfe42b33cc479bf5fc01b75300f00d210",
+   "collected": "2026-12-24T21:09:52+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-crs",
+    "cn-crs-existing",
+    "cn-crs-proceeds"
+   ]
+  },
+  "LAW-CNAPA-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194984/content.html",
+   "digest": "fb5563dd153c7c7401d172db951ccb9479c7e27757bdef42dc2cbba0d55cf6f7",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194984/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "f30823437c1283f44360800e387ad9bf30ed39f5733e80266481ea5136a83efb",
+   "collected": "2026-12-24T21:10:11+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CNBENEFIT-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194781/content.html",
+   "digest": "27c8154abc7a71f3eb3d406d7dc7538cfbbc5c61bdbf13703379dc6f9cb11512",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194781/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "faa1d1f2f9d940f40a666b4204df83567ae59b546f038ec2ca7dbbd65dadd7e9",
+   "collected": "2026-12-24T21:10:11+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-bo"
+   ]
+  },
+  "LAW-CNCERT-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5238262/content.html",
+   "digest": "08b46fceab955f43067e15ac8325c2ebc20486c11398086ffb580d27dcca365b",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5238262/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "b33d7981d013227ff228aadc9c1aec78bbdb0e64886d98a37465015fe90fd8ad",
+   "collected": "2026-12-24T21:10:11+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-certificate"
+   ]
+  },
+  "LAW-CNDOC-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194659/content.html",
+   "digest": "ac5225d5c71d0c0e717199ae55ef508c725c24dca0ed55c24baba14bfd1e190e",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194659/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "bb6606bd4daa0b10d575342ddd92d63b961a69af8ce6028f196aea1b70b94c3a",
+   "collected": "2026-12-24T21:10:11+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CNDOC-1-ADD": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194659/content.html",
+   "digest": "c393bf5c3d7c37bdc50efb94ae44c98ba09af9f6ba48fccee26b48eb7d9446b0",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194659/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "bb6606bd4daa0b10d575342ddd92d63b961a69af8ce6028f196aea1b70b94c3a",
+   "collected": "2026-12-24T21:10:11+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CNFTC-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202488/content.html",
+   "digest": "a65ee4f1005135e49f5dad4814d5961603057b1f7901f5a5851e7579f4a38b00",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202488/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "a42543adb9ecd9cd0b20dc975ce749c27ced666485898eb41a5c9e6425002901",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-corp-method"
+   ]
+  },
+  "LAW-CNFTC-2": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5203574/content.html",
+   "digest": "ab273b094f23584165d90fec5b75fe9a12de88324c47684eacf8b8baa7da893a",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5203574/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "b1a66c1a7ed7bebab4fcf3d47864b57f73dc869c0d78449e20af5ce8ad22ca49",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-corp-credit"
+   ]
+  },
+  "LAW-CNIIT-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "digest": "3a168bce099f8e388c933706b979093c2c45e4aecfab5ad8bd6e87573ecc0a87",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "33f61b5bb0fae507c94ab261c28ee6061d5bf465deaf5535ec7310f9df454511",
+   "collected": "2026-12-24T21:09:52+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-foreign",
+    "cn-classified"
+   ]
+  },
+  "LAW-CNIIT-1-ADD": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "digest": "4af86e7b494ac9bb30a4a866c5f4e9213bc7bcec324cb5755f6b613bc64f1bd6",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207136/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "33f61b5bb0fae507c94ab261c28ee6061d5bf465deaf5535ec7310f9df454511",
+   "collected": "2026-12-24T21:09:52+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-foreign",
+    "cn-classified"
+   ]
+  },
+  "LAW-CNMAP-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194396/content.html",
+   "digest": "ec15693dc71c1077f26ecf5cb0b636663b3ae2acb644a5b4697924fe064d196d",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194396/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "aecc2cfc83d806d27eddd4eb0554f519b36860c533785ed57991b137fef54abc",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CNPAYMENT-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194375/content.html",
+   "digest": "96767c5d83d2e9c3ff08ad09bbb38f74c4f9525ef131bd48a0bac8dd2c4ac477",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194375/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "862f86f3b0e36b50652d866b93eb25dd015ea3f9fd25c68e1fb7708c5ebdcedd",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-pay"
+   ]
+  },
+  "LAW-CNPAYMENT-2": {
+   "original": "https://shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/ssxd/202107/t458796.html",
+   "digest": "4ec9127f9ead16300752dcaea13eb5a453e1307cd3d6d6cb8badd11df065dfdd",
+   "path": "https://shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/ssxd/202107/t458796.html",
+   "last": "原始资料登记位置",
+   "sha256": "fe08efcfa413d0b382fb69105703f9b1a63cb70ffc3c31bd7a7583b61e90ca32",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-CNRELIEF-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html",
+   "digest": "6d8295ccf71e887ccd87164d2abe8b15a0e3357df514c9b7f4d76cc1667cd46b",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "f79e067edca59d1e9f8bdf177537a70172966943cbaa71646db3b071bee3117b",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-treatment"
+   ]
+  },
+  "LAW-CNRELIEF-1-ADD": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html",
+   "digest": "c1085f37c3ca075cb9c9e084bcf255cbbcb1614e1a6e770d26163bf67089e22f",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194891/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "f79e067edca59d1e9f8bdf177537a70172966943cbaa71646db3b071bee3117b",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-treatment"
+   ]
+  },
+  "LAW-CNTP-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194723/content.html",
+   "digest": "5e5022d06c6dfe16112d58b1164299ecadcbc56645b599b02278f82bdc89fcaf",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194723/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "8a2776786d21276691d55a1a3c185ff50ef5867e28b7d525275ea6dfa9ae3a6d",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "cn-tp"
+   ]
+  },
+  "LAW-CNWITHHOLD-1": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194755/content.html",
+   "digest": "58c8bfc1cb351656118c3371f9642cc030beb49d02af8258c5cdcf0a1049c77b",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194755/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "5886bb6fac463dd74fd25f3d7e015dc909ab6c12bc80cf117a08bcbe7bb37c14",
+   "collected": "2026-12-24T21:09:57+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-FIG-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig44000",
+   "digest": "7bfa376fc4c524feb8e3f5ebc1e0a7e9a6a325345bcda0525eb815469bf3a0ec",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig44000",
+   "last": "原始资料登记位置",
+   "sha256": "1a3c0835b05c3cccb38d7565a9ecd7ea61b6cdb77aa40ce5a2e498511fef0aab",
+   "collected": "2026-12-24T21:10:13+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-FIG-2": {
+   "original": "https://www.legislation.gov.uk/ukpga/2005/5/section/845A",
+   "digest": "53e60b94c28d9939f8e999167773fab9eace0d6fb93691d18274637d1cc8aae5",
+   "path": "https://www.legislation.gov.uk/ukpga/2005/5/section/845A",
+   "last": "原始资料登记位置",
+   "sha256": "20bc693fedbf7ecb84ec7066ce4adcf91a9ffe5b0d2646e46e7433842c90c0f3",
+   "collected": "2026-12-24T21:10:13+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-GBP-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78310",
+   "digest": "3e886ce793610fafe65c880f570839b7d65c596bfde7f47d79de4366c65d7907",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78310",
+   "last": "原始资料登记位置",
+   "sha256": "1937d4992b0f44d211fd51cac124d39d3478d4266c7cac0b7f684483ca01d1e8",
+   "collected": "2026-12-24T21:10:13+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-GRANDFATHER-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/dipn59.pdf",
+   "digest": "f8c85e80e770fd53bc2bcf36d1e5988515d2820605a614d68bb1c8e6e4e6dfe6",
+   "path": "https://www.ird.gov.hk/eng/pdf/dipn59.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "013e29bd9caa22f3e65fd44d93bfbd2289bec746e87f99c42992aab42f72726f",
+   "collected": "2026-12-24T21:10:13+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    34
+   ]
+  },
+  "LAW-HKPAY-1": {
+   "original": "https://www.ird.gov.hk/eng/tax/ind_exempt.htm",
+   "digest": "80497546fa4e6973342b8f8624d8b67a99617fa97d1ef765782bae1959471fc3",
+   "path": "https://www.ird.gov.hk/eng/tax/ind_exempt.htm",
+   "last": "原始资料登记位置",
+   "sha256": "6e26e9c5d8a31ebb249d22bfa27fa5a8239d1b6d3f8311a8dc7833494b127b92",
+   "collected": "2026-12-24T21:10:13+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-HKTH-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/thailand.pdf",
+   "digest": "cae0e4bc7daa51cba2847188af3b51b8261e988608d421d25ac84e170b1168a2",
+   "path": "https://www.ird.gov.hk/eng/pdf/thailand.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "2ef196dacf7ce25369795a2c84374289f8647be992dd8ece220e20526d7bdd2c",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    6,
+    7,
+    8
+   ]
+  },
+  "LAW-HKTH-1-ADD": {
+   "original": "https://www.ird.gov.hk/eng/pdf/thailand.pdf",
+   "digest": "a01ffd46ac5492c748fdd0cd4e13911e978a51e4a65b0ec50968e09a7dc3edff",
+   "path": "https://www.ird.gov.hk/eng/pdf/thailand.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "2ef196dacf7ce25369795a2c84374289f8647be992dd8ece220e20526d7bdd2c",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    9,
+    10
+   ]
+  },
+  "LAW-HKVN-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/dt_vietnam.pdf",
+   "digest": "14b4751f63da8827a402d36b8bb4de75da0f5d42147ea5eede7a844191d3a3f6",
+   "path": "https://www.ird.gov.hk/eng/pdf/dt_vietnam.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "5abb17ce5047a3f9a63b7e7bca32a540f1e830465307489a15614f41e97901e6",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    23,
+    29
+   ]
+  },
+  "LAW-IHTCREDIT-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm27187",
+   "digest": "8179e7aac92f4b0879ae48ab52eee1931568c4d13110614cff1d7e8c991abc9c",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm27187",
+   "last": "原始资料登记位置",
+   "sha256": "dc7c24317a305b2d49d91773c5a75023fc9e1c46da29e0db04e5610ee4ccf9c5",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-LONGRES-1": {
+   "original": "https://www.legislation.gov.uk/ukpga/1984/51/section/6A",
+   "digest": "3b8f6e8cd18ac1ab250a1e943c9c78bfa00fe27ae8afa55e0aa88a0afc343eba",
+   "path": "https://www.legislation.gov.uk/ukpga/1984/51/section/6A",
+   "last": "原始资料登记位置",
+   "sha256": "7b8fa1b06447c062bbe40532c2da8d78de4240d8452979c17fc2aae46dc35f8d",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-NONRESIDENT-1": {
+   "original": "https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-sold-a-property-in-the-uk-on-or-after-6-april-2020",
+   "digest": "4d984887b6e0af7571535745d415a0e7ad650b4705ba0f43d8bc12cda64ecc89",
+   "path": "https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-sold-a-property-in-the-uk-on-or-after-6-april-2020",
+   "last": "原始资料登记位置",
+   "sha256": "d496361ba2391398e33743515d99256d784f6a386fd02b5ee65f0ce8ad953b99",
+   "collected": "2026-12-24T21:10:14+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-PEGROUP-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm80310",
+   "digest": "1c9de251f7a43b35aede6b5022836d67457a15d9da8971c2ca4a57555e767d5d",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm80310",
+   "last": "原始资料登记位置",
+   "sha256": "461c6a3efd04195700662fca49ef8065b8e43c86aa26a6c9290df87979a609c2",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-RETURNING-1": {
+   "original": "https://www.gov.uk/government/publications/temporary-non-residents-and-capital-gains-tax-hs278-self-assessment-helpsheet/hs278-temporary-non-residents-and-capital-gains-tax-2026",
+   "digest": "03791ec27c350a881ae5cf67f0afdbb6f2486507e081957cba5d40fd574f2f4a",
+   "path": "https://www.gov.uk/government/publications/temporary-non-residents-and-capital-gains-tax-hs278-self-assessment-helpsheet/hs278-temporary-non-residents-and-capital-gains-tax-2026",
+   "last": "原始资料登记位置",
+   "sha256": "34dc516d112cee39053683ea33465150bdc5d5e51fbb67f81e2f9425fdcac877",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-SEAT-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm120060",
+   "digest": "6193d9056b0ede16833e1d3c9239f0396355150ba1b81f2deaed8e3ff5a6608e",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm120060",
+   "last": "原始资料登记位置",
+   "sha256": "0ded6723ebf9f6662128cc74623e2c96918b79143e83963390509c9f7a2401bb",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-SGITEMS-1": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "55c4e9887a6d3803d89fb5c1341a5e96018bdae6c7410d33ef51331561091684",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    6,
+    12,
+    14,
+    20
+   ]
+  },
+  "LAW-SOURCECAP-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/dipn44.pdf#page=60",
+   "digest": "c0eb113ffe6a53b4a7fec7539eecc3d85c0067b286fdca8098be8f3cc69697c4",
+   "path": "https://www.ird.gov.hk/eng/pdf/dipn44.pdf#page=60",
+   "last": "原始资料登记位置",
+   "sha256": "b894ef31bbeb34e597b0c5d12004dde45718638e5e841c14b1510d02bb705c43",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    60
+   ]
+  },
+  "LAW-SPOUSE-1": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47030",
+   "digest": "cf141fed3e62b0b2b52d071d0bfb7c508ded4a5b04fd5bbfc230711319d47182",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm47030",
+   "last": "原始资料登记位置",
+   "sha256": "7550cca39aee8cba4f8c3ff48add3c8640db1d088c57eae01ce3b8c8019f40ae",
+   "collected": "2026-12-24T21:10:16+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-TOPUP-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/es12025292321.pdf#page=229",
+   "digest": "735af77a69d20c4f876b49a4938a1917b0f293f5bf765d2d30042be73462966b",
+   "path": "https://www.ird.gov.hk/eng/pdf/es12025292321.pdf#page=229",
+   "last": "原始资料登记位置",
+   "sha256": "4bc982a2313582051162ba7c0202aa4911bb5fc6f10f9f1428b797f59694fd3d",
+   "collected": "2026-12-24T21:10:16+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    1,
+    229
+   ]
+  },
+  "LAW-TOPUP-1-SCOPE": {
+   "original": "https://www.ird.gov.hk/eng/tax/bus_beps.htm",
+   "digest": "2f27a1007579a3cc773d1f02be11ad776f446d3ea1ba73fb114c8e1cf9c50cee",
+   "path": "https://www.ird.gov.hk/eng/tax/bus_beps.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5d5256bcb2585229bea53219cd2f12b0754325572768248ab582469be8d5930c",
+   "collected": "2026-12-24T21:10:16+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "LAW-TPDOC-1": {
+   "original": "https://www.ird.gov.hk/eng/pdf/dipn58.pdf",
+   "digest": "9ecbf5d93ab5a71ff701d1f9b7deefc445ea8762d8a9411134f14d2515eaa0e0",
+   "path": "https://www.ird.gov.hk/eng/pdf/dipn58.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c57b02ce59e80be3ffe7a984b7f2eb7c4f9a59ef4a18cb1fc7d1213151fa30f2",
+   "collected": "2026-12-24T21:10:16+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    17,
+    25
+   ]
+  },
+  "OE01": {
+   "original": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/common-reporting-standard-status-message-xml-schema_6b5a1079/6c08db84-en.pdf",
+   "digest": "6c59f5ccaff070f52b536b4e81d8e53e46cdfef0a94d6efc89aada3e71a2e8cc",
+   "path": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/common-reporting-standard-status-message-xml-schema_6b5a1079/6c08db84-en.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "7d6800d3a92c6784544bbeb52a129e47820c987b79c55196fa5a5ca88090038e",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    3
+   ]
+  },
+  "OE02": {
+   "original": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/common-reporting-standard-status-message-xml-schema_6b5a1079/6c08db84-en.pdf",
+   "digest": "1257d6ae75ab667fe92f376fc13d92a3bea353d4732c98a985e903593341f53d",
+   "path": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/common-reporting-standard-status-message-xml-schema_6b5a1079/6c08db84-en.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "7d6800d3a92c6784544bbeb52a129e47820c987b79c55196fa5a5ca88090038e",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    17,
+    24
+   ]
+  },
+  "PENALTY-STAGE": {
+   "original": "https://www.irs.gov/irm/part20/irm_20-001-001r",
+   "digest": "5f1e6608569d2092dd51578f69dd31fe54fdd830f824c49e8859560c0d3d63b7",
+   "path": "https://www.irs.gov/irm/part20/irm_20-001-001r",
+   "last": "原始资料登记位置",
+   "sha256": "959a16b97dbef5fb9916d8395cec5c29ee606dbd1d7f778029a0afbeabc7f17e",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "PR01": {
+   "original": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf#page=26",
+   "digest": "38189e0b6f411024736afa39e0fb592fe212bb75ad9142f4ceb86575c7e9f85f",
+   "path": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf#page=26",
+   "last": "原始资料登记位置",
+   "sha256": "474f23e28bbbef0bd9ed8b18412f45daba16c5a8f8ca0911c6c67590e76a0215",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    26,
+    27
+   ]
+  },
+  "REFUND-PATH": {
+   "original": "https://www.irs.gov/instructions/i843",
+   "digest": "ddba6ab8e5f04252a893fca0dfcca44195abe05ac7aba0f0a7db83f75a4b0c4a",
+   "path": "https://www.irs.gov/instructions/i843",
+   "last": "原始资料登记位置",
+   "sha256": "37e2ac1e5300f1873d1eef611820cd135c72414488bd367ab9d25037f0b22762",
+   "collected": "2026-12-24T21:10:18+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-CT-1": {
+   "original": "https://shanxi.chinatax.gov.cn/zcfg/detail/sx-11400-3815-1697969",
+   "digest": "8799fca2fc1ec91bc9b3bb235dab3e9faf08b03fadecbdd7e84d342818764859",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202488/content.html",
+   "last": "法规库原文替换失效地址",
+   "sha256": "a42543adb9ecd9cd0b20dc975ce749c27ced666485898eb41a5c9e6425002901",
+   "collected": "2026-12-24T21:10:12+00:00",
+   "status": "section-matched",
+   "linked": [
+    "cn-corp-method"
+   ]
+  },
+  "REG-CT-2": {
+   "original": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "digest": "8e0e6aa99361a6234df2ac76685624860e133544de6223e72e7dc2d522bdc7ff",
+   "path": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "last": "原始资料登记位置",
+   "sha256": "1e35905309ecc950fcaf3789e8a79d4e0985d121447c71870708795d6b0980e9",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-CT-3": {
+   "original": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194175/content.html",
+   "digest": "fc6b487294e30d868ad32cf65d2b6f3c527cd92e3048a013cefce6410a6a671a",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194175/content.html",
+   "last": "原始资料登记位置",
+   "sha256": "6cd6f807d2155f7d9de0c4cd4202fb0c55449588248eac2d05890db86766715f",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-CT-4": {
+   "original": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "digest": "261e62bc5b80cae532d1c0ffc608ec9e751300e96a0464007078e4e16965d157",
+   "path": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "last": "原始资料登记位置",
+   "sha256": "1e35905309ecc950fcaf3789e8a79d4e0985d121447c71870708795d6b0980e9",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-EXPENSE-1": {
+   "original": "https://liaoning.chinatax.gov.cn/art/2018/10/30/art_1190_55427.html",
+   "digest": "b533a155eb352681008fdafa96b5e249c81202002d004169839b7c405f48b252",
+   "path": "https://liaoning.chinatax.gov.cn/art/2018/10/30/art_1190_55427.html",
+   "last": "原始资料登记位置",
+   "sha256": "781883dba009d5edaf7baf2e51d5e8ce7fd049ec99f9ad64f248a1a3c160ab0c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-EXPENSE-2": {
+   "original": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n812166/200903/c1189611/content.html",
+   "digest": "7b298ac88a69b6f4edf0f0c827eada443201644e6e80f9a1f63b8e0330c0269f",
+   "path": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5194027/content.html",
+   "last": "法规库原文替换失效地址",
+   "sha256": "9558fb289da6e463b9c8d0bad2881290f73b4847f0eef44dc66015aa3931e2c1",
+   "collected": "2026-12-24T21:13:20+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "REG-FEE-1": {
+   "original": "https://liaoning.chinatax.gov.cn/art/2021/6/7/art_1991_61899.html",
+   "digest": "827108d8ce6c75c9a354c3d0ca1b355685451f9e487c31153d413e2df236b5d3",
+   "path": "https://liaoning.chinatax.gov.cn/art/2021/6/7/art_1991_61899.html",
+   "last": "原始资料登记位置",
+   "sha256": "0f238a94ffc196f32c58b6acf4b8a0e2b4c3d59c9fefb18d44fb3e03696f5a67",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-FOREIGN-1": {
+   "original": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+   "digest": "fb671c8e688a49999d1fa03517ce83f4a42c9d15791f5e1c767311ceacaffea7",
+   "path": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+   "last": "原始资料登记位置",
+   "sha256": "69346c3f093ecf370b6dd785fb0a377caaba241be06ca8fee0d2daf55dcb2ecc",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-FOREIGN-2": {
+   "original": "https://www.irs.gov/pub/irs-pdf/p4491.pdf",
+   "digest": "3672bebf313f42bca9de6c7501c2e60794237b99068b1ae12cb1d547041d746a",
+   "path": "https://www.irs.gov/pub/irs-pdf/p4491.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "85d627de33310ee10e5cc0fc1ea855cfcaf6559c4f085b77854db45c3c5c49fa",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "topic-only",
+   "pages": [
+    104,
+    172
+   ]
+  },
+  "REG-HKBENEFIT-1": {
+   "original": "https://www.ird.gov.hk/chs/faq/ctr.htm#q15",
+   "digest": "6bee63cded27e517ff1e61ece2e3d729a64b6bd3e7addcc9c8fb44cddd32ef87",
+   "path": "https://www.ird.gov.hk/chs/faq/ctr.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e3ca0163ea568fd62d84886079f56ea04246450dc024792607ec4c24cf10f1c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKBENEFIT-2": {
+   "original": "https://www.ird.gov.hk/eng/ppr/advance32.htm",
+   "digest": "aaada9baca2fc630fd26bf43d4015d75e1d0bf33a5b2cc51d457cf32178b1d6a",
+   "path": "https://www.ird.gov.hk/eng/ppr/advance32.htm",
+   "last": "原始资料登记位置",
+   "sha256": "3c3a3598e530ebea92c8b92bad53a47b3a6cd37ae4651d197cd38cc5dd760581",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKLOAN-1": {
+   "original": "https://www.ird.gov.hk/chs/faq/ctr.htm#q34",
+   "digest": "30043515bc9e3fa5b95441855989c0b60c3646ba3431de1b52089a0ddceb8059",
+   "path": "https://www.ird.gov.hk/chs/faq/ctr.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e3ca0163ea568fd62d84886079f56ea04246450dc024792607ec4c24cf10f1c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKPROFIT-1": {
+   "original": "https://www.ird.gov.hk/chs/ppr/advance19.htm",
+   "digest": "135b89ef0cc4713b454d86d62de592a7da72c9b3e97393474d328e958d006772",
+   "path": "https://www.ird.gov.hk/chs/ppr/advance19.htm",
+   "last": "原始资料登记位置",
+   "sha256": "6e94f2e1c47812517bc7e5c2096f7fe19ef829e6871c265b575848c199537deb",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKPROFIT-2": {
+   "original": "https://www.ird.gov.hk/chs/ppr/advance63.htm",
+   "digest": "7dc46bd427b5e7320d8b8bf67178b9c2611c656229a9f85e67dc1753367f1cbe",
+   "path": "https://www.ird.gov.hk/chs/ppr/advance63.htm",
+   "last": "原始资料登记位置",
+   "sha256": "2541a5d2adfc6c9c4c3dc01536c24b84c4d2c7ea7695165bd81a71963efb245b",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKPROFIT-3": {
+   "original": "https://www.ird.gov.hk/eng/ppr/advance66.htm",
+   "digest": "47d09d6b5540903be7e92274424121b1cda77b4c2a9d8a9e27b4c142c08e5051",
+   "path": "https://www.ird.gov.hk/eng/ppr/advance66.htm",
+   "last": "原始资料登记位置",
+   "sha256": "dda2a554fb267f0e7603ac0ac53d95f6b157a3a54e348536110d279ff5d718ce",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKPROFIT-4": {
+   "original": "https://www.ird.gov.hk/eng/ppr/advance75.htm",
+   "digest": "7996dd1d2b6c4ab8931a6e35a08d44b724a36f9c1ff0a2c64e83540bd85df777",
+   "path": "https://www.ird.gov.hk/eng/ppr/advance75.htm",
+   "last": "原始资料登记位置",
+   "sha256": "2b7b2f509e76a3a3182ff8bd3584f8c9fafccbd20d455a339d1a8de97305be87",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKRETURN-1": {
+   "original": "https://www.ird.gov.hk/chs/faq/ctr.htm#q8",
+   "digest": "c5dd98b000e83fd627fc1b640e050d3181b98ccfc39acc41205f46fbb1e381f0",
+   "path": "https://www.ird.gov.hk/chs/faq/ctr.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e3ca0163ea568fd62d84886079f56ea04246450dc024792607ec4c24cf10f1c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKRETURN-2": {
+   "original": "https://www.ird.gov.hk/chs/faq/ctr.htm#q26",
+   "digest": "8720c6c84a8fce0c2dfa31dba3e4052cfeb46b5c813576dfce19a2029eaf5aee",
+   "path": "https://www.ird.gov.hk/chs/faq/ctr.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e3ca0163ea568fd62d84886079f56ea04246450dc024792607ec4c24cf10f1c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-HKRETURN-3": {
+   "original": "https://www.ird.gov.hk/chs/faq/ctr.htm#q27",
+   "digest": "000876bd7c297604278a6d13a3e93064ed50ccd0d19c5a62e35221975108faeb",
+   "path": "https://www.ird.gov.hk/chs/faq/ctr.htm",
+   "last": "原始资料登记位置",
+   "sha256": "5e3ca0163ea568fd62d84886079f56ea04246450dc024792607ec4c24cf10f1c",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-IND-1": {
+   "original": "https://12366.chinatax.gov.cn/bzds/078/078-5-17.html",
+   "digest": "0ac906098d7684924ccf032033c6d4cbe4a744090e3570ef0907e9d8c6f13537",
+   "path": "https://12366.chinatax.gov.cn/bzds/078/078-5-17.html",
+   "last": "原始资料登记位置",
+   "sha256": "0f01d3530bdf233d090f39f4303b652aa6fb7e6f6a794eec27aedada7fc62989",
+   "collected": "2026-12-24T21:10:20+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-IND-2": {
+   "original": "https://liaoning.chinatax.gov.cn/art/2019/4/12/art_1778_55460.html",
+   "digest": "f11f765c0015a3d02e4f56cd77cbb8ab2fd3243007c3491a4726eb335e6b22dd",
+   "path": "https://liaoning.chinatax.gov.cn/art/2019/4/12/art_1778_55460.html",
+   "last": "原始资料登记位置",
+   "sha256": "6fe44347a6b22f80a938db83fe3f3a4fc5be13c4448f20bd75551194a891ff1d",
+   "collected": "2026-12-24T21:10:21+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-IND-3": {
+   "original": "https://zhejiang.chinatax.gov.cn/art/2019/3/14/art_8409_73160.html",
+   "digest": "dc7b693cbdd0a2232ed93af6e06c7fa97a804b62028d02f88aa728cff0547915",
+   "path": "https://zhejiang.chinatax.gov.cn/art/2019/3/14/art_8409_73160.html",
+   "last": "原始资料登记位置",
+   "sha256": "f93df48502b3e3785a0e4e1c13ac872fcd5347fedbb58af7811e7dbb57a9f6e0",
+   "collected": "2026-12-24T21:10:21+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-OWNERSHIP-2": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm60200",
+   "digest": "e36bd2b7b243e5787ff58ce3cebaacfa5295d844f63a24ea7c743b120601f874",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm60200",
+   "last": "原始资料登记位置",
+   "sha256": "fa1e1d879ff55b65e43845b457c2ac236fba49357e0b72eb7bb8b280ffbed5d6",
+   "collected": "2026-12-24T21:10:21+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-PREPARE-1": {
+   "original": "https://www.irs.gov/tax-professionals/frequently-asked-questions-do-i-need-a-ptin",
+   "digest": "b28a028581ebbaf7958e0eb6ae86ea21338a5d0e50c3c1051dee5f5ec89b8914",
+   "path": "https://www.irs.gov/tax-professionals/frequently-asked-questions-do-i-need-a-ptin",
+   "last": "原始资料登记位置",
+   "sha256": "e8b3d15a96595f29c298e0129b5a3a299aaadffdeb8909643b44be427d6c687c",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-PREPARE-2": {
+   "original": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program",
+   "digest": "8808803e50cecb829b0b675e001ad76e9b1bb3c43a14d05c43e9a1871ec300f6",
+   "path": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program",
+   "last": "原始资料登记位置",
+   "sha256": "1f40e52595a0492c855d8a67e3374e2bf3beace7f88fab15e3dc2c79d2a6c513",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-USFORMS-1": {
+   "original": "https://www.irs.gov/businesses/international-businesses/us-withholding-agent-frequently-asked-questions",
+   "digest": "ba31a6f081d4c933a0f9dc02989ba894aa77ec6fb55d949ff906ff9a8618301a",
+   "path": "https://www.irs.gov/businesses/international-businesses/us-withholding-agent-frequently-asked-questions",
+   "last": "原始资料登记位置",
+   "sha256": "a72d29c2ec5777bdcfc229f0b08344c838b9b9a919c58d0eec930162f2218ddf",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-USFORMS-2": {
+   "original": "https://www.irs.gov/publications/p514",
+   "digest": "5a83345573f31e73febc3d8ea99c0314e5d450a70d404e7c8afe54731f605b4b",
+   "path": "https://www.irs.gov/publications/p514",
+   "last": "原始资料登记位置",
+   "sha256": "f24dbb072065a0ab445981779f52853aef05d4ab79169ad9d007916426093277",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-VAT-1": {
+   "original": "https://12366.chinatax.gov.cn/bzds/010/010-5-2.html",
+   "digest": "9bdd8e842f46e7031dc1a6d22db0d5069f1cba26524fdc0992fde5af54cb3b57",
+   "path": "https://12366.chinatax.gov.cn/bzds/010/010-5-2.html",
+   "last": "原始资料登记位置",
+   "sha256": "27b34f0e363f241ef0888b0327bca7c261702d7fdeba5753ac3d7e111bc02506",
+   "collected": "2026-12-24T21:10:21+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-VAT-2": {
+   "original": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "digest": "25ad4c61d525d158650ba36682dabc46cda25168d51a5fe878eef50f2c6c8a16",
+   "path": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "last": "原始资料登记位置",
+   "sha256": "1e35905309ecc950fcaf3789e8a79d4e0985d121447c71870708795d6b0980e9",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-WHT-1": {
+   "original": "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/ssxd/201710/t434560.html",
+   "digest": "7741890bf39b99da50dc62e383fce875fce6cae06a5ac2f9156df7ca06889776",
+   "path": "https://shanghai.chinatax.gov.cn/zcfw/zcfgk/ssxd/201710/t434560.html",
+   "last": "原始资料登记位置",
+   "sha256": "a71c049c316f3ac3aa2c10da5377e77e31130ff1244bbe788863f6c595857d6d",
+   "collected": "2026-12-24T21:10:21+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REG-WHT-2": {
+   "original": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "digest": "64d3901a45679279dc9591f6ea4ff1800253a686837087a2d2a81f83221e4eb6",
+   "path": "https://guangdong.chinatax.gov.cn/gdsw/mmsw_wdhd/2019-05/29/content_f17f1c3d33124a9f90f07bc3bc2f2bee.shtml",
+   "last": "原始资料登记位置",
+   "sha256": "1e35905309ecc950fcaf3789e8a79d4e0985d121447c71870708795d6b0980e9",
+   "collected": "2026-12-24T21:10:19+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REP01": {
+   "original": "https://www.law.cornell.edu/cfr/text/31/1010.350",
+   "digest": "b118a072abf4ad2b3143efc66f3d5151853e0f08ca4865c3e654f5a3665ecfab",
+   "path": "https://www.govinfo.gov/content/pkg/CFR-2025-title31-vol3/xhtml/CFR-2025-title31-vol3-sec1010-350.html",
+   "last": "CFR 2025-07-01",
+   "sha256": "1e5e42de1defd077c1c439c11670c244ffe84d05f1c2a8d4f85e95a48eca947e",
+   "collected": "2026-12-24T21:12:36+00:00",
+   "status": "section-matched",
+   "linked": [
+    "us-fbar-rule"
+   ]
+  },
+  "REP02": {
+   "original": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "digest": "2cc9c6b45e634ee099c1f8f2e7a03a348c5e2654a3287c97bcb3c1a3e8f2779d",
+   "path": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "last": "原始资料登记位置",
+   "sha256": "373b694caf40a926e7f6f98378eaa44ca20feaa9bd86ca688a8eef53d1a3733f",
+   "collected": "2026-12-24T21:09:48+00:00",
+   "status": "page-fetched",
+   "linked": [
+    "us-compare"
+   ]
+  },
+  "REP03": {
+   "original": "https://www.fincen.gov/reporting-maximum-account-value",
+   "digest": "d723c9bc47b92c7dbdf348ed55e9e6530120c209ca74e5c3e799abff8d94de00",
+   "path": "https://www.fincen.gov/reporting-maximum-account-value",
+   "last": "原始资料登记位置",
+   "sha256": "8647d970b25e7a6b36af1c6d75e6c1c800b13fa4043b00291e00519a74bfe3d1",
+   "collected": "2026-12-24T21:10:22+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REP04": {
+   "original": "https://www.govinfo.gov/content/pkg/PLAW-114publ41/html/PLAW-114publ41.htm",
+   "digest": "a5808d73798677ee247a99e4d86edded05ca53e0e73b1fb84ee74f64993f012d",
+   "path": "https://www.govinfo.gov/content/pkg/PLAW-114publ41/html/PLAW-114publ41.htm",
+   "last": "原始资料登记位置",
+   "sha256": "be01ae9450ef249c5aaeb166d1323271ea27d4637e8e44bd87ff73457f51f6c9",
+   "collected": "2026-12-24T21:10:22+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "REP05": {
+   "original": "https://www.irs.gov/pub/irs-prior/i3520--2025.pdf",
+   "digest": "a1b08e2d595f151f7de837d32f2df12792fa91bcfae121376b7e3b839da4fc69",
+   "path": "https://www.irs.gov/pub/irs-prior/i3520--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "d3e27f7dc226edecd5cfa67a8d175d4db6445355f016e651c95fa62b78d64308",
+   "collected": "2026-12-24T21:10:22+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    14
+   ]
+  },
+  "SCOPE-FILING": {
+   "original": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938",
+   "digest": "022e097ad2855f62bdd4c7ccb25e467862f62cf03b0325788ef35debba01bccb",
+   "path": "https://www.irs.gov/businesses/corporations/basic-questions-and-answers-on-form-8938",
+   "last": "原始资料登记位置",
+   "sha256": "6e655747d28b467dac170a3b98be20502e096d403fb558289a5c00fcf9e8ed3d",
+   "collected": "2026-12-24T21:10:22+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "SG01": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "d66cebe5fb097f4c02dbba19522170218565ff2841032d3e042e5d89a83a621e",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  "SG02": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "248b05f78f9e99feaedd9fe83ece085a71c1149ef91e713fb93fbeb85fea774c",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    14
+   ]
+  },
+  "SG03": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "f44e69eb27d961919ceca4b4eaad8dbb41b240f8864e4dfbab81bcb568115ea7",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    5,
+    25
+   ]
+  },
+  "SG04": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "c9a0774a4908bd724b90c4a0b804131ee99aa8d66109d250a6ccc17e5f0b0f13",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    10,
+    25
+   ]
+  },
+  "SG05": {
+   "original": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "digest": "9ea7adc16249aa2590a8fd8d257cac7c7e5efbc874c50530519f16d7827b2ff0",
+   "path": "https://www.iras.gov.sg/media/docs/default-source/dtas/singapore-china-dta-%28ratified%29%28mli%29%281-sep-2022%29.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c591ccf5e237dd9e41bfcef5fe86f4324cc070bbed6485d5601452ddbf936bfe",
+   "collected": "2026-12-24T21:10:15+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1,
+    2,
+    10,
+    11,
+    21,
+    22,
+    25,
+    26
+   ]
+  },
+  "UK01": {
+   "original": "https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim43600",
+   "digest": "e4fb474b6a6631533dbba9956c72b208ed21c69292e40d7cc3d5cea40d94d5e8",
+   "path": "https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim43600",
+   "last": "原始资料登记位置",
+   "sha256": "ae6af9400f5eef23b65270504f3d4413f30b771f8de5ec363bc44dd66a8d51c1",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "UK02": {
+   "original": "https://www.gov.uk/guidance/how-to-fill-in-and-submit-your-vat-return-vat-notice-70012",
+   "digest": "95eb5e19efa4007d35156a11b1fe94501e7d3851814facd8158682aa9660ae92",
+   "path": "https://www.gov.uk/guidance/how-to-fill-in-and-submit-your-vat-return-vat-notice-70012",
+   "last": "原始资料登记位置",
+   "sha256": "f6ca9a57afb97585ad1a882f958290613c4b14b3a5e48037c070551e0983db1b",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "US02": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+   "digest": "abc6408330e52d4215bc59adff83b018f74a47ed14083e9e77f5c2ef71ad0c90",
+   "path": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "49476a6f69a38a0fdb96fea1d66ddc936404e9b2eebb249da8e20830b0743358",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    16,
+    26
+   ]
+  },
+  "US03": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+   "digest": "f580156ceb768eaa31cfd6ec9112190b44e334dee829f7a75bc0023703746c27",
+   "path": "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "49476a6f69a38a0fdb96fea1d66ddc936404e9b2eebb249da8e20830b0743358",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    17
+   ]
+  },
+  "US04": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "digest": "30c8d036f0eff11dc161797a5d222f607ee35e9a787557843d14dd8e55ea50a5",
+   "path": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "US05": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=2",
+   "digest": "c63a5b09e683f4325a46c7a86740f2ca16ef24ad49f79901de3e2602ef280bd4",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=2",
+   "last": "原始资料登记位置",
+   "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    2
+   ]
+  },
+  "US06": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=2",
+   "digest": "02b2e33046ffd2522c24dc96bcc800d97fd5728932126ad95f752244b0aa2cd2",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=2",
+   "last": "原始资料登记位置",
+   "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    2
+   ]
+  },
+  "US07": {
+   "original": "https://www.irs.gov/pub/irs-prior/i1042s--2025.pdf#page=29",
+   "digest": "6478605eab4a58e35a9e2fc1469387fb8152c1c7a53ece887deb3b4e4f7ab1b0",
+   "path": "https://www.irs.gov/pub/irs-prior/i1042s--2025.pdf#page=29",
+   "last": "原始资料登记位置",
+   "sha256": "ea05b0106277558db5bf62ac05d0b462980cf130c7c1d961eece132dd0eca264",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    29
+   ]
+  },
+  "US08": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1042s--2025.pdf",
+   "digest": "9ce11162aea7ac755911c795bc57f54c9a58dc753dfc05022b4692cd0c1cc22a",
+   "path": "https://www.irs.gov/pub/irs-prior/f1042s--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "99c7ac417f5ce8626937e7d166a52e7e5e4531d6b3c6c784050f808a2f54aeb8",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    1
+   ]
+  },
+  "US09": {
+   "original": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "digest": "c3c358b06ff05ce3eccfa91336b83be357a93b8ee0b7bd649f4c58cc7c9d3cc4",
+   "path": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "979a90f0f83723a43f7ae8600f38892d5b8e9d85683d357c7c5e4282654fad6a",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    3
+   ]
+  },
+  "US10": {
+   "original": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "digest": "708af898ec913f5d8baf3ef4c5f410c908e79e568f25edb8fd19bb80ec5d5ba7",
+   "path": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "979a90f0f83723a43f7ae8600f38892d5b8e9d85683d357c7c5e4282654fad6a",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    3
+   ]
+  },
+  "US11": {
+   "original": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "digest": "98cd705ec7da34ff4a7ce0056ef61921cc88d983e82d0467c4ec7131ba15f08b",
+   "path": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "979a90f0f83723a43f7ae8600f38892d5b8e9d85683d357c7c5e4282654fad6a",
+   "collected": "2026-12-24T21:10:01+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    3
+   ]
+  },
+  "US12": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1116--2025.pdf",
+   "digest": "a3c1d97acd66a87ced96e0cd3f9a9bee1c77a6063ddf76070114bbb737691ac9",
+   "path": "https://www.irs.gov/pub/irs-prior/f1116--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "2575162f86c37297265c28d3d23ff1d99e06b2b1aeeadf396f5d6e798a8cffc5",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    2
+   ]
+  },
+  "US13": {
+   "original": "https://bsaefiling.fincen.gov/docs/FBAR_ONLINEEFILING.pdf#page=2",
+   "digest": "27e1439f5e518555fadfc97ec1735e257ed2e3bab7c51b95bafc99702fd52646",
+   "path": "https://bsaefiling.fincen.gov/docs/FBAR_ONLINEEFILING.pdf#page=2",
+   "last": "原始资料登记位置",
+   "sha256": "1125eb2c401e44e9e0d8230706b0d9f5e1b13812e5b01f9442100bd14a4632c6",
+   "collected": "2026-12-24T21:10:25+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    2
+   ]
+  },
+  "US14": {
+   "original": "https://bsaefiling.fincen.gov/docs/FBAR_ONLINEEFILING.pdf#page=2",
+   "digest": "f03849d0fcabb136adb2d4598529511ea4638d0093d0ddd835f1b5daa0a97b2b",
+   "path": "https://bsaefiling.fincen.gov/docs/FBAR_ONLINEEFILING.pdf#page=2",
+   "last": "原始资料登记位置",
+   "sha256": "1125eb2c401e44e9e0d8230706b0d9f5e1b13812e5b01f9442100bd14a4632c6",
+   "collected": "2026-12-24T21:10:25+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    2
+   ]
+  },
+  "US15": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "digest": "8a7579dc646f05c3b89572b77e7474c90fc83bcec442479c1fb442f63317ea6b",
+   "path": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "partial",
+   "pages": [
+    1
+   ]
+  },
+  "US16": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "digest": "6337d185b9f06b227be0f99ac43d58f2bb122aff5eb079f68759044b36a8b890",
+   "path": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1,
+    3
+   ]
+  },
+  "US17": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "digest": "1df83e3f914bd98abc3ced99dde1fc9d1908985aaee5a20c2dc02fbb66c18ce6",
+   "path": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e",
+   "collected": "2026-12-24T21:10:23+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "US18": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "digest": "5320df9570279b1cffdb5e268e48f2d37af359c1174d8bbc0eea3d7a9c668f82",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "last": "原始资料登记位置",
+   "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "US19": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "digest": "27d6ffaac513c05434325fee928142b8611dc7eb9b65ef6904b8fe606404f191",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "last": "原始资料登记位置",
+   "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "US20": {
+   "original": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "digest": "04007189a13fdaff31f84734d5c33e9c5e6818bcd65c64d14700113091d9e7a1",
+   "path": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf#page=1",
+   "last": "原始资料登记位置",
+   "sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+   "collected": "2026-12-24T21:10:24+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    1
+   ]
+  },
+  "US21": {
+   "original": "https://www.irs.gov/publications/p514",
+   "digest": "0a462052e4097b7f532c710e36cf82f332b1bda1b02bcda746e6dd1262830984",
+   "path": "https://www.irs.gov/publications/p514",
+   "last": "原始资料登记位置",
+   "sha256": "f24dbb072065a0ab445981779f52853aef05d4ab79169ad9d007916426093277",
+   "collected": "2026-12-24T21:09:53+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "US22": {
+   "original": "https://www.irs.gov/newsroom/foreign-tax-credit-statutory-withholding-rate-vs-treaty-rate-youtube-video-text-script",
+   "digest": "354cd59e5f8f31e555449b85914a2d7d3a3bfddfd72adf8c5cd5f7a475292889",
+   "path": "https://www.irs.gov/newsroom/foreign-tax-credit-statutory-withholding-rate-vs-treaty-rate-youtube-video-text-script",
+   "last": "原始资料登记位置",
+   "sha256": "3a2c95780bad2592d39d997d585db2ac8a9fbdcf0e625874749bb132a5a5fd2a",
+   "collected": "2026-12-24T21:10:25+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "USPR01": {
+   "original": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "digest": "82e53beca9a74926caf2430ee5eeab5cf566fa1b1ed6d36d98c81a542e04b935",
+   "path": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "474f23e28bbbef0bd9ed8b18412f45daba16c5a8f8ca0911c6c67590e76a0215",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    28
+   ]
+  },
+  "USPR02": {
+   "original": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "digest": "81c646405bffae1d0c0c907b8bd31ca6c27023e0468f51291f50497ad69d0ffc",
+   "path": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "474f23e28bbbef0bd9ed8b18412f45daba16c5a8f8ca0911c6c67590e76a0215",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    22,
+    23
+   ]
+  },
+  "USPR03": {
+   "original": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "digest": "ec461ad9c89c61d7e5d80065f9214d5a79ab04bcd0f8f2fdbc8244519b44bda1",
+   "path": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "474f23e28bbbef0bd9ed8b18412f45daba16c5a8f8ca0911c6c67590e76a0215",
+   "collected": "2026-12-24T21:10:17+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "located",
+   "pages": [
+    32,
+    35
+   ]
+  },
+  "USPR04": {
+   "original": "https://www.irs.gov/instructions/i2848",
+   "digest": "6736ef5e79785d73d9f9515cad0cbeb0e4c3f33b5e5736b172f2479951d57a87",
+   "path": "https://www.irs.gov/instructions/i2848",
+   "last": "原始资料登记位置",
+   "sha256": "d547a3cef40c135f39c7f79c41bc15763be26762d659d715582a4c5190ae0623",
+   "collected": "2026-12-24T21:10:26+00:00",
+   "status": "page-fetched",
+   "linked": []
+  },
+  "USPR05": {
+   "original": "https://www.irs.gov/pub/irs-prior/i8867--2025.pdf",
+   "digest": "31c0521caf8d85e79029318f0406f588784f046df1b632cdff2e9f42ab9c0152",
+   "path": "https://www.irs.gov/pub/irs-prior/i8867--2025.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "c37c22953050c106d7f5233f6e521fbca38949209f2c6657e4f133532e2ab623",
+   "collected": "2026-12-24T21:10:27+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "different-heading",
+   "pages": [
+    4
+   ]
+  },
+  "USPR06": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/6159",
+   "digest": "aab49e3c267a211854f335d6f26d64d5cb52ee4b3df96d5dc783ff7720504796",
+   "path": "https://uscode.house.gov/us/usc/t26/s6159/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "1a02244328295d3efbebefa18e185f390c57af4a573569e15ade9757c7182cb7",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "USPR07": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/7122",
+   "digest": "7f42abdf66de1ecef0e2d01d5f98896d4c8e2199ce92603d12521ab7f51741a5",
+   "path": "https://uscode.house.gov/us/usc/t26/s7122/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "0aaa31d739ade1d38674e4d3618d43fe9c2ebd3777433644bf745b109d36e04c",
+   "collected": "2026-12-24T21:12:35+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "USPR08": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/6702",
+   "digest": "0c004685fd66cc084c96a2d6443f4279b33bd9d935a2e6271d515c6301987a7a",
+   "path": "https://uscode.house.gov/us/usc/t26/s6702/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "4dd9491316aa6370418b31826d343b9c6fd532a87b60c39f1a4cd85450f29f50",
+   "collected": "2026-12-24T21:12:36+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "USPR09": {
+   "original": "https://www.irs.gov/pub/irs-pdf/p3598.pdf",
+   "digest": "fa659bb5ffabc73fa21305adac353066a564e92ecad3fad08bf41ab3c9608b33",
+   "path": "https://www.irs.gov/pub/irs-pdf/p3598.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "344bcea28bcd63c3ce20b5d1aef99db9a14240182a153b080161c725b54345db",
+   "collected": "2026-12-24T21:10:29+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "document-only",
+   "pages": [
+    1
+   ]
+  },
+  "USPR10": {
+   "original": "https://www.law.cornell.edu/uscode/text/26/7525",
+   "digest": "f428d4c5f9325e947547276d39c97d16f9b664a02aeff501b6a3a06064e4bdc5",
+   "path": "https://uscode.house.gov/us/usc/t26/s7525/",
+   "last": "U.S. Code through Public Law 119-162 (December 17, 2026), except for Public Law 119-155.",
+   "sha256": "c31d3cded56283475c87c2a69a0663daa5e65842c2e89c714a7473412967bb4a",
+   "collected": "2026-12-24T21:12:36+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "USPR11": {
+   "original": "https://www.law.cornell.edu/cfr/text/26/1.6662-4",
+   "digest": "39e8499aa869eda2319e3a40223b44f457ca58f15c99caf245a8782da897bb37",
+   "path": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol15/xhtml/CFR-2025-title26-vol15-sec1-6662-4.html",
+   "last": "CFR 2025-04-01",
+   "sha256": "21fa1b2ab4dd1dab33528dafc5053838f6a66bbb304cef7e011e73aac2e59118",
+   "collected": "2026-12-24T21:12:37+00:00",
+   "status": "section-matched",
+   "linked": []
+  },
+  "USPR12": {
+   "original": "https://www.irs.gov/pub/irs-pdf/p1345.pdf",
+   "digest": "bc7b9b08f3bc804fe763d2ddb3639c765b411ad28fa601627acb3a15fa005e38",
+   "path": "https://www.irs.gov/pub/irs-pdf/p1345.pdf",
+   "last": "原始资料登记位置",
+   "sha256": "31fb86a97f6edd0ac1cd8ae43643a973ceae0a0ce36384718d72175ce0a9619e",
+   "collected": "2026-12-24T21:10:29+00:00",
+   "status": "pdf-inspected",
+   "linked": [],
+   "pdfScope": "topic-only",
+   "pages": [
+    25
+   ]
+  }
+ },
+ "domains": [
+  {
+   "family": "deficiency",
+   "region": "US",
+   "axis": "action",
+   "from": "2021-01-01",
+   "all": [
+    [
+     "美国",
+     "美籍",
+     "美国籍",
+     "美方",
+     "美国国税局",
+     "IRS",
+     "美国联邦",
+     "美企",
+     "在美",
+     "海外美国",
+     "赴美"
+    ],
+    [
+     "CP3219A",
+     "税务法院",
+     "法定补税",
+     "补税通知",
+     "差额通知",
+     "欠税通知",
+     "税务法庭",
+     "纳税法院",
+     "6213"
+    ]
+   ],
+   "avoid": [],
+   "rolling": false,
+   "members": [
+    {
+     "id": "us-irc-6213",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-aur-cp3219a",
+     "if": [
+      "CP3219A",
+      "CP3219-A"
+     ],
+     "required": false
+    },
+    {
+     "id": "us-tax-court-filing",
+     "if": [
+      "法院",
+      "请愿",
+      "自行",
+      "出庭",
+      "执业",
+      "代理",
+      "申请",
+      "诉讼"
+     ],
+     "required": false
+    },
+    {
+     "id": "us-irs-8821",
+     "if": [
+      "8821",
+      "资料查阅",
+      "信息授权"
+     ],
+     "required": true
+    },
+    {
+     "id": "us-irs-2848",
+     "if": [
+      "代理",
+      "授权",
+      "2848",
+      "8821",
+      "代签",
+      "出庭",
+      "代表"
+     ],
+     "required": true
+    }
+   ]
+  },
+  {
+   "family": "deficiency",
+   "region": "US",
+   "axis": "action",
+   "from": "2021-01-01",
+   "all": [
+    [
+     "美国",
+     "美籍",
+     "美国籍",
+     "美方",
+     "美国国税局",
+     "IRS",
+     "美国联邦",
+     "美企",
+     "在美",
+     "海外美国",
+     "赴美"
+    ],
+    [
+     "8821",
+     "2848",
+     "代理授权",
+     "税务委托",
+     "税务授权",
+     "信息授权"
+    ]
+   ],
+   "avoid": [
+    "税务法院",
+    "补税通知",
+    "法定补税",
+    "CP3219A"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "us-irs-8821",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-irs-2848",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-tax-court-filing",
+     "if": [
+      "法院",
+      "执业",
+      "出庭"
+     ],
+     "required": false
+    }
+   ]
+  },
+  {
+   "family": "owned-company",
+   "region": "US",
+   "axis": "tax",
+   "from": "2018-01-01",
+   "all": [
+    [
+     "美国",
+     "美籍",
+     "美国籍",
+     "美方",
+     "美国国税局",
+     "IRS",
+     "美国联邦",
+     "美企",
+     "在美",
+     "海外美国",
+     "赴美"
+    ],
+    [
+     "5472",
+     "外资",
+     "外商",
+     "外国股东",
+     "母公司",
+     "外国人持有",
+     "境外股东",
+     "外国控制",
+     "国外股东",
+     "外国关联",
+     "关联交易",
+     "全资",
+     "外方",
+     "境外关联"
+    ],
+    [
+     "美国公司",
+     "企业",
+     "公司",
+     "法人",
+     "LLC",
+     "5472",
+     "1120",
+     "6038A"
+    ]
+   ],
+   "avoid": [
+    "个人海外劳动所得"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "us-irc-6038a",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-irs-5472",
+     "if": [],
+     "required": false
+    },
+    {
+     "id": "us-irs-1120",
+     "if": [],
+     "required": false
+    },
+    {
+     "id": "us-irs-7004",
+     "if": [],
+     "required": false
+    }
+   ]
+  },
+  {
+   "family": "owned-company",
+   "region": "US",
+   "axis": "tax",
+   "from": "2025-01-01",
+   "all": [
+    [
+     "美国",
+     "美籍",
+     "美国籍",
+     "美方",
+     "美国国税局",
+     "IRS",
+     "美国联邦",
+     "美企",
+     "在美",
+     "海外美国",
+     "赴美"
+    ],
+    [
+     "1120",
+     "7004",
+     "公司年报",
+     "公司税表",
+     "联邦公司所得税",
+     "美国公司报税"
+    ]
+   ],
+   "avoid": [
+    "5472",
+    "外资",
+    "母公司",
+    "外方",
+    "境外股东",
+    "境外关联",
+    "外国人持有",
+    "外商",
+    "外国控制",
+    "外国关联",
+    "关联交易"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "us-irs-1120",
+     "if": [],
+     "required": false
+    },
+    {
+     "id": "us-irs-7004",
+     "if": [],
+     "required": true
+    }
+   ]
+  },
+  {
+   "family": "overseas-work",
+   "region": "US",
+   "axis": "tax",
+   "from": "2018-01-01",
+   "all": [
+    [
+     "美国",
+     "美籍",
+     "美国籍",
+     "美方",
+     "美国国税局",
+     "IRS",
+     "美国联邦",
+     "美企",
+     "在美",
+     "海外美国",
+     "赴美"
+    ],
+    [
+     "自雇",
+     "自由职业",
+     "个体",
+     "自营",
+     "个人业务",
+     "自己接单",
+     "海外劳动所得",
+     "境外劳动所得",
+     "境外劳务所得",
+     "境外赚取",
+     "自已接单",
+     "独立承包",
+     "海外免税",
+     "工作室",
+     "2555",
+     "FEIE",
+     "ScheduleSE",
+     "海外排除",
+     "境外工资排除"
+    ]
+   ],
+   "avoid": [
+    "美加协定",
+    "加美协定"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "us-irc-911",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-services-place",
+     "if": [],
+     "required": false
+    },
+    {
+     "id": "us-feie-2025",
+     "if": [],
+     "required": false
+    },
+    {
+     "id": "us-irc-1402",
+     "if": [
+      "自雇",
+      "工作室",
+      "个体",
+      "自由职业",
+      "自营",
+      "接单",
+      "独立承包",
+      "ScheduleSE"
+     ],
+     "required": true
+    },
+    {
+     "id": "us-schedule-se-2025",
+     "if": [
+      "自雇",
+      "工作室",
+      "个体",
+      "自由职业",
+      "自营",
+      "接单",
+      "独立承包",
+      "ScheduleSE"
+     ],
+     "required": false
+    }
+   ]
+  },
+  {
+   "family": "employment",
+   "region": "US-CA",
+   "axis": "tax",
+   "from": "2010-01-01",
+   "all": [
+    [
+     "美国",
+     "美加",
+     "加美",
+     "美籍"
+    ],
+    [
+     "加拿大",
+     "美加",
+     "加美"
+    ],
+    [
+     "雇员",
+     "受雇",
+     "工资",
+     "薪金",
+     "薪酬",
+     "雇主",
+     "短派",
+     "雇佣",
+     "派驻"
+    ],
+    [
+     "协定",
+     "条约",
+     "免税",
+     "征税权",
+     "待遇",
+     "居民"
+    ]
+   ],
+   "avoid": [
+    "三国协定",
+    "咨询公司收取"
+   ],
+   "rolling": true,
+   "members": [
+    {
+     "id": "us-ca-wages",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "us-ca-protocol-2007",
+     "if": [],
+     "required": true
+    }
+   ]
+  },
+  {
+   "family": "services",
+   "region": "CA",
+   "axis": "tax",
+   "from": "2010-01-01",
+   "all": [
+    [
+     "加拿大",
+     "多伦多",
+     "安大略",
+     "温哥华",
+     "蒙特利尔",
+     "渥太华",
+     "卡尔加里",
+     "CRA",
+     "加拿大全境"
+    ],
+    [
+     "非居民",
+     "预扣",
+     "境外企业",
+     "海外公司",
+     "外国公司",
+     "外商",
+     "境外供应商",
+     "居民证明",
+     "T4A-NR",
+     "Regulation105",
+     "代扣",
+     "扣缴",
+     "境外服务",
+     "非本地"
+    ],
+    [
+     "服务",
+     "工程",
+     "调试",
+     "咨询",
+     "劳务",
+     "T4A-NR",
+     "技术支持",
+     "培训",
+     "演出",
+     "佣金",
+     "设计",
+     "安装",
+     "维修"
+    ]
+   ],
+   "avoid": [
+    "受雇所得",
+    "雇员工资",
+    "外国雇员工资"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "ca-regulation-105",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "ca-ic75-allocation",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "ca-t4a-nr",
+     "if": [],
+     "required": false
+    }
+   ]
+  },
+  {
+   "family": "payment",
+   "region": "CN",
+   "axis": "tax",
+   "from": "2021-06-29",
+   "all": [
+    [
+     "内地",
+     "中国",
+     "境内机构",
+     "境内公司",
+     "境内企业",
+     "大陆",
+     "我国"
+    ],
+    [
+     "付汇",
+     "汇出",
+     "对外支付",
+     "支付备案",
+     "税务备案"
+    ],
+    [
+     "境外",
+     "备案",
+     "对外支付",
+     "外汇"
+    ],
+    [
+     "分次",
+     "首笔",
+     "第一笔",
+     "多次",
+     "分期",
+     "分批",
+     "汇几次",
+     "同一份",
+     "多笔",
+     "几笔",
+     "重复",
+     "一次备案",
+     "展销",
+     "差旅",
+     "免办",
+     "豁免",
+     "再投资",
+     "会议费",
+     "特殊情形",
+     "展位费",
+     "例外",
+     "门槛",
+     "分两",
+     "分三",
+     "分四"
+    ]
+   ],
+   "avoid": [
+    "香港付款",
+    "外国付款人",
+    "境外公司向",
+    "外地付款人",
+    "境外付款人",
+    "美国公司向",
+    "外国公司向",
+    "新加坡公司向"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "cn-remit-40",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "cn-remit-19",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "cn-remit-guidance",
+     "if": [],
+     "required": true
+    }
+   ]
+  },
+  {
+   "family": "platform-reporting",
+   "region": "EU",
+   "axis": "tax",
+   "from": "2023-01-01",
+   "all": [
+    [
+     "欧盟",
+     "DAC7",
+     "欧共体"
+    ],
+    [
+     "卖方",
+     "卖家",
+     "报送",
+     "平台",
+     "运营者",
+     "申报",
+     "房东",
+     "销售",
+     "短租",
+     "转租",
+     "DAC7"
+    ]
+   ],
+   "avoid": [
+    "仅讨论CRS"
+   ],
+   "rolling": false,
+   "members": [
+    {
+     "id": "eu-dac7-exclusions",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "eu-dac7-operator",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "eu-dac7-data",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "eu-dac7-tax",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "eu-dac7-followup",
+     "if": [
+      "催报",
+      "关户",
+      "不配合",
+      "催促",
+      "暂扣",
+      "撤销注册",
+      "提醒几次"
+     ],
+     "required": true
+    }
+   ]
+  },
+  {
+   "family": "event-admission",
+   "region": "EU",
+   "axis": "tax",
+   "from": "2025-01-01",
+   "all": [
+    [
+     "欧盟",
+     "欧洲法院",
+     "欧共体",
+     "增值税指令",
+     "欧盟法院",
+     "C-647/17"
+    ],
+    [
+     "增值税",
+     "VAT",
+     "服务地点",
+     "供应地",
+     "征税地",
+     "入场权",
+     "征税权",
+     "课税地"
+    ],
+    [
+     "培训",
+     "研讨",
+     "讲座",
+     "教育",
+     "门票",
+     "入场",
+     "课程",
+     "活动",
+     "比赛",
+     "会议",
+     "参会",
+     "网络课",
+     "线上课",
+     "线上票",
+     "会展",
+     "展览",
+     "演出"
+    ]
+   ],
+   "avoid": [],
+   "rolling": false,
+   "members": [
+    {
+     "id": "eu-vat-events",
+     "if": [],
+     "required": true
+    },
+    {
+     "id": "eu-vat-virtual-2025",
+     "if": [
+      "线上",
+      "虚拟",
+      "在线",
+      "远程",
+      "直播",
+      "流媒体",
+      "互联网",
+      "视频",
+      "线上课",
+      "网络",
+      "数字",
+      "网课"
+     ],
+     "required": true
+    },
+    {
+     "id": "eu-vat-srf",
+     "if": [
+      "判例",
+      "判过",
+      "案",
+      "裁决",
+      "法院",
+      "培训",
+      "预付",
+      "提前报名",
+      "C-647/17"
+     ],
+     "required": true
+    },
+    {
+     "id": "eu-vat-education",
+     "if": [
+      "入场",
+      "会场",
+      "课程",
+      "培训",
+      "票",
+      "门票",
+      "讲座",
+      "预定",
+      "网课",
+      "场馆",
+      "报名",
+      "电子服务"
+     ],
+     "required": true
+    }
+   ]
+  }
+ ],
+ "practiceBuild": {
+  "date": "2026-12-25",
+  "mode": "internal-review",
+  "issued": false
+ }
+}
