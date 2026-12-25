@@ -2,7 +2,7 @@
 
 English | [中文](README.zh.md)
 
-[![License: LoLR EULA](https://img.shields.io/badge/License-LoLR_EULA-blue.svg)](LICENSE)
+[![License: LoLR EULA](https://img.shields.io/badge/License-LoLR_EULA-blue.svg)](LICENSE.md)
 [![Node.js](https://img.shields.io/badge/Node.js-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?logo=node.js&logoColor=white)](package.json)
 [![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -165,10 +165,10 @@ If you build on the upstream harness, please cite:
 
 [LoLR TaxLexis Harness Software License (Free Edition)](EULA.md)
 
-This project as a whole is distributed under the [LoLR TaxLexis Harness Software License (Free Edition)](EULA.md); [LICENSE](LICENSE) gives an overview. Personal study, academic research, teaching and internal evaluation of up to 90 days are free; commercial use requires a signed written agreement — see [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+This project as a whole is distributed under the [LoLR TaxLexis Harness Software License (Free Edition)](EULA.md); [LICENSE](LICENSE.md) gives an overview. Personal study, academic research, teaching and internal evaluation of up to 90 days are free; commercial use requires a signed written agreement — see [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
 
 This project is a fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (Copyright (c) 2026 DeepSeek, MIT). Portions derived from DeepSeek Harness remain under the MIT License; the original copyright notice and permission notice are retained in full in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The LoLR TaxLexis model weights are licensed separately under the LoLR Model License ([中文](LICENSE.md) / [English](LICENSE_EN.md)); the base model Qwen4-35B-A3B is under the [Apache License 2.0](LICENSE-APACHE-2.0.txt) with its origin notice in [NOTICE](NOTICE). Generated content is AI output for reference only — see [DISCLAIMER.md](DISCLAIMER.md).
+The LoLR TaxLexis model weights are licensed separately under the LoLR Model License ([中文](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)); the base model Qwen4-35B-A3B is under the [Apache License 2.0](LICENSE-APACHE-2.0.txt) with its origin notice in [NOTICE](NOTICE). Generated content is AI output for reference only — see [DISCLAIMER.md](DISCLAIMER.md).
 
 Third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
