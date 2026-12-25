@@ -186,6 +186,7 @@ const SENTENCE_MODEL_EXPERIENCE: Readonly<Record<string, SentenceContract>> = {
   'packages/client/ui-sidebar-right': { kind: 'none', reason: 'Browser-side UI plugin layer; registers nothing model-facing.' },
   'packages/client/ui-sidebar': { kind: 'none', reason: 'Browser-side UI plugin layer; registers nothing model-facing.' },
   'packages/client/ui-brand-official': { kind: 'none', reason: 'Browser-side presentation occupants; registers nothing model-facing.' },
+  'packages/tax/intl-tax-engine-host': { kind: 'indirect', reason: 'The launcher-side handshake appends the shipped engine payload rows; that payload\'s preset and adapter own every model-visible contribution.' },
   'packages/tax/ui-simple-app': { kind: 'none', reason: 'Fork brand slot occupants and document title; registers nothing model-facing.' },
   'packages/tax/ui-app-guide': { kind: 'none', reason: 'Browser-side first-launch guide overlay; registers nothing model-facing.' },
   'packages/client/ui-approval': { kind: 'none', reason: 'Browser-side approval presentation; registers nothing model-facing.' },

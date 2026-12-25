@@ -33,7 +33,7 @@ describe('desktop package-set selection', () => {
         dependencies: { '@deepseek-ai/dsh-base': '^1.0.0', external: '^2.0.0' },
         optionalDependencies: { '@deepseek-ai/platform-package': '1.0.0', '@deepseek-ai/missing-platform': '1.0.0' },
       })],
-      ['lolr-buddy-personal-desktop-host', packed('lolr-buddy-personal-desktop-host', {
+      ['lolr-taxlexis-harness-desktop-host', packed('lolr-taxlexis-harness-desktop-host', {
         dependencies: { '@deepseek-ai/dsh': '^1.0.0' },
       })],
       ['@deepseek-ai/dsh-base', packed('@deepseek-ai/dsh-base', {
@@ -47,7 +47,7 @@ describe('desktop package-set selection', () => {
       '@deepseek-ai/cordis',
       '@deepseek-ai/dsh',
       '@deepseek-ai/dsh-base',
-      'lolr-buddy-personal-desktop-host',
+      'lolr-taxlexis-harness-desktop-host',
       '@deepseek-ai/platform-package',
     ])
   })
@@ -59,14 +59,14 @@ describe('desktop package-set selection', () => {
       ['@deepseek-ai/dsh', packed('@deepseek-ai/dsh', {
         dependencies: { [dependency]: '^1.0.0' },
       })],
-      ['lolr-buddy-personal-desktop-host', packed('lolr-buddy-personal-desktop-host', {
+      ['lolr-taxlexis-harness-desktop-host', packed('lolr-taxlexis-harness-desktop-host', {
         dependencies: { '@deepseek-ai/dsh': '^1.0.0' },
       })],
     ])
     expect(() => selectDesktopPackageClosure(available, { platform: 'win32', arch: 'x64' })).toThrow(/unpacked package/u)
     expect(() => selectDesktopPackageClosure(new Map([
       ['@deepseek-ai/dsh', packed('@deepseek-ai/dsh')],
-    ]), { platform: 'win32', arch: 'x64' })).toThrow(/omit lolr-buddy-personal-desktop-host/u)
+    ]), { platform: 'win32', arch: 'x64' })).toThrow(/omit lolr-taxlexis-harness-desktop-host/u)
   })
 
   it('leaves independently published Office packages to npm resolution', () => {
@@ -77,10 +77,10 @@ describe('desktop package-set selection', () => {
           '@deepseek-ai/libreoffice-kit-wasm': '0.0.1',
         },
       })],
-      ['lolr-buddy-personal-desktop-host', packed('lolr-buddy-personal-desktop-host')],
+      ['lolr-taxlexis-harness-desktop-host', packed('lolr-taxlexis-harness-desktop-host')],
     ])
     expect(selectDesktopPackageClosure(available, { platform: 'win32', arch: 'x64' }).map(entry => entry.manifest.name)).toEqual([
-      '@deepseek-ai/dsh', 'lolr-buddy-personal-desktop-host',
+      '@deepseek-ai/dsh', 'lolr-taxlexis-harness-desktop-host',
     ])
   })
 
@@ -105,7 +105,7 @@ const macProvider = '@deepseek-ai/dsh-cua-macos'
 const webBundle = '@deepseek-ai/dsh-web-app'
 const targetManifests = () => new Map<string, PackedDesktopPackage>([
   ['@deepseek-ai/dsh', packed('@deepseek-ai/dsh', { dependencies: { [webBundle]: '1.0.0' } })],
-  ['lolr-buddy-personal-desktop-host', packed('lolr-buddy-personal-desktop-host')],
+  ['lolr-taxlexis-harness-desktop-host', packed('lolr-taxlexis-harness-desktop-host')],
   [webBundle, packed(webBundle, {
     optionalDependencies: { [macProvider]: '1.0.0' }, dependencies: { '@deepseek-ai/dsh-cua': '1.0.0' },
   })],
@@ -149,7 +149,7 @@ it('copies no macOS tarball into the Windows package set', () => {
     const folder = join(root, stem, 'package')
     mkdirSync(folder, { recursive: true })
     writeFileSync(join(folder, 'package.json'), JSON.stringify(entry.manifest))
-    if (name === 'lolr-buddy-personal-desktop-host') {
+    if (name === 'lolr-taxlexis-harness-desktop-host') {
       for (const file of DESKTOP_HOST_RUNTIME_FILES) {
         mkdirSync(join(folder, file, '..'), { recursive: true })
         writeFileSync(join(folder, file), '')

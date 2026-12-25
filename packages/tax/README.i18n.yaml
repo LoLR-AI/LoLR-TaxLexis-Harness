@@ -3,20 +3,20 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/tax/README.md
 /:
-  en: 47bbb14d8860d9d1
-  zh: 9a7a04b879d55249
-/tax-lolr-buddy-personal-fork-specific-plugins:
-  en: ea5ba6ab5c76126a
-  zh: 753fdc337927e8ac
-/tax-lolr-buddy-personal-fork-specific-plugins/overview:
-  en: aeb2fe4a6aa5c813
-  zh: bfdc5ccf3c0bf50b
-/tax-lolr-buddy-personal-fork-specific-plugins/packages:
-  en: 3a6b960b8b688f5f
-  zh: 8262626b5f60288a
-/tax-lolr-buddy-personal-fork-specific-plugins/related-documentation:
+  en: ed206a840f89e946
+  zh: 8ae545d9388ea40c
+/tax-lolr-taxlexis-harness-fork-specific-plugins:
+  en: 4bba2bfa543b6ad6
+  zh: 3341e19e9a10557b
+/tax-lolr-taxlexis-harness-fork-specific-plugins/overview:
+  en: de4ddd88e537e897
+  zh: 2afd9a99f12cbb96
+/tax-lolr-taxlexis-harness-fork-specific-plugins/packages:
+  en: c6470e94ac6d16c7
+  zh: 381ff86f1d18f40f
+/tax-lolr-taxlexis-harness-fork-specific-plugins/related-documentation:
   en: 563bdc327cdeb84b
   zh: d370b1310b5bab12
-/tax-lolr-buddy-personal-fork-specific-plugins/dev-note:
-  en: 7a08f0bd44c5d4c4
-  zh: 9dc523cf11d0001c
+/tax-lolr-taxlexis-harness-fork-specific-plugins/dev-note:
+  en: cdefce2f64108ec8
+  zh: 3ca0f19bf6028a9c

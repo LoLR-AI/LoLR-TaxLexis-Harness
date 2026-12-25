@@ -18,7 +18,7 @@
   config:
     personaPrefix: >-
       You are a coding agent powered by the {{model}} model.
-    # LoLR Buddy Personal branding: restate the base layer's opt-out. A patch replaces
+    # LoLR TaxLexis Harness branding: restate the base layer's opt-out. A patch replaces
     # the row's whole config, so omitting this key falls back to the plugin
     # default (true) and injects the "powered by DeepSeek Harness" opener.
     includeHarnessIdentity: false
@@ -250,7 +250,7 @@
     # URL as optional runtime context. A complete agent-preset persona replaces
     # the sections, and a persona that suppresses optional runtime context
     # also drops the two value lines.
-    # LoLR Buddy Personal branding: disabled — its sections and runtime context name
+    # LoLR TaxLexis Harness branding: disabled — its sections and runtime context name
     # the "DeepSeek Harness" checkout and Web GUI, leaking the upstream brand
     # into identity answers.
     - id: harness-dev-context
@@ -748,10 +748,12 @@
 
 # The preset selection registry. The shipped preset declarations follow as
 # separate patch files under `presets/`, listed after this file in
-# `package.json` `dsh.bundle.patch`. The fork ships the international tax
-# preset (registered by the base bundle's intl-tax-agent) as the new-task
-# default; a launch patch or the Settings UI may still select another.
+# `package.json` `dsh.bundle.patch`. The new-task default stays `standard`,
+# which every deployment registers. The shipped international tax engine
+# appends its own `international-tax` preset only when the launcher enables it,
+# so that conditional row can never serve as the unconditional default; a
+# launch patch or the Settings UI selects it instead.
 - id: agent-preset-registry
   disabled: false
   config:
-    default: intl-tax
+    default: standard

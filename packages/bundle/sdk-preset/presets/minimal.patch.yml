@@ -12,7 +12,7 @@
           - id: persona
             name: '@deepseek-ai/dsh-persona'
             config:
-              prefix: You are a helpful LoLR Buddy Personal assistant.
+              prefix: You are a helpful LoLR TaxLexis Harness assistant.
               complete: true
               includeRuntimeContext: false
           - id: tool-fs

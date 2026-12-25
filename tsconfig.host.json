@@ -428,7 +428,7 @@
     { "path": "./packages/extensions/cordis-host-runner" },
     { "path": "./packages/extensions/tool-cordis" },
     { "path": "./packages/tax/local-model-center/tsconfig.host.json" },
-    { "path": "./packages/tax/intl-tax-agent" },
+    { "path": "./packages/tax/intl-tax-engine-host" },
     { "path": "./packages/experimental/hook-protocol" },
     { "path": "./packages/experimental/hooks-claude-code" },
     { "path": "./packages/experimental/hooks-codex" },

@@ -758,8 +758,8 @@ function electronInstallGate(): Gate {
   return {
     id: 'electron-install',
     label: 'Electron binary',
-    displayCommand: 'pnpm --filter lolr-buddy-personal-desktop exec install-electron',
-    ...pnpmInvocation(['--filter', 'lolr-buddy-personal-desktop', 'exec', 'install-electron']),
+    displayCommand: 'pnpm --filter lolr-taxlexis-harness-desktop exec install-electron',
+    ...pnpmInvocation(['--filter', 'lolr-taxlexis-harness-desktop', 'exec', 'install-electron']),
     env: { ELECTRON_GET_USE_PROXY: '1' },
     retries: 2,
     retryDelayMs: 15000,

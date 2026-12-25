@@ -73,10 +73,10 @@ import { DesktopQuitConfirmation } from './quit-confirmation.ts'
 import { DesktopTray } from './tray.ts'
 import { DesktopBackgroundNotice } from './background-notice.ts'
 
-// LoLR Buddy Personal fork: a unique app.name separates this application's userData
+// LoLR TaxLexis Harness fork: a unique app.name separates this application's userData
 // directory and Electron single-instance lock from the upstream DeepSeek build.
 // Must run before the first app.getPath('userData') call below.
-app.setName('LoLR Buddy Personal')
+app.setName('LoLR TaxLexis Harness')
 
 let focusPrimaryWindow = (): void => {}
 let stopForRecovery = async (): Promise<void> => { await stopOperationReports() }
@@ -224,6 +224,44 @@ function runtimeResources(): RuntimeResources {
   const nativeRoot = development ? app.getAppPath() : join(process.resourcesPath, 'app.asar.unpacked')
   const frameReceiverPath = join(nativeRoot, 'lib', 'native', `${process.platform}-${process.arch}`, 'frame-forwarding.node')
   return { node, nodeBin, pnpm, dsh, frameReceiverPath }
+}
+
+/**
+ * Resource root holding the staged international tax engine payload.
+ *
+ * The payload ships beside the runtime payload rather than inside the asar
+ * archive, because its restricted worker must execute real files. An unpackaged
+ * launch uses the same target-owned staging directory the packager fills, so a
+ * developer runs `prepare:intl-tax` once and both modes read one layout.
+ * @returns the absolute resource root.
+ */
+function internationalTaxResources(): string {
+  const configured = process.env.DSH_INTL_TAX_RESOURCES
+  if (configured !== undefined && configured !== '') return configured
+  return app.isPackaged
+    ? process.resourcesPath
+    : join(app.getAppPath(), '.desktop-build', 'targets', desktopBuildTarget(), 'intl-tax')
+}
+
+/**
+ * Whether this launch wires the international tax engine.
+ *
+ * The distribution ships the engine on, so an unset or empty switch enables it
+ * and only an explicit `0` opts out. The Host compares the value against `1`, so
+ * the shell normalizes it here rather than forwarding an arbitrary string.
+ * @returns the switch value the Host reads.
+ */
+function internationalTaxEnabled(): string {
+  return process.env.DSH_INTL_TAX === '0' ? '0' : '1'
+}
+
+/** Packaging target name of the payload an unpackaged launch was prepared against. */
+function desktopBuildTarget(): string {
+  const platform = process.env.DSH_DESKTOP_TARGET_PLATFORM
+    ?? (process.platform === 'darwin' ? 'darwin' : process.platform === 'win32' ? 'win32' : 'linux')
+  const os = platform === 'darwin' ? 'mac' : platform === 'win32' ? 'win' : platform
+  const arch = process.env.DSH_DESKTOP_TARGET_ARCH ?? (os === 'win' ? 'x64' : process.arch)
+  return `${os}-${arch}`
 }
 
 function developmentPrimaryRuntime(): string {
@@ -553,7 +591,16 @@ async function main(): Promise<void> {
   const backend = new DesktopBackendController((onFailure) => {
     const host = new DesktopHostProcess(resources.node, resources.dsh, activeProject, {
       inspectPort: developmentHostInspectPort(development),
-      environment: { ...hostEnvironment, DSH_CLIENT_VERSION: desktopClientVersion() },
+      environment: {
+        ...hostEnvironment,
+        DSH_CLIENT_VERSION: desktopClientVersion(),
+        // This distribution ships the international tax mode as its headline
+        // preset, so the engine is on by default; `DSH_INTL_TAX=0` opts a launch
+        // out and leaves the standard default in place.
+        DSH_INTL_TAX: internationalTaxEnabled(),
+        DSH_INTL_TAX_RESOURCES: internationalTaxResources(),
+        DSH_INTL_TAX_USER_DATA: app.getPath('userData'),
+      },
       primaryRuntime,
       packageManager: resources,
       frameReceiverPath: resources.frameReceiverPath,
@@ -747,7 +794,7 @@ async function main(): Promise<void> {
   let cachedBundledDshVersion: string | undefined
   const readBundledDshVersion = (): string =>
     cachedBundledDshVersion ??= app.isPackaged ? readDesktopRuntime(resources.dsh).release.version : app.getVersion()
-  // LoLR Buddy Personal ships without an update service on every platform.
+  // LoLR TaxLexis Harness ships without an update service on every platform.
   // The whole update feature stays off unconditionally: no menu entry, no manual
   // prompt, no feed polling, and no mandatory-policy requests, even if a future
   // build accidentally embeds app-update.yml.
@@ -1257,7 +1304,7 @@ async function main(): Promise<void> {
   const applicationIconPath = development ? join(app.getAppPath(), 'resources', 'icon-windows.png')
     : join(process.resourcesPath, 'icon.png')
   app.setAboutPanelOptions({
-    applicationName: 'LoLR Buddy Personal',
+    applicationName: 'LoLR TaxLexis Harness',
     applicationVersion: app.getVersion(),
     // The release has no separate build number; omit Electron's bundle version.
     version: '',

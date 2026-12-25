@@ -41,12 +41,17 @@ export {
   type ProfilePluginLocation, type ProfilePluginDependency, type ProfilePluginInventory, type ProfilePluginReconciliation,
 } from './profile-plugins.ts'
 
+/** Context slot the launcher fills with its boot-time patch transform, so live recomposition keeps launcher-injected rows. */
+export const PROFILE_PATCH_TRANSFORM_KEY = 'profilePatchTransform'
+
 declare module '@deepseek-ai/cordis' {
   interface Context {
     /** Harness-home path resolver available to Loader `!!js` config expressions. */
     dshHomePath?: typeof dshHomePath
     /** Harness-home category path resolver available to Loader `!!js` config expressions. */
     dshPath?: typeof dshPath
+    /** Launcher-owned transform re-applied to every live recomposition's disk-read patch list; absent in plain boots. */
+    profilePatchTransform?: (patches: PatchOptions[]) => Promise<PatchOptions[]>
   }
 
   interface Events {
@@ -310,7 +315,9 @@ export interface ProfileRecomposition {
  * start afterwards when the update left them without a running fiber; and activation is judged. A failure before the generation applies,
  * including a publication the resolution rejects, which reports `package-moved`, puts the removed rows back at their
  * places, starting them again, and starts the entries that ran again. An entry waiting for a service is reported as a
- * warning unless it is required. Patches are copied with `structuredClone`, so they hold no functions.
+ * warning unless it is required. Patches are copied with `structuredClone`, so they hold no functions. The launcher's
+ * {@link PROFILE_PATCH_TRANSFORM_KEY} transform, when provided, is re-applied to the list first: launcher-injected
+ * rows exist only in that transform's output, not in any patch file.
  * @param ctx Booted root context.
  * @param patches Complete ordered patch list.
  * @param binName Diagnostic prefix.
@@ -342,8 +349,12 @@ export async function reconcileProfilePatches(
 }
 
 async function recompose(
-  ctx: Context, patches: PatchOptions[], binName: string, options: ProfileRecompositionOptions, withResolution: boolean,
+  ctx: Context, listed: PatchOptions[], binName: string, options: ProfileRecompositionOptions, withResolution: boolean,
 ): Promise<ProfileRecomposition> {
+  // A disk-read list lacks the launcher's injected rows; without re-applying its
+  // transform the generation below would stop them as "no longer listed".
+  const transform = ctx.get(PROFILE_PATCH_TRANSFORM_KEY)
+  const patches = transform === undefined ? listed : await transform(listed)
   const { requiredIds = [], running = [] } = options
   let applying = false
   // The rows stopped first, which a failure before the generation applies puts back.

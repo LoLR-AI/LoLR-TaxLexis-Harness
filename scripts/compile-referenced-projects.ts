@@ -188,7 +188,7 @@ export function libraryBuildSteps(
   if (faces === 'host') return host
   return [
     ...host,
-    pnpmStep('desktop-bundle', 'Desktop bundle', ['--filter', 'lolr-buddy-personal-desktop', 'run', 'bundle'], ['host-bundle']),
+    pnpmStep('desktop-bundle', 'Desktop bundle', ['--filter', 'lolr-taxlexis-harness-desktop', 'run', 'bundle'], ['host-bundle']),
     compilerStep(root, compiler, 'client', mode, ['desktop-bundle']),
     pnpmStep('client-bundle', 'Client bundle', ['exec', 'tsdown', '--config-loader', 'native', '--env.DSH_BUILD_FACE', 'client'], ['client-src']),
   ]

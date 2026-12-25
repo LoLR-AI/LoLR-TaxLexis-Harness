@@ -1013,6 +1013,9 @@ importers:
       '@deepseek-ai/dsh-host-webserver':
         specifier: workspace:*
         version: link:../../packages/host/webserver
+      '@deepseek-ai/dsh-intl-tax-engine-host':
+        specifier: workspace:*
+        version: link:../../packages/tax/intl-tax-engine-host
       '@deepseek-ai/dsh-jobs':
         specifier: workspace:*
         version: link:../../packages/jobs/jobs
@@ -3066,9 +3069,6 @@ importers:
       '@deepseek-ai/dsh-hmr':
         specifier: workspace:*
         version: link:../../boot/hmr
-      '@deepseek-ai/dsh-intl-tax-agent':
-        specifier: workspace:*
-        version: link:../../tax/intl-tax-agent
       '@deepseek-ai/dsh-jobs-local':
         specifier: workspace:*
         version: link:../../jobs/jobs-local
@@ -23099,42 +23099,20 @@ importers:
         specifier: workspace:*
         version: link:../../util/error
 
-  packages/tax/intl-tax-agent:
-    dependencies:
-      '@deepseek-ai/dsh-storage-domain':
-        specifier: workspace:*
-        version: link:../../storage/storage-domain
-      zod:
-        specifier: 4.6.6
-        version: 4.6.6
+  packages/tax/intl-tax-engine-host:
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: workspace:~
         version: link:../../../vendor/cordis
-      '@deepseek-ai/cordis-plugin-loader':
+      '@deepseek-ai/cordis-plugin-include':
         specifier: workspace:~
-        version: link:../../../vendor/loader
-      '@deepseek-ai/dsh-agent':
+        version: link:../../../vendor/include
+      '@deepseek-ai/dsh-agent-preset':
         specifier: workspace:*
-        version: link:../../core/agent
-      '@deepseek-ai/dsh-agent-default-model':
+        version: link:../../preset/agent-preset
+      '@deepseek-ai/dsh-llm':
         specifier: workspace:*
-        version: link:../../core/agent-default-model
-      '@deepseek-ai/dsh-agent-preset-registry':
-        specifier: workspace:*
-        version: link:../../preset/agent-preset-registry
-      '@deepseek-ai/dsh-api-session-controller':
-        specifier: workspace:*
-        version: link:../../api/session-controller
-      '@deepseek-ai/dsh-api-workspace-controller':
-        specifier: workspace:*
-        version: link:../../api/workspace-controller
-      '@deepseek-ai/dsh-local-model-center':
-        specifier: workspace:*
-        version: link:../local-model-center
-      '@deepseek-ai/dsh-schedule':
-        specifier: workspace:*
-        version: link:../../schedule/schedule
+        version: link:../../llm/llm
 
   packages/tax/local-model-center:
     dependencies:

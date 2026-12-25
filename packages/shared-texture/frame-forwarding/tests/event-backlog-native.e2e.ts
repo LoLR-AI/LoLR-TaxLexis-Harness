@@ -9,7 +9,7 @@
  * Each case stalls the JavaScript thread with `Atomics.wait` inside a receiver callback, so native threads queue events
  * that nothing dispatches, and ends the stall on a producer's signal file rather than after a fixed time.
  *
- * Prerequisites: build the addon with `pnpm --filter lolr-buddy-personal-desktop run build:native`, on Windows
+ * Prerequisites: build the addon with `pnpm --filter lolr-taxlexis-harness-desktop run build:native`, on Windows
  * from a Visual Studio x64 developer environment (vcvarsall); on macOS the Xcode command line tools provide clang++.
  * The suite compiles its producer with the same toolchain and skips itself when the addon is missing.
  */

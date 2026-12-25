@@ -9,7 +9,7 @@
 - id: system-prompt
   config:
     personaPrefix: >-
-      You are an agent of LoLR Buddy Personal, powered by the {{model}} model.
+      You are an agent of LoLR TaxLexis Harness, powered by the {{model}} model.
 
 # Session adoption reads the registry's projection. An earlier bundle may supply its default.
 - id: agent-preset-registry

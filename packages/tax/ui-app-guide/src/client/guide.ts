@@ -28,7 +28,7 @@ const WELCOME_TOUR_VERSION_KEY = 'dsh-app:welcome-tour-version'
  * - 0 means the tour is disabled.
  * - Increment to re-show the tour after content changes.
  */
-export const WELCOME_TOUR_VERSION = 3
+export const WELCOME_TOUR_VERSION = 4
 
 /** Check whether the welcome tour should be shown. */
 export function shouldShowWelcomeTour(): boolean {

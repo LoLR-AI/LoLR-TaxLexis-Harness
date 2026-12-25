@@ -57,7 +57,7 @@ async function fixture(reload: 'live' | 'startup' = 'live', overlay = false, pre
   const anchor = sourceInstallation ? join(home, 'apps', 'cli', 'package.json') : join(home, 'package.json')
   if (sourceInstallation) {
     mkdirSync(join(home, 'apps', 'cli'), { recursive: true })
-    writeFileSync(join(home, 'package.json'), '{"name":"lolr-buddy-personal"}')
+    writeFileSync(join(home, 'package.json'), '{"name":"lolr-taxlexis-harness"}')
   }
   writeFileSync(anchor, JSON.stringify(sourceInstallation
     ? { name: '@deepseek-ai/dsh', dependencies: { '@deepseek-ai/dsh-app-boot': 'workspace:*' } }

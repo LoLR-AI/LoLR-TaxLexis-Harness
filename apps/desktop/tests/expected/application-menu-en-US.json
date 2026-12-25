@@ -1,6 +1,6 @@
 [
   {
-    "label": "About LoLR Buddy Personal",
+    "label": "About LoLR TaxLexis Harness",
     "role": "about"
   },
   {
@@ -29,7 +29,7 @@
   },
   {
     "role": "hide",
-    "label": "Hide LoLR Buddy Personal"
+    "label": "Hide LoLR TaxLexis Harness"
   },
   {
     "role": "hideOthers",
@@ -44,6 +44,6 @@
   },
   {
     "role": "quit",
-    "label": "Quit LoLR Buddy Personal"
+    "label": "Quit LoLR TaxLexis Harness"
   }
 ]

@@ -80,7 +80,7 @@ export async function packageMacOSArtifacts(
   const credentials = resolveMacOSNotarizationEnvironment(environment)
   const updaterDisabled = resolveDesktopDisableUpdater(environment)
   const update = updaterDisabled ? undefined : resolveDesktopAutoUpdateConfig(environment, 'darwin', arch)
-  const appPath = join(artifactsRoot, arch === 'arm64' ? 'mac-arm64' : 'mac', 'LoLR Buddy Personal.app')
+  const appPath = join(artifactsRoot, arch === 'arm64' ? 'mac-arm64' : 'mac', 'LoLR TaxLexis Harness.app')
   const root = await mkdtemp(join(dirname(artifactsRoot), 'notarization-'))
   const zipApp = join(root, 'zip', basename(appPath))
   const dmgApp = join(root, 'dmg', basename(appPath))
@@ -116,7 +116,7 @@ export async function packageMacOSArtifacts(
     }
     apple.verifySignature(zipApp, expected)
     apple.verifySignature(dmgApp, expected)
-    const base = `lolr-buddy-personal-${version}-mac-${arch}`
+    const base = `lolr-taxlexis-harness-${version}-mac-${arch}`
     const artifacts = [
       [dmgOutput, `${base}.dmg`],
       [zipOutput, `${base}.zip`],

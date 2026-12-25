@@ -1,19 +1,19 @@
 /**
- * Welcome tour rebuilt from the "开屏导视 V2" prototype: a full-screen,
+ * Welcome tour rebuilt from the "LoLR 导览 B" prototype: a full-screen,
  * five-page introduction shown on first launch (and after tour version
  * bumps).
  *
  * Page 1 — brand hero with a live case diagram: the question types itself
  *          into the composer, flow lights travel the wires into the four
  *          tax skills and out comes the review report.
- * Page 2 — scenario interviews: five audience tabs with approved Lola
- *          illustrations, auto-advancing every five seconds with a progress
- *          rail, hover-to-pause and an explicit pause/resume control.
- * Page 3 — dedicated-harness reasoning board: verify / calculate / judge
- *          nodes wired into the mascot hub, with a confirmed-vs-conflict
- *          evidence toggle that swaps the execution route.
- * Page 4 — training & evaluation: the expert-correction training loop and
- *          the clickable exam-group score table with a live detail line.
+ * Page 2 — audience world map: six sectors flanking the globe illustration
+ *          above the five-step capability chain.
+ * Page 3 — open-source architecture map: base model, dedicated harness and
+ *          memory model wired by call arrows, with the RSI self-improvement
+ *          loop hanging below.
+ * Page 4 — gains flow: the contract case branches into the rule-engine and
+ *          model-analysis routes and recombines into the review report,
+ *          over the three architecture benefits.
  * Page 5 — local-inference setup walkthrough: a six-state mock settings
  *          window driven by an auto-playing cursor, a magnified focus panel
  *          and step controls, ending in the "open model manager" hand-off.
@@ -27,13 +27,14 @@ import { createPortal } from 'react-dom'
 import type { GuideKey } from './locales.ts'
 import { BrandMark } from './BrandMark.tsx'
 import lolaHero from './assets/lola-hero.png'
-import lolaGuardian from './assets/lola-guardian.png'
-import shieldLock from './assets/shield.png'
-import lolaExport from './assets/lola-export.png'
-import lolaInvestor from './assets/lola-investor.png'
-import lolaProfessional from './assets/lola-professional.png'
-import lolaAcademic from './assets/lola-academic.png'
-import lolaDeveloper from './assets/lola-developer.png'
+import lxWorld from './assets/lx-world.svg'
+import lxBase from './assets/lx-base.svg'
+import lxHarness from './assets/lx-harness.svg'
+import lxMemory from './assets/lx-memory.svg'
+import lxContract from './assets/lx-contract.svg'
+import lxCalculate from './assets/lx-calculate.svg'
+import lxCheck from './assets/lx-check.svg'
+import lxReport from './assets/lx-report.svg'
 import css from './WelcomeTour.module.css'
 
 interface WelcomeTourProps {
@@ -218,7 +219,7 @@ function HeroDiagram({ t, active }: { t: TFn; active: boolean }): React.ReactEle
       </g>
       {/* mascot hub */}
       <image x="118" y="102" width="324" height="270" preserveAspectRatio="xMidYMid meet" href={lolaHero} />
-      <FitText x={280} y={397} max={300} anchor="middle" className={css.svgT}>LoLR Buddy Personal</FitText>
+      <FitText x={280} y={397} max={300} anchor="middle" className={css.svgT}>LoLR TaxLexis Harness</FitText>
       {/* the four tax skills flanking the hub */}
       <circle cx="18" cy="257" r="3" className={css.skillDot} />
       <FitText x={28} y={262} max={112} className={css.svgK}>{t('tourSkill1')}</FitText>
@@ -237,376 +238,389 @@ function HeroDiagram({ t, active }: { t: TFn; active: boolean }): React.ReactEle
   )
 }
 
-/** Interview scenarios in tab order, each with its approved illustration. */
-const INTERVIEWS = [
-  { tab: 'tourIvTab0', role: 'tourIvRole0', q: 'tourIvQ0', a: 'tourIvA0', tags: 'tourIvTags0', alt: 'tourIvAlt0', img: lolaExport },
-  { tab: 'tourIvTab1', role: 'tourIvRole1', q: 'tourIvQ1', a: 'tourIvA1', tags: 'tourIvTags1', alt: 'tourIvAlt1', img: lolaInvestor },
-  { tab: 'tourIvTab2', role: 'tourIvRole2', q: 'tourIvQ2', a: 'tourIvA2', tags: 'tourIvTags2', alt: 'tourIvAlt2', img: lolaProfessional },
-  { tab: 'tourIvTab3', role: 'tourIvRole3', q: 'tourIvQ3', a: 'tourIvA3', tags: 'tourIvTags3', alt: 'tourIvAlt3', img: lolaAcademic },
-  { tab: 'tourIvTab4', role: 'tourIvRole4', q: 'tourIvQ4', a: 'tourIvA4', tags: 'tourIvTags4', alt: 'tourIvAlt4', img: lolaDeveloper },
-] as const satisfies readonly { tab: GuideKey; role: GuideKey; q: GuideKey; a: GuideKey; tags: GuideKey; alt: GuideKey; img: string }[]
+/**
+ * Small stroke icons of the illustrated lx scenes, traced verbatim from the
+ * "LoLR 导览 B" prototype. Fills that were flat white / accent blue in the
+ * prototype ride on CSS classes so the night palette can retint them.
+ */
 
-/** Auto-advance period of the interview carousel, in milliseconds. */
-const INTERVIEW_PERIOD = 5000
+/** Shared stroke props of the 42×42 sector icons. */
+const SECTOR_STROKE = {
+  viewBox: '0 0 42 42',
+  stroke: 'currentColor',
+  strokeWidth: 2.15,
+  fill: 'none',
+  strokeLinejoin: 'round',
+  strokeLinecap: 'round',
+} as const
+
+/** Shared stroke props of the 24×24 chain / benefit icons. */
+const ICON_STROKE = {
+  viewBox: '0 0 24 24',
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 1.65,
+  strokeLinecap: 'round',
+  strokeLinejoin: 'round',
+} as const
+
+/** Outbound enterprise: crate with a growth arc. */
+function SectorEnterprise(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <path className={css.lxSectorFill} d="M6 19h19v16H6z" />
+      <path d="m6 19 9.5-5L25 19l-9.5 5Zm0 0v12l9.5 5 9.5-5V19M15.5 24v12M11 16.5l9.5 5v4M19 9c8-5 17-.5 18 7m-6-4 6 4 2-7M29 29c4-1 7-4 8-8" />
+    </svg>
+  )
+}
+
+/** Inbound investor: rising bar chart. */
+function SectorInvestor(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <path className={css.lxSectorFill} d="M6 20h8v15H6zm12-5h8v20h-8z" />
+      <path d="M4 36h33M7 35V23h6v12m5 0V17h6v18m5 0V12h6v23M5 8h13m-5-5 5 5-5 5" />
+    </svg>
+  )
+}
+
+/** Tax professional: ledger with a review check. */
+function SectorProfessional(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <path className={css.lxSectorFill} d="M8 7h22v28H8z" />
+      <path d="M22 36H9a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h19a2 2 0 0 1 2 2v9M13 12h11m-11 6h7m-7 6h3" />
+      <circle cx="28.5" cy="28" r="9.5" className={css.lxSectorPaper} />
+      <path d="m24 28 3 3 6-6" />
+    </svg>
+  )
+}
+
+/** Cross-border individual: passport with meridians. */
+function SectorIndividual(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <rect x="7" y="4" width="27" height="34" rx="4" className={css.lxSectorFill} />
+      <circle cx="20.5" cy="17" r="8.6" className={css.lxSectorPaper} />
+      <path d="M12 17h17M15 30.5h11M20.5 8.5c-5 4.5-5 12.5 0 17 5-4.5 5-12.5 0-17Z" />
+    </svg>
+  )
+}
+
+/** Academia: graduation cap. */
+function SectorAcademic(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <path className={css.lxSectorFill} d="M3 15 21 6l18 9-18 9Z" />
+      <path d="M3 15 21 6l18 9-18 9Zm7 4v10c6 6 16 6 22 0V19M38 16v11m0 0-1.5 4h3L38 27" />
+    </svg>
+  )
+}
+
+/** Open-source developer: code window. */
+function SectorDeveloper(): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={css.lxSectorIcon} {...SECTOR_STROKE}>
+      <rect x="3.5" y="7" width="35" height="28" rx="5" className={css.lxSectorPaper} />
+      <path d="M4 14h34" className={css.lxSectorRule} />
+      <circle cx="9" cy="10.5" r="1" stroke="none" fill="currentColor" />
+      <circle cx="13" cy="10.5" r="1" stroke="none" fill="currentColor" />
+      <path d="m15 20-6 5 6 5m12-10 6 5-6 5m-4-11-4 12" />
+    </svg>
+  )
+}
+
+/** Capability chain icons, in chain order. */
+const CAP_ICONS = [
+  function CapQuestion(): React.ReactElement {
+    return (
+      <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+        <path d="M20.5 11.2a8.5 8.5 0 0 1-8.5 8.5c-1.6 0-2.8-.3-4.1-.9l-5.2 1.7 1.7-5a8.5 8.5 0 1 1 16.1-4.3Z" />
+        <path d="M8 10h8m-8 3.6h5" />
+      </svg>
+    )
+  },
+  function CapSearch(): React.ReactElement {
+    return (
+      <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+        <circle cx="10.5" cy="10.5" r="7.3" />
+        <path d="m16 16 5 5M7.4 12.5V10m3.1 2.5V7.4m3.1 5.1v-1.7" />
+      </svg>
+    )
+  },
+  function CapBook(): React.ReactElement {
+    return (
+      <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+        <path d="M12 5.8C9 4 5 3.6 2 4.5v14c3-.8 7-.5 10 1.3 3-1.8 7-2.1 10-1.3v-14c-3-.9-7-.5-10 1.3Zm0 0v14M5.5 9h3.1M15.4 9h3.1M5.5 12.5h3.1M15.4 12.5h3.1" />
+      </svg>
+    )
+  },
+  function CapCalc(): React.ReactElement {
+    return (
+      <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+        <rect x="4" y="2" width="16" height="20" rx="2.6" />
+        <path d="M8 6.5h8M8 11h.1m3.9 0h.1m3.9 0h.1M8 14.5h.1m3.9 0h.1m3.9 0v3.7M8 18h.1m3.9 0h.1" />
+      </svg>
+    )
+  },
+  function CapReport(): React.ReactElement {
+    return (
+      <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 0v6h6M8 11h8M8 15h8M8 18.5h4" />
+      </svg>
+    )
+  },
+] as const
+
+/** Chevron between capability chain steps. */
+function ChainNext(): React.ReactElement {
+  return (
+    <svg className={`${css.lxIcon} ${css.lxIconNext}`} aria-hidden="true" {...ICON_STROKE}>
+      <path d="m8 4 8 8-8 8" />
+    </svg>
+  )
+}
+
+/** RSI loop icon, reused by the cycle card and the benefits row. */
+function RsiIcon(): React.ReactElement {
+  return (
+    <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+      <path d="M21 10A9 9 0 0 0 5 6L3 9m0-5v5h5M3 14a9 9 0 0 0 16 4l2-3m0 5v-5h-5" />
+      <path d="m9.4 12.2 1.9 1.9 3.6-4" />
+    </svg>
+  )
+}
+
+/** Benefits row: knowledge / reasoning separation. */
+function StackIcon(): React.ReactElement {
+  return (
+    <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+      <path d="m2 7 10-5 10 5-10 5Z M2 12l10 5 10-5M2 17l10 5 10-5" />
+    </svg>
+  )
+}
+
+/** Benefits row: local deployment shield-lock. */
+function LockIcon(): React.ReactElement {
+  return (
+    <svg className={css.lxIcon} aria-hidden="true" {...ICON_STROKE}>
+      <path d="M12 2 3.5 5v6.2C3.5 16 7.1 19.8 12 22c4.9-2.2 8.5-6 8.5-10.8V5Z" />
+      <rect x="9" y="10.5" width="6" height="5" rx="1.2" />
+      <path d="M10.3 10.5V9a1.7 1.7 0 1 1 3.4 0v1.5" />
+    </svg>
+  )
+}
+
+/** Call arrow between architecture units; `flip` mirrors the second call. */
+function CallLine({ flip }: { flip?: boolean | undefined }): React.ReactElement {
+  return (
+    <svg
+      aria-hidden="true"
+      className={flip ? `${css.lxCallLine} ${css.lxCallLineFlip}` : css.lxCallLine}
+      viewBox="0 0 120 34"
+      preserveAspectRatio="none"
+      fill="none"
+    >
+      <g strokeLinecap="round" strokeLinejoin="round">
+        <path d="M5 17H114" className={css.lxCallWire} />
+        <path d="m13 11-8 6 8 6" className={css.lxCallArrow} />
+        <circle cx="114" cy="17" r="3.8" className={css.lxCallDot} />
+      </g>
+    </svg>
+  )
+}
+
+/** Branch wire of the gains flow; mirrored on the recombining side. */
+function BranchWire({ flip }: { flip?: boolean | undefined }): React.ReactElement {
+  return (
+    <svg aria-hidden="true" className={flip ? `${css.lxBranch} ${css.lxBranchFlip}` : css.lxBranch} viewBox="0 0 120 230" preserveAspectRatio="none" fill="none">
+      <g className={css.lxBranchWire} strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6">
+        <path d="M2 115H34Q52 115 52 97V23Q52 5 70 5H117 M34 115Q52 115 52 133V207Q52 225 70 225H117" />
+        <circle cx="4" cy="115" r="3.5" className={css.lxBranchDot} />
+        <circle cx="115" cy="5" r="3.5" className={css.lxBranchDot} />
+        <circle cx="115" cy="225" r="3.5" className={css.lxBranchDot} />
+      </g>
+    </svg>
+  )
+}
+
+/** The six audience sectors, left column then right column. */
+const SECTORS_LEFT = [
+  { icon: SectorEnterprise, title: 'tourUsersSector0', desc: 'tourUsersSector0Desc' },
+  { icon: SectorInvestor, title: 'tourUsersSector1', desc: 'tourUsersSector1Desc' },
+  { icon: SectorProfessional, title: 'tourUsersSector2', desc: 'tourUsersSector2Desc' },
+] as const satisfies readonly { icon: () => React.ReactElement; title: GuideKey; desc: GuideKey }[]
+
+const SECTORS_RIGHT = [
+  { icon: SectorIndividual, title: 'tourUsersSector3', desc: 'tourUsersSector3Desc' },
+  { icon: SectorAcademic, title: 'tourUsersSector4', desc: 'tourUsersSector4Desc' },
+  { icon: SectorDeveloper, title: 'tourUsersSector5', desc: 'tourUsersSector5Desc' },
+] as const satisfies readonly { icon: () => React.ReactElement; title: GuideKey; desc: GuideKey }[]
 
 /**
- * Page 2 interview carousel. Five audience tabs each open a question/answer
- * card with its Lola illustration; the deck starts on the first scenario and
- * auto-advances every five seconds behind a progress rail, pauses while
- * hovered, and offers an explicit pause/resume control. Reduced motion
- * disables the autoplay entirely.
+ * Page 2 audience map. Six sectors flank the globe illustration; the card
+ * below chains the five core capabilities from understanding the request
+ * to explaining the result.
  */
-function InterviewScene({ t, active }: { t: TFn; active: boolean }): React.ReactElement {
-  const [idx, setIdx] = useState(0)
-  const [playing, setPlaying] = useState(() => !reducedMotion())
-  const [hover, setHover] = useState(false)
-  const running = active && playing && !hover && !reducedMotion()
-
-  // Entering the page restarts the deck from the first scenario.
-  useEffect(() => {
-    if (!active) return
-    setIdx(0)
-    setPlaying(!reducedMotion())
-  }, [active])
-
-  useEffect(() => {
-    if (!running) return
-    const timer = window.setTimeout(() => { setIdx(i => (i + 1) % INTERVIEWS.length) }, INTERVIEW_PERIOD)
-    return () => { clearTimeout(timer) }
-  }, [running, idx])
-
-  const current = INTERVIEWS[idx] ?? INTERVIEWS[0]
-  // CJK decks break the title after its leading comma, exactly like the proto.
-  const ivPost = t('tourIvTitlePost')
-  const ivPostLead = /^[，。、；：！？]/.exec(ivPost)?.[0] ?? ''
-
+function AudienceScene({ t }: { t: TFn }): React.ReactElement {
   return (
-    <div className={css.interviewScene}>
-      <div className={css.ivIntro}>
-        <h1 className={`${css.ivTitle} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>
-          {t('tourIvTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourIvTitleHl')}</span>
-          {ivPostLead !== '' ? <>{ivPostLead}<br /></> : null}{ivPost.slice(ivPostLead.length)}
+    <div className={`${css.slideInner} ${css.wideInner} ${css.lxUsers}`}>
+      <div className={css.heading}>
+        <small className={`${css.kicker} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>LoLR TaxLexis · {t('tourUsersKicker')}</small>
+        <h1 className={`${css.sceneTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
+          {t('tourUsersTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourUsersTitleHl1')}</span>{'\u200B'}{t('tourUsersTitleMid')}{'\u200B'}<span className={css.hl}>{t('tourUsersTitleHl2')}</span>
         </h1>
-        <p className={css.reveal} style={{ '--i': 1 } as React.CSSProperties}>{t('tourIvP1')}</p>
-        <p className={css.reveal} style={{ '--i': 2 } as React.CSSProperties}>{t('tourIvP2')}</p>
       </div>
-      <section
-        className={`${css.ivStage} ${running ? css.ivRunning : ''} ${css.reveal}`}
-        style={{ '--i': 2, '--iv-period': `${INTERVIEW_PERIOD}ms` } as React.CSSProperties}
-        aria-label={t('tourIvStageAria')}
-        onMouseEnter={(): void => { setHover(true) }}
-        onMouseLeave={(): void => { setHover(false) }}
-      >
-        <div className={css.ivNav} role="group" aria-label={t('tourIvNavAria')}>
-          {INTERVIEWS.map((iv, i) => (
-            <button key={iv.tab} type="button" aria-pressed={i === idx} onClick={(): void => { setIdx(i) }}>
-              {t(iv.tab)}
-            </button>
+      <div className={`${css.lxWorld} ${css.reveal}`} style={{ '--i': 2 } as React.CSSProperties} role="group" aria-label={t('tourUsersWorldAria')}>
+        <ul className={`${css.lxSectors} ${css.lxSectorsLeft}`}>
+          {SECTORS_LEFT.map(s => (
+            <li key={s.title}>
+              <s.icon />
+              <div><b>{t(s.title)}</b><span>{t(s.desc)}</span></div>
+            </li>
           ))}
-        </div>
-        <div className={css.ivPanels}>
-          <div className={css.ivCard} key={idx}>
-            <div className={css.ivImage}>
-              <img src={current.img} alt={t(current.alt)} decoding="async" />
-            </div>
-            <div className={css.ivText}>
-              <div className={css.ivRole}>{t(current.role)}</div>
-              <h2>{t(current.q)}</h2>
-              <div className={css.ivAnswer}>
-                <b>LoLR Buddy Personal</b>
-                <p>{t(current.a)}</p>
-              </div>
-              <div className={css.ivTags}>{t(current.tags)}</div>
-            </div>
-          </div>
-        </div>
-        <div className={css.ivControls}>
-          <span>{t('tourIvScenes')}</span>
-          <div className={css.ivProgress} key={`${idx}-${running}`} aria-hidden="true" />
-          <button type="button" onClick={(): void => { setPlaying(p => !p) }}>
-            {playing ? t('tourIvPause') : t('tourIvResume')}
-          </button>
-        </div>
-      </section>
-    </div>
-  )
-}
-
-/** Evidence states of the reasoning board. */
-type RouteMode = 'confirmed' | 'conflict'
-
-/**
- * Page 3 reasoning board. Three process nodes wire into the mascot hub and
- * on into the execution route; the route flips between the confirmed and
- * conflict evidence states every 3.4s (6s after a manual pick), redraws its
- * wires on layout changes and pauses while the document is hidden.
- */
-function InferenceScene({ t, active }: { t: TFn; active: boolean }): React.ReactElement {
-  const [mode, setMode] = useState<RouteMode>('confirmed')
-  const [tick, setTick] = useState(0)
-  const delayRef = useRef(3400)
-  const layoutRef = useRef<HTMLDivElement>(null)
-  const wiresRef = useRef<SVGSVGElement>(null)
-
-  // Re-measure the wire geometry from the live layout: nodes → hub → art →
-  // output on desktop, nodes ↓ hub ↓ art ↓ output on narrow screens.
-  const drawWires = useCallback((): void => {
-    const layout = layoutRef.current
-    const svg = wiresRef.current
-    if (layout === null || svg === null || !layout.clientWidth) return
-    const base = layout.getBoundingClientRect()
-    const rect = (el: Element): { l: number; r: number; t: number; b: number; cx: number; cy: number } => {
-      const r = el.getBoundingClientRect()
-      return {
-        l: r.left - base.left, r: r.right - base.left,
-        t: r.top - base.top, b: r.bottom - base.top,
-        cx: (r.left + r.right) / 2 - base.left, cy: (r.top + r.bottom) / 2 - base.top,
-      }
-    }
-    const cards = [...layout.querySelectorAll('[data-node]')].map(rect)
-    const artEl = layout.querySelector('[data-art]')
-    const mascotEl = layout.querySelector('[data-mascot]')
-    const outEl = layout.querySelector('[data-output]')
-    const mid = cards[1]
-    const hub = svg.querySelector('circle')
-    if (!artEl || !mascotEl || !outEl || !mid || !hub || cards.length < 3) return
-    const art = rect(artEl)
-    const mascot = rect(mascotEl)
-    const out = rect(outEl)
-    const paths = svg.querySelectorAll('path')
-    svg.setAttribute('viewBox', `0 0 ${base.width} ${base.height}`)
-    if (window.matchMedia('(max-width: 900px)').matches) {
-      const hy = (Math.max(...cards.map(c => c.b)) + art.t) / 2
-      const hx = art.cx
-      cards.forEach((c, i) => { paths[i]?.setAttribute('d', `M ${c.cx} ${c.b} V ${hy} H ${hx}`) })
-      paths[3]?.setAttribute('d', `M ${hx} ${hy} V ${art.t}`)
-      paths[4]?.setAttribute('d', `M ${mascot.cx} ${mascot.b} V ${out.t}`)
-      hub.setAttribute('cx', String(hx))
-      hub.setAttribute('cy', String(hy))
-    } else {
-      const hx = (Math.max(...cards.map(c => c.r)) + art.l) / 2
-      const hy = mid.cy
-      cards.forEach((c, i) => {
-        const p = paths[i]
-        if (!p) return
-        if (i === 1) { p.setAttribute('d', `M ${c.r} ${hy} H ${hx}`); return }
-        const r = Math.min(9, Math.abs(hy - c.cy) / 2)
-        const dir = i === 0 ? 1 : -1
-        p.setAttribute('d', `M ${c.r} ${c.cy} H ${hx - r} Q ${hx} ${c.cy} ${hx} ${c.cy + dir * r} V ${hy}`)
-      })
-      paths[3]?.setAttribute('d', `M ${hx} ${hy} H ${art.l}`)
-      paths[4]?.setAttribute('d', `M ${art.r} ${hy} H ${out.l}`)
-      hub.setAttribute('cx', String(hx))
-      hub.setAttribute('cy', String(hy))
-    }
-  }, [])
-
-  useEffect(() => {
-    const layout = layoutRef.current
-    if (layout === null) return
-    const frame = requestAnimationFrame(drawWires)
-    const observer = new ResizeObserver(drawWires)
-    observer.observe(layout)
-    window.addEventListener('resize', drawWires)
-    return () => {
-      cancelAnimationFrame(frame)
-      observer.disconnect()
-      window.removeEventListener('resize', drawWires)
-    }
-  }, [active, t, drawWires])
-
-  // Entering the page resets the route to the confirmed state.
-  useEffect(() => {
-    if (!active) return
-    delayRef.current = 3400
-    setMode('confirmed')
-  }, [active])
-
-  // Auto-toggle loop; reschedules on every state change and on visibility.
-  useEffect(() => {
-    if (!active || reducedMotion()) return
-    let timer = 0
-    if (!document.hidden) {
-      timer = window.setTimeout(() => {
-        delayRef.current = 3400
-        setMode(m => (m === 'confirmed' ? 'conflict' : 'confirmed'))
-      }, delayRef.current)
-    }
-    const onVisibility = (): void => { if (!document.hidden) setTick(v => v + 1) }
-    document.addEventListener('visibilitychange', onVisibility)
-    return () => {
-      clearTimeout(timer)
-      document.removeEventListener('visibilitychange', onVisibility)
-    }
-  }, [active, mode, tick])
-
-  const pick = (m: RouteMode): void => {
-    delayRef.current = 6000
-    setMode(m)
-    setTick(v => v + 1)
-  }
-
-  const confirmed = mode === 'confirmed'
-
-  return (
-    <div className={css.boundary} data-mode={mode}>
-      <div className={css.boundhead}>
-        <b>{t('tourInfCase')}</b>
-        <span>LoLR TaxLexis v0.8</span>
-      </div>
-      <div className={css.reasonLayout} ref={layoutRef}>
-        <svg className={css.reasonWires} ref={wiresRef} aria-hidden="true" preserveAspectRatio="none">
-          <path className={css.wireBranch} />
-          <path className={css.wireBranch} />
-          <path className={css.wireBranch} />
-          <path className={css.wireTrunk} />
-          <path className={css.wireTrunk} />
-          <circle className={css.wireHub} r="3.5" />
-        </svg>
-        <div className={css.reasonNodes}>
-          {([1, 2, 3] as const).map(n => (
-            <div key={n} className={css.reasonNode} data-node={n === 1 ? 'verify' : n === 2 ? 'calculate' : 'judge'}>
-              <b><span className={css.nodeIcon}>{`0${n}`}</span>{t(`tourNode${n}Title` as GuideKey)}</b>
-              <p>{t(`tourNode${n}Text` as GuideKey)}</p>
-            </div>
+        </ul>
+        <img className={css.lxWorldGraphic} src={lxWorld} alt="" aria-hidden="true" />
+        <ul className={`${css.lxSectors} ${css.lxSectorsRight}`}>
+          {SECTORS_RIGHT.map(s => (
+            <li key={s.title}>
+              <s.icon />
+              <div><b>{t(s.title)}</b><span>{t(s.desc)}</span></div>
+            </li>
           ))}
-        </div>
-        <div className={css.reasonMascot} data-mascot>
-          <div className={css.reasonArt} data-art>
-            <div className={css.privacyArt}>
-              <img src={lolaGuardian} alt={t('tourGuardianAlt')} />
-              <img className={css.shield} src={shieldLock} alt={t('tourShieldAlt')} />
-            </div>
-          </div>
-          <b>LoLR Buddy Personal</b>
-          <span>{t('tourInfKicker')}</span>
-        </div>
-        <div className={css.reasonOutput} data-output>
-          <div className={css.reasonToggle} role="group" aria-label={t('tourRouteToggleAria')}>
-            <button type="button" aria-pressed={confirmed} onClick={(): void => { pick('confirmed') }}>{t('tourRouteConfirmed')}</button>
-            <button type="button" aria-pressed={!confirmed} onClick={(): void => { pick('conflict') }}>{t('tourRouteConflict')}</button>
-          </div>
-          <div className={css.routeContent} key={mode} aria-live="polite">
-            <small>{confirmed ? t('tourRouteCLabel') : t('tourRouteXLabel')}</small>
-            <strong>{confirmed ? t('tourRouteCTitle') : t('tourRouteXTitle')}</strong>
-            <p>{confirmed ? t('tourRouteCCopy') : t('tourRouteXCopy')}</p>
-            <div className={css.routeResult}>{confirmed ? t('tourRouteCResult') : t('tourRouteXResult')}</div>
-          </div>
-        </div>
+        </ul>
       </div>
-      <div className={css.boundfoot}>
-        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" className={css.shackle}>
-          <rect x="3" y="7" width="10" height="7" rx="2" stroke="currentColor" strokeWidth="1.5" />
-          <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" stroke="currentColor" strokeWidth="1.5" />
-        </svg>
-        {t('tourInfFoot')}
+      <div className={`${css.lxCap} ${css.reveal}`} style={{ '--i': 3 } as React.CSSProperties} role="group" aria-label={t('tourUsersCapAria')}>
+        {CAP_ICONS.map((Icon, i) => (
+          <Fragment key={i}>
+            {i > 0 ? <ChainNext /> : null}
+            <div><Icon /><b>{t(`tourUsersCap${i}` as GuideKey)}</b></div>
+          </Fragment>
+        ))}
       </div>
     </div>
   )
 }
 
-/** Exam groups and their per-item deltas against the best generic model. */
-const SCORE_ROWS = [
-  ['CPA', [4.8, 4.5, 5.7, 5.1]],
-  ['CTA', [5.3, 5.9, 6, 6.3]],
-  ['EA', [2.3, 2.7, 2, -1.5]],
-  ['ATX-UK', [1.5, 1.2, 1.7, 2]],
-  ['HKCTA', [3.1, 3.1, 4, 4.4]],
-] as const satisfies readonly (readonly [string, readonly number[]])[]
-
-/** Format a score delta with its explicit sign, one decimal. */
-function deltaLabel(v: number): string {
-  return (v > 0 ? '+' : '') + v.toFixed(1)
+/**
+ * Page 3 architecture map. The base model calls the dedicated harness which
+ * calls the memory model; the RSI loop hangs below all three and feeds its
+ * approved improvements back up the dashed arrows.
+ */
+function ArchitectureScene({ t }: { t: TFn }): React.ReactElement {
+  return (
+    <div className={`${css.slideInner} ${css.wideInner} ${css.lxMap}`}>
+      <div className={css.heading}>
+        <small className={`${css.kicker} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>LoLR TaxLexis · {t('tourMapKicker')}</small>
+        <h1 className={`${css.sceneTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
+          {t('tourMapTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourMapTitleHl')}</span>{'\u200B'}{t('tourMapTitlePost')}
+        </h1>
+      </div>
+      <div className={`${css.lxUnits} ${css.reveal}`} style={{ '--i': 2 } as React.CSSProperties}>
+        <div className={`${css.lxUnit} ${css.lxBase}`}>
+          <img className={css.lxArt} src={lxBase} alt="" aria-hidden="true" />
+          <div>
+            <b>{t('tourMapBaseTitle')}</b>
+            <p>
+              <span><em>35B</em> {t('tourMapBaseMoe')}</span>
+              <i>＋</i>
+              <span><em>20B</em> {t('tourMapBaseNgram')}</span>
+            </p>
+          </div>
+        </div>
+        <div className={css.lxCall}>
+          {t('tourMapCall')}
+          <CallLine />
+        </div>
+        <div className={`${css.lxUnit} ${css.lxHarness}`}>
+          <img className={css.lxArt} src={lxHarness} alt="" aria-hidden="true" />
+          <div>
+            <b>{t('tourMapHarnessTitle')}</b>
+            <p>{t('tourMapHarnessDesc')}</p>
+          </div>
+        </div>
+        <div className={`${css.lxCall} ${css.lxCallFlip}`}>
+          {t('tourMapCall')}
+          <CallLine flip />
+        </div>
+        <div className={`${css.lxUnit} ${css.lxMemory}`}>
+          <img className={css.lxArt} src={lxMemory} alt="" aria-hidden="true" />
+          <div>
+            <b><em>1.7B</em> {t('tourMapMemoryTitle')}</b>
+            <p>{t('tourMapMemoryDesc')}</p>
+          </div>
+        </div>
+      </div>
+      <div className={`${css.lxImprove} ${css.reveal}`} style={{ '--i': 3 } as React.CSSProperties}>
+        <div className={css.lxUp} aria-hidden="true" />
+        <div className={css.lxCycle}>
+          <RsiIcon />
+          <div>
+            <b>{t('tourMapRsiTitle')}</b>
+            <p>
+              {t('tourMapRsi0')}<ChainNext />{t('tourMapRsi1')}<ChainNext />{t('tourMapRsi2')}<ChainNext />{t('tourMapRsi3')}
+            </p>
+          </div>
+        </div>
+        <div className={css.lxUp} aria-hidden="true" />
+      </div>
+    </div>
+  )
 }
 
 /**
- * Page 4 training & evaluation. The left panel traces the expert-correction
- * loop through its online/offline branches; the right panel shows the 19/20
- * headline and the clickable score table whose cells fill the detail line.
+ * Page 4 gains flow. The contract case branches into the deterministic
+ * rule-engine route and the model-analysis route, then recombines into the
+ * reviewable report; the benefits row names the three architectural wins.
  */
-function EvaluationScene({ t }: { t: TFn }): React.ReactElement {
-  const [selected, setSelected] = useState<readonly [number, number]>([0, 0])
-  const [selR, selC] = selected
-  const itemKey = `tourScoreItem${selC + 1}` as GuideKey
-  const row = SCORE_ROWS[selR] ?? SCORE_ROWS[0]
-  const value = row[1][selC] ?? 0
-  const detail = selR === 0 && selC === 0
-    ? t('tourScoreDetailFirst')
-    : t('tourScoreDetailTpl')
-      .replace('{group}', row[0])
-      .replace('{item}', t(itemKey))
-      .replace('{delta}', deltaLabel(value))
-
+function GainsScene({ t }: { t: TFn }): React.ReactElement {
   return (
-    <div className={css.boundary}>
-      <div className={css.boundhead}>
-        <b>LoLR TaxLexis v0.8 · {t('tourEvalBoardTitle')}</b>
-        <span>{t('tourEvalBoardTag')}</span>
+    <div className={`${css.slideInner} ${css.wideInner} ${css.lxGains}`}>
+      <div className={css.heading}>
+        <small className={`${css.kicker} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>LoLR TaxLexis · {t('tourGainsKicker')}</small>
+        <h1 className={`${css.sceneTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
+          {t('tourGainsTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourGainsTitleHl1')}</span>{'\u200B'}{t('tourGainsTitleMid')}{'\u200B'}<span className={css.hl}>{t('tourGainsTitleHl2')}</span>{'\u200B'}{t('tourGainsTitlePost')}
+        </h1>
       </div>
-      <div className={css.evalLayout}>
-        <div className={css.trainingPanel}>
-          <div className={css.trainTop}>{t('tourTrainTop')}</div>
-          <svg className={css.trainConnect} viewBox="0 0 400 45" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M200 0 V12 M200 12 H100 Q90 12 90 22 V45 M200 12 H300 Q310 12 310 22 V45" />
-            <path d="M85 39 L90 45 L95 39 M305 39 L310 45 L315 39" />
-            <circle className={css.trainJunction} cx="200" cy="12" r="3" />
-          </svg>
-          <div className={css.trainBranches}>
-            <div>
-              <b>{t('tourTrainOnline')}</b>
-              <p>{t('tourTrainOnlineText')}</p>
-            </div>
-            <div>
-              <b>{t('tourTrainOffline')}</b>
-              <p>{t('tourTrainOfflineText')}</p>
-            </div>
+      <div className={`${css.lxFlow} ${css.reveal}`} style={{ '--i': 2 } as React.CSSProperties}>
+        <div className={css.lxEnd}>
+          <img className={css.lxArt} src={lxContract} alt="" aria-hidden="true" />
+          <div>
+            <b>{t('tourGainsInTitle')}</b>
+            <p>{t('tourGainsInDesc')}</p>
           </div>
-          <svg className={css.trainConnect} viewBox="0 0 400 45" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M90 0 V22 Q90 32 100 32 H200 M310 0 V22 Q310 32 300 32 H200 M200 32 V45 M195 39 L200 45 L205 39" />
-            <circle className={css.trainJunction} cx="200" cy="32" r="3" />
-          </svg>
-          <div className={css.trainBottom}>{t('tourTrainBottom')}</div>
-          <p className={css.trainNote}>{t('tourTrainNote')}</p>
         </div>
-        <div className={css.scorePanel}>
-          <div className={css.scoreSummary}>
-            <strong>19<span>/20</span></strong>
+        <BranchWire />
+        <div className={css.lxOptions}>
+          <div>
+            <img className={css.lxArt} src={lxCalculate} alt="" aria-hidden="true" />
             <div>
-              <b>{t('tourScoreHeadline')}</b>
-              <p>{t('tourScoreSub')}</p>
+              <span>{t('tourGainsOpt0Cond')}</span>
+              <b>{t('tourGainsOpt0Title')}</b>
             </div>
           </div>
-          <div className={css.scoreTable} role="group" aria-label={t('tourScoreTableAria')}>
-            <span className={`${css.scoreLabel} ${css.rowLabel}`}>{t('tourScoreColGroup')}</span>
-            {([1, 2, 3, 4] as const).map(n => (
-              <span key={n} className={css.scoreLabel}>{t(`tourScoreItem${n}` as GuideKey)}</span>
-            ))}
-            {SCORE_ROWS.map(([group, values], r) => (
-              <Fragment key={group}>
-                <span className={`${css.scoreLabel} ${css.rowLabel}`}>{group}</span>
-                {values.map((v, c) => {
-                  const label = deltaLabel(v)
-                  const item = t(`tourScoreItem${c + 1}` as GuideKey)
-                  return (
-                    <button
-                      key={`${group}-${c}`}
-                      type="button"
-                      className={v < 0 ? css.negative : undefined}
-                      aria-pressed={r === selR && c === selC}
-                      aria-label={t('tourScoreAriaTpl').replace('{group}', group).replace('{item}', item).replace('{delta}', label)}
-                      onClick={(): void => { setSelected([r, c]) }}
-                    >
-                      {label}
-                    </button>
-                  )
-                })}
-              </Fragment>
-            ))}
+          <div>
+            <img className={css.lxArt} src={lxCheck} alt="" aria-hidden="true" />
+            <div>
+              <span>{t('tourGainsOpt1Cond')}</span>
+              <b>{t('tourGainsOpt1Title')}</b>
+            </div>
           </div>
-          <p className={css.scoreDetail} aria-live="polite">{detail}</p>
+        </div>
+        <BranchWire flip />
+        <div className={css.lxEnd}>
+          <img className={css.lxArt} src={lxReport} alt="" aria-hidden="true" />
+          <div>
+            <b>{t('tourGainsOutTitle')}</b>
+            <p>{t('tourGainsOutDesc')}</p>
+          </div>
         </div>
       </div>
-      <div className={css.evalFoot}>{t('tourEvalFoot')}</div>
+      <div className={`${css.lxBenefits} ${css.reveal}`} style={{ '--i': 3 } as React.CSSProperties}>
+        <div><StackIcon /><div><b>{t('tourGainsBenefit0')}</b><p>{t('tourGainsBenefit0Desc')}</p></div></div>
+        <div><RsiIcon /><div><b>{t('tourGainsBenefit1')}</b><p>{t('tourGainsBenefit1Desc')}</p></div></div>
+        <div><LockIcon /><div><b>{t('tourGainsBenefit2')}</b><p>{t('tourGainsBenefit2Desc')}</p></div></div>
+      </div>
     </div>
   )
 }
@@ -964,12 +978,12 @@ function SetupScene({ t, active, onDone }: { t: TFn; active: boolean; onDone: ()
           <div className={css.mockWindow} ref={windowRef} role="img" aria-label={t('tourMockAria')}>
             <div className={css.mockTitlebar} aria-hidden="true">
               <i /><i /><i />
-              <span>LoLR Buddy Personal</span>
+              <span>LoLR TaxLexis Harness</span>
               <b>{t('tourMockDemoTag')}</b>
             </div>
             <div className={css.mockApp}>
               <aside className={css.mockAppSidebar} aria-hidden="true">
-                <b>LoLR Buddy</b>
+                <b>LoLR TaxLexis</b>
                 <span>＋ {t('tourMockNewChat')}</span>
                 <span>{t('tourMockPlugins')}</span>
                 <span>{t('tourMockAutomation')}</span>
@@ -1278,7 +1292,7 @@ export function WelcomeTour({ t, onDone, scheme, paletteRevision }: WelcomeTourP
           <span className={css.trafficSpacer} aria-hidden="true" />
           <span className={css.brand}>
             <BrandMark className={css.brandTile} />
-            LoLR Buddy Personal
+            LoLR TaxLexis Harness
           </span>
         </span>
         <button type="button" className={css.skipButton} onClick={onDone}>
@@ -1304,7 +1318,7 @@ export function WelcomeTour({ t, onDone, scheme, paletteRevision }: WelcomeTourP
                 <div className={css.intro}>
                   <span className={`${css.brand} ${css.brandBig} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>
                     <BrandMark className={css.brandTile} />
-                    LoLR Buddy Personal
+                    LoLR TaxLexis Harness
                   </span>
                   <h1 className={`${css.heroTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
                     {t('tourHeroTitlePre')}
@@ -1323,43 +1337,19 @@ export function WelcomeTour({ t, onDone, scheme, paletteRevision }: WelcomeTourP
             </div>
           </section>
 
-          {/* Page 2 — scenario interview carousel */}
+          {/* Page 2 — audience world map + capability chain */}
           <section className={css.slide} data-active={index === 1} aria-hidden={index !== 1} {...(index === 1 ? {} : INERT_OFF)}>
-            <div className={`${css.slideInner} ${css.wideInner}`}>
-              <InterviewScene t={t} active={index === 1} />
-            </div>
+            <AudienceScene t={t} />
           </section>
 
-          {/* Page 3 — dedicated-harness reasoning board */}
+          {/* Page 3 — open-source architecture map + RSI loop */}
           <section className={css.slide} data-active={index === 2} aria-hidden={index !== 2} {...(index === 2 ? {} : INERT_OFF)}>
-            <div className={`${css.slideInner} ${css.wideInner}`}>
-              <div className={css.heading}>
-                <small className={`${css.kicker} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>LoLR Buddy Personal · {t('tourInfKicker')}</small>
-                <h1 className={`${css.sceneTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
-                  {t('tourInfTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourInfTitleHl')}</span>
-                </h1>
-                <p className={`${css.sceneSub} ${css.reveal}`} style={{ '--i': 2 } as React.CSSProperties}>{t('tourInfSub')}</p>
-              </div>
-              <div className={`${css.sceneBody} ${css.reveal}`} style={{ '--i': 3 } as React.CSSProperties}>
-                <InferenceScene t={t} active={index === 2} />
-              </div>
-            </div>
+            <ArchitectureScene t={t} />
           </section>
 
-          {/* Page 4 — training & evaluation */}
+          {/* Page 4 — gains flow + architecture benefits */}
           <section className={css.slide} data-active={index === 3} aria-hidden={index !== 3} {...(index === 3 ? {} : INERT_OFF)}>
-            <div className={`${css.slideInner} ${css.wideInner}`}>
-              <div className={css.heading}>
-                <small className={`${css.kicker} ${css.reveal}`} style={{ '--i': 0 } as React.CSSProperties}>LoLR Buddy Personal · {t('tourEvalKicker')}</small>
-                <h1 className={`${css.sceneTitle} ${css.reveal}`} style={{ '--i': 1 } as React.CSSProperties}>
-                  {t('tourEvalTitlePre')}{'\u200B'}<span className={css.hl}>{t('tourEvalTitleHl')}</span>{'\u200B'}{t('tourEvalTitlePost')}
-                </h1>
-                <p className={`${css.sceneSub} ${css.reveal}`} style={{ '--i': 2 } as React.CSSProperties}>{t('tourEvalSub')}</p>
-              </div>
-              <div className={`${css.sceneBody} ${css.reveal}`} style={{ '--i': 3 } as React.CSSProperties}>
-                <EvaluationScene t={t} />
-              </div>
-            </div>
+            <GainsScene t={t} />
           </section>
 
           {/* Page 5 — local-inference setup walkthrough */}

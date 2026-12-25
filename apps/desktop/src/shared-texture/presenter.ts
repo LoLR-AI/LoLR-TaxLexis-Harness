@@ -14,7 +14,7 @@ import { probeSharedTexture } from './probe.ts'
 import {
   sendSharedTexture, type SentSharedTexture, type SentSharedTextureSettlement, type SharedTextureRendererImport,
 } from './transfer.ts'
-import type { SharedTextureHostRequest, SharedTextureMainCapabilities } from 'lolr-buddy-personal-desktop-host/types'
+import type { SharedTextureHostRequest, SharedTextureMainCapabilities } from 'lolr-taxlexis-harness-desktop-host/types'
 
 /** The requesting Desktop Host: the only process whose ingress connection Main accepts. */
 export interface SharedTextureHostLink { readonly pid: number }

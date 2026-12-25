@@ -22,7 +22,7 @@ vi.mock('node:fs/promises', async importOriginal => ({
 describe('installer preparation preserves application dependencies', () => {
   it('stages a local Linux AppImage with a named executable and no publish provider', async () => {
     const { createElectronBuilderConfig } = await import('../scripts/electron-builder-config.mjs')
-    const config = createElectronBuilderConfig({ DSH_DESKTOP_APP_ID: 'com.lolr.buddy-personal', DSH_DESKTOP_UNSIGNED: '1' }, 'linux', 'x64')
+    const config = createElectronBuilderConfig({ DSH_DESKTOP_APP_ID: 'com.lolr.taxlexis-harness', DSH_DESKTOP_UNSIGNED: '1' }, 'linux', 'x64')
     expect(config).toMatchObject({ toolsets: { appimage: '1.0.3' }, linux: { target: ['AppImage'], executableName: 'deepseek-harness', executableArgs: [] }, publish: null })
     expect(config.files).toContainEqual(expect.objectContaining({ to: 'dsh' }))
     expect(config.files).toContainEqual(expect.objectContaining({ to: 'dsh/node_modules' }))
@@ -50,10 +50,10 @@ describe('installer preparation preserves application dependencies', () => {
 
   it.each(['stable', 'develop', 'nightly'])('embeds the production %s feed in the Linux AppImage', async (channel) => {
     const { createElectronBuilderConfig } = await import('../scripts/electron-builder-config.mjs')
-    const config = createElectronBuilderConfig({ DSH_DESKTOP_APP_ID: 'com.lolr.buddy-personal',
+    const config = createElectronBuilderConfig({ DSH_DESKTOP_APP_ID: 'com.lolr.taxlexis-harness',
       DSH_DESKTOP_AUTO_UPDATE_ENV: 'production', DSH_DESKTOP_UPDATE_CHANNEL: channel,
       DSH_DESKTOP_MANDATORY_UPDATE_PROD_ORIGIN: 'https://policy.example.com' }, 'linux', 'x64')
-    expect(config).toMatchObject({ toolsets: { appimage: '1.0.3' }, appId: 'com.lolr.buddy-personal', extraMetadata: { dshDesktopUpdateChannel: channel },
+    expect(config).toMatchObject({ toolsets: { appimage: '1.0.3' }, appId: 'com.lolr.taxlexis-harness', extraMetadata: { dshDesktopUpdateChannel: channel },
       publish: [{ provider: 'generic', url: 'https://download.deepseek.com/dsh-desk/feeds/linux-x64/', channel }] })
   })
 

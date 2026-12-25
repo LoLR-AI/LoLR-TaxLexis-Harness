@@ -27,8 +27,6 @@ export type AgentPresetSettingsKey =
   | 'presetMinimalDescription'
   | 'presetCordisName'
   | 'presetCordisDescription'
-  | 'presetIntlTaxName'
-  | 'presetIntlTaxDescription'
   | 'inUse'
   | 'noDescription'
   | 'brokenBadge'
@@ -75,10 +73,6 @@ export const en: Record<AgentPresetSettingsKey, string> = {
   presetCordisName: 'Creator mode',
   presetCordisDescription:
     'Customize DSH through conversation. Let the agent write plugins that add features or UI, or combine tools and prompts to create your own mode.',
-
-  presetIntlTaxName: 'International Tax mode',
-  presetIntlTaxDescription:
-    'Analyzes cross-border tax treaties, transfer pricing, and BEPS compliance, citing treaty articles, domestic law, and OECD or UN guidance.',
 
   inUse: 'New task default',
 
@@ -127,9 +121,6 @@ export const zh: Record<AgentPresetSettingsKey, string> = {
   presetMinimalDescription: 'Agent 使用终端和图片读取工具，并支持上下文压缩，适合测试和对比其基础表现。',
   presetCordisName: '创造模式',
   presetCordisDescription: '用对话定制 DSH：让 Agent 编写插件，添加新功能或界面；也能组合工具和提示词，创建自己的模式。',
-
-  presetIntlTaxName: '国际税务模式',
-  presetIntlTaxDescription: '分析跨境税收协定、转让定价与 BEPS 合规问题，引用协定条款、国内法及 OECD 或 UN 指引。',
 
   inUse: '新任务默认',
 
@@ -183,8 +174,6 @@ export const ja = {
   'presetMinimalDescription': 'エージェントはターミナルと画像読み取りを使用し、コンテキスト圧縮にも対応します。基本的な性能のテストや比較に役立ちます。',
   'presetCordisName': 'クリエイターモード',
   'presetCordisDescription': '会話を通じて DSH をカスタマイズします。機能や UI を追加するプラグインをエージェントに書かせたり、ツールとプロンプトを組み合わせて独自のモードを作成したりできます。',
-  'presetIntlTaxName': '国際税務モード',
-  'presetIntlTaxDescription': '国境を越える租税条約、移転価格、BEPS コンプライアンスを分析し、条約条文、国内法、OECD または UN の指針を引用します。',
   'inUse': '新しいタスクの既定',
   'noDescription': '説明はありません。',
   'brokenBadge': '読み込みに失敗',
@@ -232,10 +221,6 @@ export const es = {
   presetCordisName: 'Modo creador',
   presetCordisDescription:
     'Personaliza DSH a través de la conversación. Deje que el agente escriba complementos que agreguen funciones o interfaz de usuario, o combine herramientas e indicaciones para crear su propio modo.',
-
-  presetIntlTaxName: 'Modo fiscal internacional',
-  presetIntlTaxDescription:
-    'Analiza tratados fiscales transfronterizos, precios de transferencia y cumplimiento BEPS, citando artículos de tratados, derecho interno y directrices de la OCDE o la ONU.',
 
   inUse: 'Nueva tarea predeterminada',
 
@@ -290,10 +275,6 @@ export const fr = {
   presetCordisDescription:
     "Personnalisez DSH via la conversation. Laissez l'agent écrire des plugins qui ajoutent des fonctionnalités ou une interface utilisateur, ou combinez des outils et des invites pour créer votre propre mode.",
 
-  presetIntlTaxName: 'Mode fiscal international',
-  presetIntlTaxDescription:
-    'Analyse les conventions fiscales transfrontalières, les prix de transfert et la conformité BEPS, en citant les articles des conventions, le droit interne et les orientations de l’OCDE ou de l’ONU.',
-
   inUse: 'Nouvelle tâche par défaut',
 
   noDescription: 'Aucune description.',
@@ -346,10 +327,6 @@ export const de = {
   presetCordisName: 'Erstellermodus',
   presetCordisDescription:
     'Passen Sie DSH durch Gespräche an. Lassen Sie den Agenten Plugins schreiben, die Funktionen oder Benutzeroberflächen hinzufügen, oder kombinieren Sie Tools und Eingabeaufforderungen, um Ihren eigenen Modus zu erstellen.',
-
-  presetIntlTaxName: 'Internationaler Steuermodus',
-  presetIntlTaxDescription:
-    'Analysiert grenzüberschreitende Steuerabkommen, Verrechnungspreise und BEPS-Compliance und zitiert Abkommensartikel, nationales Recht sowie OECD- oder UN-Leitlinien.',
 
   inUse: 'Neuer Aufgabenstandard',
 
@@ -404,10 +381,6 @@ export const ru = {
   presetCordisDescription:
     'Настройте DSH через разговор. Позвольте агенту писать плагины, которые добавляют функции или пользовательский интерфейс, или комбинируйте инструменты и подсказки для создания собственного режима.',
 
-  presetIntlTaxName: 'Международный налоговый режим',
-  presetIntlTaxDescription:
-    'Анализирует трансграничные налоговые соглашения, трансфертное ценообразование и соблюдение BEPS, ссылаясь на статьи соглашений, национальное право и руководства ОЭСР или ООН.',
-
   inUse: 'Новая задача по умолчанию',
 
   noDescription: 'Нет описания.',
@@ -460,10 +433,6 @@ export const pt = {
   presetCordisName: 'Modo criador',
   presetCordisDescription:
     'Personalize DSH por meio de conversa. Deixe o agente escrever plug-ins que adicionem recursos ou UI, ou combine ferramentas e prompts para criar seu próprio modo.',
-
-  presetIntlTaxName: 'Modo fiscal internacional',
-  presetIntlTaxDescription:
-    'Analisa tratados fiscais transfronteiriços, preços de transferência e conformidade BEPS, citando artigos de tratados, direito interno e orientações da OCDE ou da ONU.',
 
   inUse: 'Novo padrão de tarefa',
 

@@ -27,16 +27,16 @@ On Windows, the uninstaller normally removes the two application-data directorie
 sh -c '
 rm -rf -- \
   "$HOME/.dsh" \
-  "$HOME/Library/Application Support/lolr-buddy-personal-desktop" \
+  "$HOME/Library/Application Support/lolr-taxlexis-harness-desktop" \
   "$HOME/Library/Logs/DeepSeek Harness" \
-  "$HOME/Library/Preferences/com.lolr.buddy-personal.plist" \
-  "$HOME/Library/Preferences/ByHost"/com.lolr.buddy-personal.ShipIt.*.plist \
-  "$HOME/Library/Caches/com.lolr.buddy-personal" \
-  "$HOME/Library/Caches/com.lolr.buddy-personal.ShipIt" \
-  "$HOME/Library/HTTPStorages/com.lolr.buddy-personal" \
+  "$HOME/Library/Preferences/com.lolr.taxlexis-harness.plist" \
+  "$HOME/Library/Preferences/ByHost"/com.lolr.taxlexis-harness.ShipIt.*.plist \
+  "$HOME/Library/Caches/com.lolr.taxlexis-harness" \
+  "$HOME/Library/Caches/com.lolr.taxlexis-harness.ShipIt" \
+  "$HOME/Library/HTTPStorages/com.lolr.taxlexis-harness" \
   "$HOME/Library/Caches/@deepseek-aidsh-desktop-updater" \
-  "$(getconf DARWIN_USER_CACHE_DIR)/com.lolr.buddy-personal" \
-  "$(getconf DARWIN_USER_CACHE_DIR)/com.lolr.buddy-personal.helper"
+  "$(getconf DARWIN_USER_CACHE_DIR)/com.lolr.taxlexis-harness" \
+  "$(getconf DARWIN_USER_CACHE_DIR)/com.lolr.taxlexis-harness.helper"
 '
 ```
 

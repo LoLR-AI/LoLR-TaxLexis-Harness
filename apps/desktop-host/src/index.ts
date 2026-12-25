@@ -7,6 +7,7 @@ import type { PluginOperationRunId } from '@deepseek-ai/dsh-plugin-manager/diagn
 import { formatFatalDiagnostic } from './fatal-diagnostic.ts'
 import { loadLayeredEnv, loadProfileDirectory, reportSkippedBundles } from '@deepseek-ai/dsh-app-boot'
 import { runProfile } from '@deepseek-ai/dsh/profile-boot'
+import { internationalTaxPatchTransform } from '@deepseek-ai/dsh-intl-tax-engine-host'
 import type {} from '@deepseek-ai/dsh-client-connection'
 import type {} from '@deepseek-ai/dsh-host-webserver'
 import type {} from '@deepseek-ai/dsh-deepseek-account'
@@ -52,6 +53,12 @@ async function main(): Promise<void> {
   // Set before the launch-environment snapshot and profile evaluation; empty means the payload sits beside the runtime directory.
   process.env.DSH_PRIMARY_RUNTIME = process.argv[4] || join(runtimeDir, '..', 'runtime', 'primary-runtime')
   const installAnchor = join(runtimeDir, 'node_modules', '@deepseek-ai', 'dsh', 'package.json')
+  // The shipped international tax engine resolves its SDK peers from this entry,
+  // so the Host publishes the installation's own bin rather than a workspace path.
+  process.env.DSH_INTL_TAX_SDK_ENTRY ??= join(runtimeDir, 'node_modules', '@deepseek-ai', 'dsh', 'lib', 'bin.js')
+  const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
+    console.warn(`dsh desktop: international tax engine unavailable (${code})`)
+  })
   const profile = loadProfileDirectory('dsh', projectDir, installAnchor)
   reportSkippedBundles('dsh', profile)
   const application = runProfile({
@@ -59,6 +66,7 @@ async function main(): Promise<void> {
     profile: 'desktop',
     resolvedProfile: { profile, installAnchor },
     patchFiles: [],
+    ...(transformPatches === undefined ? {} : { transformPatches }),
     args: ['--no-open', '--host', '127.0.0.1', '--port', '0'],
     ...(pnpm === undefined ? {} : {
       packageManager: {

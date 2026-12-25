@@ -12,7 +12,7 @@ while [ -L "$launcher" ]; do
 done
 resources=$(CDPATH= cd -- "$(dirname -- "$launcher")/../../.." && pwd -P)
 case "$(uname -s)" in
-  Linux) executable="$resources/../lolr-buddy-personal" ;;
-  *) executable="$resources/../MacOS/LoLR Buddy Personal" ;;
+  Linux) executable="$resources/../lolr-taxlexis-harness" ;;
+  *) executable="$resources/../MacOS/LoLR TaxLexis Harness" ;;
 esac
-ELECTRON_RUN_AS_NODE=1 exec "$executable" --expose-internals "$resources/app.asar/dsh/node_modules/lolr-buddy-personal-desktop-host/lib/cli.js" "$@"
+ELECTRON_RUN_AS_NODE=1 exec "$executable" --expose-internals "$resources/app.asar/dsh/node_modules/lolr-taxlexis-harness-desktop-host/lib/cli.js" "$@"

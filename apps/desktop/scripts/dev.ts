@@ -13,6 +13,7 @@ import { prepareDevelopmentApp } from './development-app.ts'
 import { prepareDevelopmentState } from './development-state.ts'
 import { nativeBuildEnvironment } from './native-package-builds.mjs'
 import { preparePrimaryRuntime } from './prepare-primary-runtime.ts'
+import { prepareInternationalTax } from './prepare-intl-tax.ts'
 
 const APP_ROOT = resolve(import.meta.dirname, '..')
 const REPOSITORY_ROOT = resolve(APP_ROOT, '..', '..')
@@ -138,6 +139,9 @@ async function main(): Promise<void> {
     target: resolveDesktopBuildTarget(),
   })
   await preparePrimaryRuntime()
+  // Staging falls back to the newest bundled delivery kit, so a development
+  // launch carries the international tax engine without extra environment setup.
+  prepareInternationalTax()
   await launchElectron()
 }
 

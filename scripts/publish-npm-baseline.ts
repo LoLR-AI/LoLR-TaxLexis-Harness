@@ -257,7 +257,7 @@ class WorkspacePackageSet {
       if (!name.startsWith('@deepseek-ai/')) {
         throw new Error(`${manifestPath} must name an @deepseek-ai package`)
       }
-      if (name === 'lolr-buddy-personal') {
+      if (name === 'lolr-taxlexis-harness') {
         throw new Error(`${manifestPath} unexpectedly selected the workspace root`)
       }
       if (names.has(name)) throw new Error(`duplicate package name: ${name}`)
@@ -792,7 +792,7 @@ function parsePackedPackage(value: unknown, index: number): PackedPackage {
   if (origin !== 'harness' && origin !== 'vendor') {
     throw new Error(`invalid package origin in release manifest: ${JSON.stringify(origin)}`)
   }
-  if (origin === 'harness' && (!name.startsWith('@deepseek-ai/') || name === 'lolr-buddy-personal')) {
+  if (origin === 'harness' && (!name.startsWith('@deepseek-ai/') || name === 'lolr-taxlexis-harness')) {
     throw new Error(`invalid package name in release manifest: ${name}`)
   }
   return {

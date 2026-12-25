@@ -45,7 +45,7 @@ function channel(bindings: FrameForwardingBindings, readbackTimeoutMs = 10_000, 
 }
 const connection = (value: number) => value as FrameConnectionId
 
-// macOS needs only the Xcode command-line tools. Run `pnpm --filter lolr-buddy-personal-desktop run build:native` first.
+// macOS needs only the Xcode command-line tools. Run `pnpm --filter lolr-taxlexis-harness-desktop run build:native` first.
 describe.skipIf(process.platform !== 'darwin')('built frame-forwarding receiver', () => {
   let temporary = ''
   let producer = ''

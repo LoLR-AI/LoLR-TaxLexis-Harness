@@ -1,5 +1,5 @@
 ---
-description: "LoLR Buddy Personal 品牌占位：侧栏标记与字标、hero 品牌标记、空白首页 hero 框与 LoLR Buddy Personal 文档标题；配套 patch 行禁用官方品牌、账号与反馈界面。"
+description: "LoLR TaxLexis Harness 品牌占位：侧栏标记与字标、hero 品牌标记、空白首页 hero 框与 LoLR TaxLexis Harness 文档标题；配套 patch 行禁用官方品牌、账号与反馈界面。"
 kind: "package-reference"
 ---
 
@@ -9,14 +9,14 @@ kind: "package-reference"
 
 ## 概述
 
-LoLR Buddy Personal 发行版的简约应用品牌：用定制品牌替换官方 DeepSeek 侧栏品牌与首页 hero 装饰，并把浏览器文档标题保持在「LoLR Buddy Personal」。本包仅面向浏览器；Node 入口只为满足构建系统而存在，不做任何 Host 侧工作。
+LoLR TaxLexis Harness 发行版的简约应用品牌：用定制品牌替换官方 DeepSeek 侧栏品牌与首页 hero 装饰，并把浏览器文档标题保持在「LoLR TaxLexis Harness」。本包仅面向浏览器；Node 入口只为满足构建系统而存在，不做任何 Host 侧工作。
 
 ## 功能
 
-- **替换侧栏品牌**：注入 `sidebar.brand.mark` 与 `sidebar.brand.name` slot，呈现定制蝴蝶标记（青色圆角底上的白色蝴蝶内联 SVG）与「LoLR Buddy Personal」字标。
+- **替换侧栏品牌**：注入 `sidebar.brand.mark` 与 `sidebar.brand.name` slot，呈现定制蝴蝶标记（青色圆角底上的白色蝴蝶内联 SVG）与「LoLR TaxLexis Harness」字标。
 - **替换 hero 品牌标记**：以同一蝴蝶标记占用会话首页的 `conversation.hero.brand.mark`。
 - **移除鲸鱼动画**：用布局中性的 `display: contents` 包裹层替换 `conversation.hero.frame` 的像素鲸鱼装饰，官方 canvas 层不再挂载。
-- **更新文档标题**：把浏览器窗口标题设为「LoLR Buddy Personal」，并通过对 `<title>` 元素的 `MutationObserver` 保持住，回改其他插件的后续写入。
+- **更新文档标题**：把浏览器窗口标题设为「LoLR TaxLexis Harness」，并通过对 `<title>` 元素的 `MutationObserver` 保持住，回改其他插件的后续写入。
 - **文案自有**：字标经 `simple-app` locale 命名空间解析（八种语言），品牌名保持可翻译。
 
 ## 配套 patch 覆盖

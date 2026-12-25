@@ -103,12 +103,6 @@
     - id: local-model-center
       name: '@deepseek-ai/dsh-local-model-center'
 
-    # International Tax Agent: the built-in intl-tax preset with its knowledge
-    # skill, plus the daily tax brief automation that arms itself once a local
-    # model finishes loading in the Local Model Center above.
-    - id: intl-tax-agent
-      name: '@deepseek-ai/dsh-intl-tax-agent'
-
     - id: llm-retry
       name: '@deepseek-ai/dsh-llm-retry'
 
@@ -563,7 +557,7 @@
 
     # The deployment persona is a deployment choice; plan-mode and tool plugins own
     # their own prompt sections. The fixed harness identity section is disabled:
-    # each preset's persona prefix carries the LoLR Buddy Personal identity.
+    # each preset's persona prefix carries the LoLR TaxLexis Harness identity.
     - id: system-prompt
       name: '@deepseek-ai/dsh-system-prompt'
       config:

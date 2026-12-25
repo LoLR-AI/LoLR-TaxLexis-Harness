@@ -41,7 +41,7 @@ function packageSetProject(): {
   const hostBody = Buffer.from('host')
   const dsh = record('@deepseek-ai/dsh', 'dsh.tgz', dshBody)
   const base = record('@deepseek-ai/dsh-base', 'dsh-base.tgz', baseBody)
-  const host = record('lolr-buddy-personal-desktop-host', 'dsh-desktop-host.tgz', hostBody)
+  const host = record('lolr-taxlexis-harness-desktop-host', 'dsh-desktop-host.tgz', hostBody)
   writeFileSync(join(packageDir, dsh.file), dshBody)
   writeFileSync(join(packageDir, base.file), baseBody)
   writeFileSync(join(packageDir, host.file), hostBody)
@@ -64,7 +64,7 @@ describe('desktop core package set', () => {
     expect(desktopCorePackageOverrides(packageSet)).toEqual({
       '@deepseek-ai/dsh': 'file:./desktop-packages/dsh.tgz',
       '@deepseek-ai/dsh-base': 'file:./desktop-packages/dsh-base.tgz',
-      'lolr-buddy-personal-desktop-host': 'file:./desktop-packages/dsh-desktop-host.tgz',
+      'lolr-taxlexis-harness-desktop-host': 'file:./desktop-packages/dsh-desktop-host.tgz',
     })
   })
 
@@ -74,7 +74,7 @@ describe('desktop core package set', () => {
     expect(() => parseDesktopCorePackageSet({
       schemaVersion: 1,
       packages: [dsh, base, { ...host, version: '2.0.0' }],
-    }, '1.2.3')).toThrow(/lolr-buddy-personal-desktop-host@2\.0\.0 does not match Desktop 1\.2\.3/u)
+    }, '1.2.3')).toThrow(/lolr-taxlexis-harness-desktop-host@2\.0\.0 does not match Desktop 1\.2\.3/u)
     expect(() => parseDesktopCorePackageSet({ schemaVersion: 1, packages: [base, dsh, host] }))
       .toThrow(/sorted by name/u)
     writeFileSync(join(root, DESKTOP_PACKAGES_DIR, dsh.file), 'changed')
@@ -85,7 +85,7 @@ describe('desktop core package set', () => {
 
   it('rejects registry resolutions for names supplied by the local package set', () => {
     const dsh = record('@deepseek-ai/dsh', 'dsh.tgz', Buffer.from('dsh'))
-    const host = record('lolr-buddy-personal-desktop-host', 'host.tgz', Buffer.from('host'))
+    const host = record('lolr-taxlexis-harness-desktop-host', 'host.tgz', Buffer.from('host'))
     const packageSet = parseDesktopCorePackageSet({ schemaVersion: 1, packages: [dsh, host] })
     expect(() => {
       verifyDesktopCoreLockfile(

@@ -364,7 +364,7 @@ vi.mock('node:fs/promises', async (importOriginal) => {
   const original = await importOriginal<typeof import('node:fs/promises')>()
   return { ...original, readFile: vi.fn((path: Parameters<typeof original.readFile>[0], encoding?: 'utf8') => {
     if (path === join('desktop-test-app', 'package.json')) {
-      return Promise.resolve(JSON.stringify({ dshDesktopAppId: 'com.lolr.buddy-personal', dshMandatoryUpdatePolicy: harness.embeddedPolicy,
+      return Promise.resolve(JSON.stringify({ dshDesktopAppId: 'com.lolr.taxlexis-harness', dshMandatoryUpdatePolicy: harness.embeddedPolicy,
         dshDesktopUpdateChannel: harness.packageChannel }))
     }
     return encoding === undefined ? original.readFile(path) : original.readFile(path, encoding)
@@ -1536,14 +1536,14 @@ describe('desktop main startup', () => {
     vi.spyOn(harness.app, 'getLocale').mockReturnValue(locale)
     vi.spyOn(harness.app, 'getPreferredSystemLanguages').mockReturnValue([locale])
     const originalName = harness.app.name
-    harness.app.name = 'lolr-buddy-personal-desktop'
+    harness.app.name = 'lolr-taxlexis-harness-desktop'
     try {
       await import('../src/main.ts')
       await harness.preparing.promise
       const commands = applicationMenuItems().filter(item => item.visible !== false)
       await expect(JSON.stringify(commands, null, 2) + '\n')
         .toMatchFileSnapshot(`./expected/application-menu-${locale}.json`)
-      expect(harness.app.name).toBe('lolr-buddy-personal-desktop')
+      expect(harness.app.name).toBe('lolr-taxlexis-harness-desktop')
     } finally { harness.app.name = originalName }
   })
 

@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for intl-tax-engine-d130-integration-plan.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/intl-tax-engine-d130-integration-plan.md
+/international-tax-engine-d130-0-built-in-integration-plan:
+  en: ebc38641bb38936b
+  zh: 341d871cdd57435b
+/international-tax-engine-d130-0-built-in-integration-plan/1-goal-and-scope:
+  en: dc24b2c90a51e49b
+  zh: 739e329d316dce5c
+/international-tax-engine-d130-0-built-in-integration-plan/2-established-facts-verified:
+  en: d2c62b7383f419a9
+  zh: d621ea3dc8d076f5
+/international-tax-engine-d130-0-built-in-integration-plan/3-integration-architecture-decisions:
+  en: 528bd27b47f4e1ac
+  zh: c55881ca7af3ea87
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown:
+  en: 708617bf008e337c
+  zh: eee1f3d39fd2e578
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-0-kit-reception-and-staging-verification-no-host-code-changes:
+  en: 82601d097c2e242d
+  zh: 59da494e4e31de45
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-1-host-wiring-package-new-workspace-package:
+  en: 27f79e6f882f88d9
+  zh: 38718c15dd96e5a0
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-2-startup-wiring-three-existing-files-plus-the-parameter-channel:
+  en: 937faf64b2ed7b42
+  zh: d31e67c07e49f84e
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-3-build-and-packaging:
+  en: c3d4d69e514c54cd
+  zh: 2471496fa192131e
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-4-acceptance-compilation-is-the-bar-the-project-rule-skips-test-suites:
+  en: 8d02f74b77efbd6d
+  zh: 2ba4dc02b3150656
+/international-tax-engine-d130-0-built-in-integration-plan/4-work-breakdown/stage-5-documentation-and-wrap-up:
+  en: 798db11389444fb1
+  zh: e83cad89bc03c81d
+/international-tax-engine-d130-0-built-in-integration-plan/5-changed-files:
+  en: 122dc85a699fa142
+  zh: ea6aaf78c60c7155
+/international-tax-engine-d130-0-built-in-integration-plan/6-risks-and-open-items:
+  en: ab9290601609c8fd
+  zh: 0cbe9829050041f6
+/international-tax-engine-d130-0-built-in-integration-plan/7-milestone-order:
+  en: 56de2e2e4852abf0
+  zh: f38b916bd60d1eab
