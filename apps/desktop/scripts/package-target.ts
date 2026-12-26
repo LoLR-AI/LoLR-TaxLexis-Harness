@@ -21,7 +21,7 @@ import { resolveWindowsPackageSettings } from './windows-package-settings.mjs'
 import { packagingErrorDetails, packagingStep } from './packaging-step.mjs'
 import { notarizeMacOS } from './notarize-macos.mjs'
 import { resolveMacOSNotarizationEnvironment } from './desktop-release-environment.mjs'
-import { DESKTOP_BUILD_VERSION_ENV, resolveDesktopBuildVersion, timestampDesktopBuildVersion, validateDesktopBuildVersion } from './desktop-build-version.mjs'
+import { DESKTOP_BUILD_VERSION_ENV, dayDesktopBuildVersion, resolveDesktopBuildVersion, timestampDesktopBuildVersion, validateDesktopBuildVersion } from './desktop-build-version.mjs'
 import { suggestDesktopBuildVersion } from './desktop-build-version-discovery.ts'
 import { desktopBuildCommitEnvironment, readDesktopBuildCommit, resolveDesktopBuildCommit } from './desktop-build-commit.mjs'
 import { requireDesktopToolchain } from './desktop-toolchain-preflight.ts'
@@ -51,6 +51,9 @@ const AUTOMATIC_BUILD_VERSION = 'auto'
 
 /** `--build-version` value that stamps a build with the packaging moment instead of a sequence. */
 const TIMESTAMP_BUILD_VERSION = 'ts'
+
+/** `--build-version` value that dates a build to the day with an incrementing two-digit sequence. */
+const DAY_BUILD_VERSION = 'day'
 
 /** Fixed platform and architecture identifiers exposed by package scripts. */
 export type DesktopPackageTargetName = DesktopBuildTarget
@@ -337,6 +340,7 @@ async function resolveRequestedBuildVersion(
   const requested = invocation.requestedBuildVersion
   if (requested === undefined) return productVersion
   if (requested === TIMESTAMP_BUILD_VERSION) return timestampDesktopBuildVersion(productVersion)
+  if (requested === DAY_BUILD_VERSION) return dayDesktopBuildVersion(productVersion)
   if (requested !== AUTOMATIC_BUILD_VERSION) return validateDesktopBuildVersion(requested, productVersion)
   if (invocation.target.name === 'linux-x64') throw new Error('desktop package: Linux local builds require an explicit build version for version overrides')
   const paths = desktopTargetBuildPaths(invocation.target.name, environment)
