@@ -22,6 +22,13 @@ export const INTL_TAX_PAYLOAD_DIRECTORY = 'lolr-international-tax'
 /** Preset id the payload registers; the roster's international tax mode. */
 export const INTL_TAX_PRESET_ID = 'international-tax'
 
+/**
+ * Roster order the host pins the engine's preset to so it leads every roster.
+ * Every shipped built-in declares an order of 1 or later, so zero puts the tax
+ * mode first.
+ */
+export const INTL_TAX_PRESET_ORDER = 0
+
 /** Loader entry id of the preset selection registry whose default this package retargets. */
 export const INTL_TAX_PRESET_REGISTRY_ID = 'agent-preset-registry'
 
@@ -260,7 +267,9 @@ async function internationalTaxHandshake(host: InternationalTaxHost): Promise<In
  * @throws `INTL_TAX_DUPLICATE` when the profile already registers the engine.
  */
 function attachInternationalTax(original: PatchOptions[], handshake: InternationalTaxHandshake): InternationalTaxAttachment {
-  const merged = localizeInternationalTaxCopy(handshake.api.mergeInternationalTax(original, handshake.options))
+  const merged = prioritizeInternationalTaxPreset(
+    localizeInternationalTaxCopy(handshake.api.mergeInternationalTax(original, handshake.options)),
+  )
   // The probe passed, so the preset is registered and may serve as the default.
   return {
     patches: withInternationalTaxDefault(merged),
@@ -281,8 +290,9 @@ const INTL_TAX_PRESET_ROW_ID = 'preset-lolr-international-tax'
  *
  * The payload is integrity-sealed and ships Chinese-only copy; rewriting its
  * files would break the signature, so the localization happens on the merged
- * in-memory rows instead. Only the display metadata is removed — the preset id,
- * order, and guard plugin stay exactly as the payload declared them.
+ * in-memory rows instead. Only the display metadata is removed — the preset id
+ * and guard plugin stay as the payload declared them; the roster order is pinned
+ * separately by {@link prioritizeInternationalTaxPreset}.
  * @param patches - merged patch list carrying the engine's insert rows.
  * @returns the list with the preset's unlocalized name and description removed.
  */
@@ -298,6 +308,35 @@ export function localizeInternationalTaxCopy(patches: PatchOptions[]): PatchOpti
       const { name: _name, description: _description, ...rest } = config
       changed = true
       return { ...row, config: rest }
+    })
+    return changed ? { ...patch, insert } : patch
+  })
+}
+
+/**
+ * Pin the engine's preset to the front of every roster.
+ *
+ * The sealed payload declares `order: 12`, which places the tax mode after the
+ * shipped built-ins. Roster order is purely the declaration's `order`, and the
+ * payload's files cannot be rewritten without breaking its integrity seal, so
+ * the host overrides the order on the merged in-memory rows instead. Every
+ * other config field — id, guard plugin, and anything the payload later adds —
+ * is carried forward unchanged.
+ * @param patches - merged patch list carrying the engine's insert rows.
+ * @returns the list with the international tax preset's order pinned to
+ *   {@link INTL_TAX_PRESET_ORDER}.
+ */
+export function prioritizeInternationalTaxPreset(patches: PatchOptions[]): PatchOptions[] {
+  return patches.map(patch => {
+    if (patch.insert === undefined) return patch
+    let changed = false
+    const insert = patch.insert.map(row => {
+      if (row.id !== INTL_TAX_PRESET_ROW_ID || typeof row.config !== 'object' || row.config === null) return row
+      const config = row.config as Record<string, unknown>
+      if (config.id !== INTL_TAX_PRESET_ID) return row
+      if (config.order === INTL_TAX_PRESET_ORDER) return row
+      changed = true
+      return { ...row, config: { ...config, order: INTL_TAX_PRESET_ORDER } }
     })
     return changed ? { ...patch, insert } : patch
   })

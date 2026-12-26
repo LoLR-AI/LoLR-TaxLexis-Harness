@@ -25,7 +25,7 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 
 随后 `runProfile({ transformPatches })` 会把返回的钩子作用于完整叠加后的补丁列表，并把它发布到 `profilePatchTransform` 上下文槽位，使每次在线 profile 重组都对磁盘读出的列表重跑该钩子——否则运行时的一次配置写入就会把引擎的行当作"不再列出"而停掉。除非本次启动同时设置了 `DSH_INTL_TAX=1` 与 `DSH_INTL_TAX_RESOURCES`、`DSH_INTL_TAX_USER_DATA`、`DSH_INTL_TAX_SDK_ENTRY`、`DSH_PRIMARY_RUNTIME`，否则钩子为 undefined，启动路径与普通模式逐字节一致。
 
-- **面向用户**：握手成功会在预设列表中新增**国际税模式**（`international-tax`，order 12），并把它设为新任务默认。它是本发行版唯一的税务预设；原先的 `intl-tax` 包已删除。
+- **面向用户**：握手成功会在预设列表中新增**国际税模式**（`international-tax`），把它固定在第一位，并设为新任务默认。它是本发行版唯一的税务预设；原先的 `intl-tax` 包已删除。
 - **面向运维**：除重复注册外的任何失败都返回原始补丁列表，因此平台不支持、解释器缺失或交付包损坏都会退化为普通桌面体验——默认预设也一并退回组合包自带的 `standard`，因为这次提升绑定在自检通过之上。`INTL_TAX_DUPLICATE` 会原样抛出：profile 已注册过引擎属于必须暴露的配置错误，不能被静默吞掉。
 
 `withInternationalTax(original, host)` 是同一套握手的显式路径版本，供不从环境读取事实的启动器使用。`syntheticCloud` 固定为 `false`：本发行版绝不启用交付包的云端演练。
@@ -34,7 +34,9 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 
 `withInternationalTaxDefault(patches)` 是单独的默认提升步骤，在自检通过后施加。它先折叠已叠加的 `agent-preset-registry` 各行以还原注册表实际启动用的 config，再追加一条覆盖行，把该 config 整体带上并置 `default: 'international-tax'`。之所以要整体带上，是因为非 insert 补丁对 `config` 键是整体替换而非合并。`selectedDefault` 保持叠加后的原值：它优先于部署默认，因此用户在设置页选过的模式仍然生效。未挂载注册表的 profile 原样返回。
 
-`localizeInternationalTaxCopy(patches)` 在合并与默认提升之间执行。密封交付包只发布中文预设文案，且其文件不可重写，因此该步从合并后的内存行中剥掉预设行自带的 `name` 与 `description`；预设列表的显示层随后像其他内置预设一样，通过内置语言字典（`presetInternationalTaxName` / `presetInternationalTaxDescription`）解析该模式的文案。预设 id、order 与守卫插件不受影响，交付包自身的卡片、向导与引擎答复保持原有语言。
+`localizeInternationalTaxCopy(patches)` 在合并与默认提升之间执行。密封交付包只发布中文预设文案，且其文件不可重写，因此该步从合并后的内存行中剥掉预设行自带的 `name` 与 `description`；预设列表的显示层随后像其他内置预设一样，通过内置语言字典（`presetInternationalTaxName` / `presetInternationalTaxDescription`）解析该模式的文案。预设 id 与守卫插件不受影响，交付包自身的卡片、向导与引擎答复保持原有语言。
+
+`prioritizeInternationalTaxPreset(patches)` 紧随本地化之后执行。密封交付包把该预设声明在 `order: 12`，会排在随包内置预设之后，且其文件不可重写；预设列表完全按 `order` 排序，因此该步在合并后的内存行上把 order 覆盖为 `0`（所有随包内置预设的 order 均不小于 1），使国际税模式排到第一位。其余配置字段原样保留。
 
 ## 实现解析
 
