@@ -1,5 +1,5 @@
 import {downloadOptions} from './dsh/preferences.mjs'
-import {preference} from './dsh/scope.mjs'
+import {preference,LOCAL} from './dsh/scope.mjs'
 import {policy} from './dsh/policy.mjs'
 import {join,isAbsolute,resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
@@ -8,7 +8,7 @@ import {root,preflight,pythonPath} from './platform.mjs'
 export {stateRoot} from './platform.mjs'
 export {probeInternationalTax,verifyRuntime} from './readiness.mjs'
 export const mode='international-tax'
-export const route=Object.freeze({provider:'lolr-service',model:'taxlexis-engine'})
+export const route=LOCAL
 export const pin='1bbe6ef24b43fb1b7ddc00474b00d132035480ab7d2eae722a9856c1eec9eb7a'
 export function internationalTaxPatch({locale,python,stateDir,sdkEntry,taxModel,taxDownload,modelAccess,allowedModels,expertReview=false,syntheticCloud=false}={}) {
   preflight()

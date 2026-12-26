@@ -32,10 +32,11 @@ export const INTL_TAX_PYTHON_ENV = 'DSH_INTL_TAX_PYTHON'
  * SHA-256 of the trusted Ed25519 public key (DER SPKI) that signs signed-kit
  * manifests. Pinned here as the trust root; it must equal the key embedded in
  * the payload's own `integrity.mjs`, which the kit checker enforces. Rotated
- * with the D130.12-S1.2 delivery (previous roots: d13e72f1…a7e97, D130.12-S1;
- * caeeb32a…eab7c, D130.12-RC1; 42c5d76c…30f60, D130.10 era).
+ * with the D130.12-S1.3 delivery (previous roots: 63f48f1b…3e397, D130.12-S1.2;
+ * d13e72f1…a7e97, D130.12-S1; caeeb32a…eab7c, D130.12-RC1;
+ * 42c5d76c…30f60, D130.10 era).
  */
-export const INTL_TAX_TRUSTED_KEY_SHA256 = '63f48f1b663431b7d2807de45fd35b9ba6f80336c19a10aec316c337db13e397'
+export const INTL_TAX_TRUSTED_KEY_SHA256 = '62db9b06394339b82501de5edc023308a8c807472baa6c59fc5080f3e15b08a3'
 
 const REPOSITORY_ROOT = resolve(import.meta.dirname, '..', '..', '..')
 /** Git-tracked kit area inside the repository; the newest kit here wins. */

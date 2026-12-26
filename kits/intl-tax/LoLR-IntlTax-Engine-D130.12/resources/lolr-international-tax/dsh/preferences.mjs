@@ -29,25 +29,24 @@ function originOK(req){
 }
 export function preferences(ctx,config,record){
   const file=join(config.stateDir,'international-default-v1.json')
-  let saved=null,invalid=false,rev=0,grant=false,signature
+  let saved=null,invalid=false,rev=0,signature
   // A second host can keep an old view of the same profile. Refresh at each boundary.
   function sync(){
-    let next=null,nextGrant=false,invalidFile=false,digest='empty'
+    let next=null,invalidFile=false,digest='empty'
     try{
       const st=lstatSync(file)
       if(!st.isFile()||st.size>4096){digest='unsafe';throw Error('invalid')}
       const bytes=readFileSync(file,'utf8')
       digest=createHash('sha256').update(bytes).digest('hex')
       const d=JSON.parse(bytes)
-      if(![1,2].includes(d.schema))throw Error('invalid')
+      if(![1,2,3].includes(d.schema))throw Error('invalid')
       next=clean(d.model)
-      nextGrant=!!next&&d.schema===2&&d.shareWithSelected===true
     }catch(e){
       if(e.code!=='ENOENT'){invalidFile=true;if(digest==='empty')digest='unsafe'}
     }
     if(digest!==signature){
       if(signature!==undefined)rev++
-      signature=digest;saved=next;grant=nextGrant;invalid=invalidFile
+      signature=digest;saved=next;invalid=invalidFile
     }
     return rev
   }
@@ -73,14 +72,7 @@ export function preferences(ctx,config,record){
     if(matches.length===1)return clean({provider:'local-model-center',model:matches[0].id})
     return null
   }
-  // Selection alone does not grant permission. A legacy preference has no grant.
-  // Recheck the live file on both sides of the worker handoff; other windows can revoke.
-  function approved(v){
-    sync()
-    return !invalid&&grant&&same(v,saved)&&permits(config,v)
-  }
-  function persist(model,share,expected){
-    const shareWithSelected=!!model&&share===true
+  function persist(model,expected){
     const tmp=join(config.stateDir,'.default-'+randomUUID()+'.tmp')
     const lock=file+'.lock'
     // Serialize the last read, replace and read-back across desktop hosts.
@@ -89,13 +81,13 @@ export function preferences(ctx,config,record){
     try{
       if(sync()!==expected)return false
       if(signature==='unsafe')throw Error('settings')
-      const serialized=JSON.stringify({schema:2,model,shareWithSelected,writeId:randomUUID()})
+      const serialized=JSON.stringify({schema:3,model,writeId:randomUUID()})
       if(Buffer.byteLength(serialized)>4096)throw Error('settings')
       writeFileSync(tmp,serialized,{mode:0o600,flag:'wx'})
       renameSync(tmp,file)
       sync()
       if(signature!==createHash('sha256').update(serialized).digest('hex')||invalid||
-        (model?!same(model,saved):saved!==null)||shareWithSelected!==grant)throw Error('readback')
+        (model?!same(model,saved):saved!==null))throw Error('readback')
     }finally{try{unlinkSync(tmp)}catch{};unlinkSync(lock)}
     try{record({event:'international_preference',outcome:saved?'saved':'reset'})}catch{}
     return true
@@ -134,23 +126,21 @@ export function preferences(ctx,config,record){
           phase='parse';const next=JSON.parse(buf)
           if(next.version!==sync()||next.state!==undefined&&next.state!==signature)return send(409,{error:'changed'})
           const model=clean(next.preferred)
-          // An unavailable model must not prevent removing an existing permission.
-          const revokeOnly=!!model&&same(model,saved)&&grant&&next.shareWithSelected===false
-          if(model&&!revokeOnly&&!await usable(model))return send(422,{error:'unavailable'})
+          if(model&&!await usable(model))return send(422,{error:'unavailable'})
           if(next.version!==sync()||next.state!==undefined&&next.state!==signature)return send(409,{error:'changed'})
           if(!consume(next.confirmation,req.headers.host))return send(403,{error:'refresh'})
           phase='save'
-          if(!persist(model,next.shareWithSelected,next.version))return send(409,{error:'changed'})
+          if(!persist(model,next.version))return send(409,{error:'changed'})
           challenges.clear()
         }else if(req.method!=='GET')return send(405,{})
         const version=sync()
         const preferred=await propose()
         const ready=await usable(preferred)
         if(version!==sync())return send(409,{error:'changed'})
-        return send(200,{version,state:signature,confirmation:issue(req.headers.host),preferred,ready,invalid,shareWithSelected:approved(preferred),saved:!!saved,download:offered,
+        return send(200,{version,state:signature,confirmation:issue(req.headers.host),preferred,ready,invalid,saved:!!saved,download:offered,
           allowed:config.modelAccess==='restricted'?config.allowedModels:null})
             }catch(e){record({event:'preference_failed',phase,category:['EACCES','EPERM','ENOENT','EINVAL','ENOSPC'].includes(e?.code)?e.code:'other'});return send(phase==='save'?503:400,{error:'settings'})}
     }}),'LoLR international preference')
   })
-  return {propose,usable,approved,revision:sync}
+  return {propose,usable,revision:sync}
 }
