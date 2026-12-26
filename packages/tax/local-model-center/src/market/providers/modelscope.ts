@@ -174,6 +174,53 @@ export async function searchModelScope(
   return { models, totalCount }
 }
 
+/**
+ * Fetch license and capability labels for one model by id, used to enrich the
+ * hardcoded default catalog entries without a full search. Uses the legacy
+ * model-info API `GET /api/v1/models/{modelId}`.
+ * @param modelId - the full model id (e.g. `LoLRAI/LoLR-TaxLexis-beta-v0.8`).
+ * @returns license string and capability labels.
+ * @throws {Error} if the request fails.
+ */
+export async function getModelScopeModelInfo(modelId: string): Promise<{ license: string; capabilities: string[] }> {
+  const url = `${MS_DOWNLOAD}/models/${modelId}`
+  let resp: Response
+  try {
+    resp = await fetch(url, { headers: msHeaders() })
+  } catch (err) {
+    throw new Error(`ModelScope 模型信息获取失败，网络异常：${err instanceof Error ? err.message : String(err)}。请检查网络连接后重试`)
+  }
+  if (!resp.ok) throw await msResponseError(resp, 'ModelScope model info failed')
+  const body = await resp.json() as {
+    Code?: number | string
+    Success?: boolean
+    Message?: string
+    Data?: {
+      License?: string
+      Tasks?: readonly ({ Name?: string } | string)[]
+      Tags?: readonly string[]
+    }
+  }
+  const code = body.Code
+  const codeOk = code === undefined || code === 0 || code === 200 ||
+    code === 'Success' || code === 'success'
+  if (!codeOk || body.Success === false) {
+    throw new Error(`ModelScope 模型信息获取失败：${body.Message ?? `code ${String(code)}`}`)
+  }
+  const data = body.Data
+  const labels: MsOpenApiModel = {
+    id: modelId,
+    tasks: (data?.Tasks ?? [])
+      .map(task => typeof task === 'string' ? task : task.Name ?? '')
+      .filter(name => name !== ''),
+    tags: data?.Tags ?? [],
+  }
+  return {
+    license: data?.License ?? 'unknown',
+    capabilities: capabilitiesFromMs(labels),
+  }
+}
+
 /** Select one runnable quantization group (mmproj sidecars are excluded). */
 function selectGgufFiles(files: readonly MsFileEntry[]): MsFileEntry[] {
   const ggufFiles = files.filter(f => f.Type === 'blob' &&

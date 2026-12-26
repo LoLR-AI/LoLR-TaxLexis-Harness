@@ -56,7 +56,13 @@ export async function signMacOSRuntime(
   root: string, appId: string, expected: MacOSSigningEnvironment, arch: 'arm64' | 'x64', cacheDirectory?: string,
   kind: 'desktop' | 'primary' = 'desktop',
 ): Promise<number> {
+  const manifest = kind === 'primary' ? await readPrimaryRuntime(root) : undefined
   const inventory = kind === 'primary' ? await primaryRuntimeFiles(root) : inventoryDesktopRuntime(root).map(file => file.path)
+  // The international tax kernel ships ad-hoc signed and integrity-sealed, so it cannot be re-signed with the
+  // release identity; the interpreter loading it must opt out of library validation while keeping hardened runtime.
+  const pythonInterpreter = manifest !== undefined && manifest.platform !== 'win32'
+    ? `dependencies/python/bin/python${manifest.python.split('.').slice(0, 2).join('.')}`
+    : undefined
   const bundles = new Set<string>()
   const files: string[] = []
   for (const path of inventory) {
@@ -77,9 +83,11 @@ export async function signMacOSRuntime(
       const isNode = path === 'dependencies/node/bin/node'
       const needsJit = isNode
         || /^node_modules\/@deepseek-ai\/libreoffice-kit-darwin-(?:arm64|x64)\/bin\/[^/]+$/u.test(path)
+      const needsLibraryValidationExemption = path === pythonInterpreter
       const entitlementsFile = isNode && arch === 'x64'
-        ? 'node-x64-entitlements.plist' : 'jit-entitlements.plist'
-      const entitlements = needsJit ? join(import.meta.dirname, entitlementsFile) : undefined
+        ? 'node-x64-entitlements.plist'
+        : needsLibraryValidationExemption ? 'python-entitlements.plist' : 'jit-entitlements.plist'
+      const entitlements = needsJit || needsLibraryValidationExemption ? join(import.meta.dirname, entitlementsFile) : undefined
       const file = join(root, path)
       const thin = ['cefaedfe', 'cffaedfe', 'feedface', 'feedfacf'].includes(magic(file))
       if (cacheDirectory !== undefined && policy !== undefined && thin) {

@@ -34,6 +34,8 @@ Since the D130.3 payload the engine keeps the user's selected model and the defa
 
 `withInternationalTaxDefault(patches)` is the default-promotion step on its own, applied after a passing probe. It folds the stacked `agent-preset-registry` rows to recover the config the registry boots with, then appends one override carrying that config forward with `default: 'international-tax'`. The whole config is carried because a non-insert patch replaces the `config` key outright rather than merging into it. `selectedDefault` is left as stacked: it outranks the deployment default, so a mode the user picked in Settings still wins. A profile that mounts no registry is returned unchanged.
 
+`localizeInternationalTaxCopy(patches)` runs between the merge and the default promotion. The sealed payload publishes Chinese-only preset copy and its files must not be rewritten, so this step drops the preset row's published `name` and `description` from the merged in-memory rows; the roster's display layer then resolves the mode through the built-in locale dictionaries (`presetInternationalTaxName` / `presetInternationalTaxDescription`) like every other shipped preset. The preset id, order, and guard plugin are untouched, and the payload's own cards, wizard, and engine replies keep their original language.
+
 ## Understand the implementation
 
 | Path | Responsibility |

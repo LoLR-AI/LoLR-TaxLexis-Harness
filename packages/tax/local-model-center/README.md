@@ -57,7 +57,7 @@ State lives under `~/.tax/local-model-center/`: `models/` holds downloaded and i
 |---|---|
 | `src/index.ts` | Host entry: tool definitions, HTTP routes, llama-server process supervision, load persistence. |
 | `src/core/types.ts` | Shared wire types (`CatalogModel`, `LocalModel`, `DownloadTask`, `EngineStatus`, …). |
-| `src/market/providers/` | HuggingFace (via the `hf-mirror.com` proxy) and ModelScope OpenAPI access, unified behind `searchModels`. |
+| `src/market/providers/` | HuggingFace (official `huggingface.co` by default; set `HF_ENDPOINT`, e.g. `https://hf-mirror.com`, to use a mirror) and ModelScope OpenAPI access, unified behind `searchModels`. |
 | `src/market/catalog-service.ts` | Re-export barrel over the provider layer. |
 | `src/download/download-manager.ts` | Resumable downloads (HTTP Range append), progress, SHA-256 verification when the source publishes a digest, pause/resume/cancel, task cache on disk. |
 | `src/hardware/detector.ts` | Real CPU/memory/GPU/disk detection, including Windows WMI GPU enumeration with virtual-adapter filtering, and platform→engine-backend matching. |

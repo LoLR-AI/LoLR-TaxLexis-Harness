@@ -6,12 +6,12 @@
  */
 
 import type { CatalogModel, GgufFileGroup, GgufFileSpec } from '../../core/types.ts'
-import { searchHuggingFace, listHuggingFaceGgufFiles, listHuggingFaceGgufGroups, type HuggingFaceSearchResult } from './huggingface.ts'
-import { searchModelScope, listModelScopeGgufFiles, listModelScopeGgufGroups, type ModelScopeSearchResult } from './modelscope.ts'
+import { searchHuggingFace, listHuggingFaceGgufFiles, listHuggingFaceGgufGroups, getHuggingFaceModelInfo, type HuggingFaceSearchResult } from './huggingface.ts'
+import { searchModelScope, listModelScopeGgufFiles, listModelScopeGgufGroups, getModelScopeModelInfo, type ModelScopeSearchResult } from './modelscope.ts'
 
-export { searchHuggingFace, listHuggingFaceGgufFiles, listHuggingFaceGgufGroups, huggingFaceDownloadUrl, getHuggingFaceProxyUrl } from './huggingface.ts'
+export { searchHuggingFace, listHuggingFaceGgufFiles, listHuggingFaceGgufGroups, huggingFaceDownloadUrl, getHuggingFaceProxyUrl, getHuggingFaceEndpoint, getHuggingFaceModelInfo } from './huggingface.ts'
 export type { HfQuantGroup } from './huggingface.ts'
-export { searchModelScope, listModelScopeGgufFiles, listModelScopeGgufGroups, modelScopeDownloadUrl } from './modelscope.ts'
+export { searchModelScope, listModelScopeGgufFiles, listModelScopeGgufGroups, modelScopeDownloadUrl, getModelScopeModelInfo } from './modelscope.ts'
 export type { HuggingFaceSearchResult, ModelScopeSearchResult }
 
 /** The sources supported by the provider layer. */
@@ -133,6 +133,25 @@ export async function listGgufFiles(
   if (model.source === 'huggingface') return listHuggingFaceGgufFiles(model.id)
   if (model.source === 'modelscope') return listModelScopeGgufFiles(model.id)
   return []
+}
+
+/** License and capability labels resolved live for one model by id. */
+export interface ModelInfo {
+  readonly license: string
+  readonly capabilities: readonly string[]
+}
+
+/**
+ * Resolve license and capabilities for a single model by id, used to enrich
+ * the hardcoded default catalog entries without a full search.
+ * @param modelId - the full model/repo id.
+ * @param source - which platform hosts the repo.
+ * @returns license string and capability labels.
+ * @throws {Error} if the provider request fails.
+ */
+export async function getModelInfo(modelId: string, source: ModelSource): Promise<ModelInfo> {
+  if (source === 'huggingface') return getHuggingFaceModelInfo(modelId)
+  return getModelScopeModelInfo(modelId)
 }
 
 /** A downloadable GGUF file shown in the model detail dialog. */

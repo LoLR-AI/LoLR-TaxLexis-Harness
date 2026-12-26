@@ -34,6 +34,8 @@ const transformPatches = internationalTaxPatchTransform(process.env, (code) => {
 
 `withInternationalTaxDefault(patches)` 是单独的默认提升步骤，在自检通过后施加。它先折叠已叠加的 `agent-preset-registry` 各行以还原注册表实际启动用的 config，再追加一条覆盖行，把该 config 整体带上并置 `default: 'international-tax'`。之所以要整体带上，是因为非 insert 补丁对 `config` 键是整体替换而非合并。`selectedDefault` 保持叠加后的原值：它优先于部署默认，因此用户在设置页选过的模式仍然生效。未挂载注册表的 profile 原样返回。
 
+`localizeInternationalTaxCopy(patches)` 在合并与默认提升之间执行。密封交付包只发布中文预设文案，且其文件不可重写，因此该步从合并后的内存行中剥掉预设行自带的 `name` 与 `description`；预设列表的显示层随后像其他内置预设一样，通过内置语言字典（`presetInternationalTaxName` / `presetInternationalTaxDescription`）解析该模式的文案。预设 id、order 与守卫插件不受影响，交付包自身的卡片、向导与引擎答复保持原有语言。
+
 ## 实现解析
 
 | 路径 | 职责 |

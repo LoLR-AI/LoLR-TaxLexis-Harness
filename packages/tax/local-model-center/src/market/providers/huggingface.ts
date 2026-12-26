@@ -1,7 +1,8 @@
 /**
  * HuggingFace Hub provider: searches and resolves GGUF model entries through
- * the `hf-mirror.com` mirror, which proxies `huggingface.co` inside networks
- * that block the origin directly.
+ * the official `huggingface.co` endpoint by default. Set the `HF_ENDPOINT`
+ * environment variable (e.g. `https://hf-mirror.com`) to route API and file
+ * requests through a mirror inside networks that block the origin directly.
  *
  * Proxy support: if the local machine has an `HTTPS_PROXY` or `https_proxy`
  * environment variable, search and download requests route through it. If the
@@ -12,8 +13,15 @@
 
 import type { CatalogModel, GgufFileGroup, GgufFileSpec } from '../../core/types.ts'
 
-/** Mirror base URL for HuggingFace Hub API and file resolves. */
-const HF_MIRROR = 'https://hf-mirror.com'
+/** Official HuggingFace Hub base URL, used when `HF_ENDPOINT` is not set. */
+const HF_OFFICIAL = 'https://huggingface.co'
+
+/**
+ * Hub base URL for API and file resolves. Defaults to the official endpoint;
+ * override with `HF_ENDPOINT` (e.g. `https://hf-mirror.com`) to use a mirror.
+ * Trailing slashes are stripped so path joins stay well-formed.
+ */
+const HF_BASE = (process.env.HF_ENDPOINT?.trim() || HF_OFFICIAL).replace(/\/+$/, '')
 
 /**
  * Proxy URL read from `HTTPS_PROXY` or `https_proxy` env var. When set, all
@@ -31,7 +39,6 @@ let dispatcherPromise: Promise<unknown> | undefined
 function getDispatcher(): Promise<unknown> | undefined {
   if (!PROXY_URL) return undefined
   if (!dispatcherPromise) {
-    // @ts-expect-error TS2307: undici types ship with @types/node >=18 but may not resolve in all configs
     dispatcherPromise = import('undici')
       .then(({ ProxyAgent }) => new ProxyAgent(PROXY_URL))
       .catch(() => undefined)
@@ -127,7 +134,7 @@ export interface HuggingFaceSearchResult {
  * @param limit - maximum number of results per page (default 20).
  * @param page - 1-based page number (default 1).
  * @returns catalog models and total count.
- * @throws {Error} if the request fails or the mirror is unreachable.
+ * @throws {Error} if the request fails or the endpoint is unreachable.
  */
 export async function searchHuggingFace(
   query: string,
@@ -135,7 +142,7 @@ export async function searchHuggingFace(
   page = 1,
 ): Promise<HuggingFaceSearchResult> {
   const offset = (page - 1) * limit
-  const url = `${HF_MIRROR}/api/models?search=${encodeURIComponent(query)}&limit=${limit}&filter=gguf${offset > 0 ? `&offset=${offset}` : ''}`
+  const url = `${HF_BASE}/api/models?search=${encodeURIComponent(query)}&limit=${limit}&filter=gguf${offset > 0 ? `&offset=${offset}` : ''}`
   const opts = await buildFetchOptions()
   let resp: Response
   try {
@@ -176,13 +183,37 @@ export async function searchHuggingFace(
 }
 
 /**
+ * Fetch license and capability labels for one repo by id, used to enrich the
+ * hardcoded default catalog entries without a full search.
+ * @param repoId - the full repo id (e.g. `unsloth/Qwen3.5-2B-GGUF`).
+ * @returns license string and capability labels.
+ * @throws {Error} if the request fails.
+ */
+export async function getHuggingFaceModelInfo(repoId: string): Promise<{ license: string; capabilities: string[] }> {
+  const url = `${HF_BASE}/api/models/${repoId}`
+  const opts = await buildFetchOptions()
+  let resp: Response
+  try {
+    resp = await fetchSearch(url, opts)
+  } catch (err) {
+    throw new Error(`HuggingFace 模型信息获取失败，网络异常：${err instanceof Error ? err.message : String(err)}。请检查网络连接或代理设置后重试`)
+  }
+  if (!resp.ok) throw new Error(`HuggingFace model info failed: ${resp.status} ${resp.statusText}`)
+  const raw = await resp.json() as HfModelRaw
+  return {
+    license: licenseFromTags(raw.tags),
+    capabilities: capabilitiesFromTags(raw),
+  }
+}
+
+/**
  * Build the download URL for a single file from a HuggingFace repo.
  * @param repoId - the full repo id (e.g. `Qwen/Qwen2.5-7B-Instruct-GGUF`).
  * @param filePath - the file path within the repo (e.g. `qwen2.5-7b-instruct-q4_k_m.gguf`).
- * @returns a URL that serves the file content via the mirror.
+ * @returns a URL that serves the file content via the configured endpoint.
  */
 export function huggingFaceDownloadUrl(repoId: string, filePath: string): string {
-  return `${HF_MIRROR}/${repoId}/resolve/main/${filePath}`
+  return `${HF_BASE}/${repoId}/resolve/main/${filePath}`
 }
 
 /**
@@ -192,7 +223,7 @@ export function huggingFaceDownloadUrl(repoId: string, filePath: string): string
  * @throws {Error} if the request fails.
  */
 export async function listHuggingFaceGgufFiles(repoId: string): Promise<readonly GgufFileSpec[]> {
-  const treeUrl = `${HF_MIRROR}/api/models/${repoId}/tree/main`
+  const treeUrl = `${HF_BASE}/api/models/${repoId}/tree/main`
   const opts = await buildFetchOptions()
   let resp: Response
   try {
@@ -230,7 +261,7 @@ export type HfQuantGroup = GgufFileGroup
  * @throws {Error} if the request fails.
  */
 export async function listHuggingFaceGgufGroups(repoId: string): Promise<readonly HfQuantGroup[]> {
-  const treeUrl = `${HF_MIRROR}/api/models/${repoId}/tree/main`
+  const treeUrl = `${HF_BASE}/api/models/${repoId}/tree/main`
   const opts = await buildFetchOptions()
   let resp: Response
   try {
@@ -282,4 +313,13 @@ export async function listHuggingFaceGgufGroups(repoId: string): Promise<readonl
  */
 export function getHuggingFaceProxyUrl(): string {
   return PROXY_URL
+}
+
+/**
+ * Get the HuggingFace Hub base URL in effect (official by default, or the
+ * `HF_ENDPOINT` override).
+ * @returns the endpoint base URL without a trailing slash.
+ */
+export function getHuggingFaceEndpoint(): string {
+  return HF_BASE
 }

@@ -1,0 +1,1 @@
+{"name":"@lolr/dsh-international-tax","private":true,"version":"1.1.10-rc.2","type":"module","exports":{".":"./host.mjs","./client":"./picker.js"},"dsh":{"client":{"inject":["@deepseek-ai/dsh-client-ui-model-selection","@deepseek-ai/dsh-client-ui-action-cards","@deepseek-ai/dsh-client-ui-chat"],"platform":"web"}}}

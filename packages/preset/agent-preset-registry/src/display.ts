@@ -20,6 +20,9 @@ const BUILT_IN_PRESET_KEYS: Readonly<Partial<Record<string, PresetLocaleKeys>>> 
   ptc: { name: 'presetPtcName', description: 'presetPtcDescription' },
   minimal: { name: 'presetMinimalName', description: 'presetMinimalDescription' },
   cordis: { name: 'presetCordisName', description: 'presetCordisDescription' },
+  // The sealed tax payload publishes Chinese copy; the host strips it at merge
+  // time so this shipped mode resolves through the dictionaries like the rest.
+  'international-tax': { name: 'presetInternationalTaxName', description: 'presetInternationalTaxDescription' },
 }
 
 /**

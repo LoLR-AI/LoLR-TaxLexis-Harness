@@ -2,7 +2,8 @@
  * Client-side model search and download API: fetches model catalogs and
  * manages downloads through the host-side proxy routes at
  * `/api/local-model-center/*`. The Host process (Node.js) performs the actual
- * requests to HuggingFace (via `hf-mirror.com`) and ModelScope OpenAPI, so
+ * requests to HuggingFace (official `huggingface.co` by default, overridable
+ * via the host's `HF_ENDPOINT` env var) and ModelScope OpenAPI, so
  * the browser never makes a cross-origin request and is not affected by CORS,
  * mixed-content, or network-sandbox restrictions.
  *
@@ -57,11 +58,14 @@ export interface ModelDetail {
   readonly fileCount: number
   readonly totalSize: string
   readonly quantGroups: readonly ModelDetailQuantGroup[]
+  /** Effective HuggingFace endpoint reported by the host (HF_ENDPOINT override). */
+  readonly hfEndpoint?: string
 }
 
 /** Host-side API route paths. */
 const SEARCH_ROUTE = '/api/local-model-center/search'
 const MODEL_DETAIL_ROUTE = '/api/local-model-center/model/detail'
+const MODEL_INFO_ROUTE = '/api/local-model-center/model/info'
 const DOWNLOAD_ROUTE = '/api/local-model-center/download'
 const DOWNLOAD_PAUSE_ROUTE = '/api/local-model-center/download/pause'
 const DOWNLOAD_RESUME_ROUTE = '/api/local-model-center/download/resume'
@@ -85,6 +89,8 @@ const MODEL_LIST_LOADED_ROUTE = '/api/local-model-center/model/loaded'
 const SEARCH_TIMEOUT_MS = 30_000
 /** Timeout for the on-demand model detail request (ms). */
 const DETAIL_TIMEOUT_MS = 30_000
+/** Timeout for the license/capabilities info request (ms). */
+const INFO_TIMEOUT_MS = 15_000
 /** Timeout for download control requests (ms). */
 const DOWNLOAD_CTRL_TIMEOUT_MS = 15_000
 
@@ -198,6 +204,8 @@ export async function searchMarket(
 
 /**
  * Fetch file metadata for a single model on demand, used by the detail dialog.
+ * Also syncs the host-reported HuggingFace endpoint so {@link huggingFaceDownloadUrl}
+ * matches the host's `HF_ENDPOINT` configuration.
  */
 export async function getModelDetail(
   modelId: string,
@@ -210,7 +218,33 @@ export async function getModelDetail(
     const body = await resp.json().catch(() => ({ error: `HTTP ${resp.status}` })) as { readonly error?: string }
     throw new Error(body.error ?? `获取详情失败: HTTP ${resp.status}`)
   }
-  return await resp.json() as ModelDetail
+  const detail = await resp.json() as ModelDetail
+  if (typeof detail.hfEndpoint === 'string' && detail.hfEndpoint.trim() !== '') {
+    hfEndpoint = detail.hfEndpoint.trim().replace(/\/+$/, '')
+  }
+  return detail
+}
+
+/**
+ * Fetch license and capability labels for one model by id, used to enrich
+ * the hardcoded default catalog entries without a full search.
+ * @param modelId - the full model/repo id.
+ * @param source - which platform hosts the repo.
+ * @param signal - optional signal to cancel the request.
+ * @throws {Error} if the request fails.
+ */
+export async function getModelInfo(
+  modelId: string,
+  source: ClientModelSource,
+  signal?: AbortSignal,
+): Promise<{ license: string; capabilities: readonly string[] }> {
+  const params = new URLSearchParams({ modelId, source })
+  const resp = await fetchWithTimeout(`${MODEL_INFO_ROUTE}?${params.toString()}`, INFO_TIMEOUT_MS, undefined, signal)
+  if (!resp.ok) {
+    const body = await resp.json().catch(() => ({ error: `HTTP ${resp.status}` })) as { readonly error?: string }
+    throw new Error(body.error ?? `获取模型信息失败: HTTP ${resp.status}`)
+  }
+  return await resp.json() as { license: string; capabilities: readonly string[] }
 }
 
 /**
@@ -356,12 +390,21 @@ export function modelScopeDownloadUrl(modelId: string, filePath: string): string
 }
 
 /**
+ * HuggingFace endpoint used by {@link huggingFaceDownloadUrl}. Defaults to the
+ * official site; synced from the host's `HF_ENDPOINT` configuration whenever
+ * a model detail response arrives (the browser cannot read host env vars).
+ */
+let hfEndpoint = 'https://huggingface.co'
+
+/**
  * Build the download URL for a single file from a HuggingFace repo.
+ * Uses the endpoint last reported by the host (official by default, or the
+ * host's `HF_ENDPOINT` mirror override).
  * @param repoId - the full repo id.
  * @param filePath - the file path within the repo.
  */
 export function huggingFaceDownloadUrl(repoId: string, filePath: string): string {
-  return `https://hf-mirror.com/${repoId}/resolve/main/${filePath}`
+  return `${hfEndpoint}/${repoId}/resolve/main/${filePath}`
 }
 
 // ── Hardware and engine detection ──

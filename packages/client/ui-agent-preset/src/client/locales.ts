@@ -27,6 +27,8 @@ export type AgentPresetSettingsKey =
   | 'presetMinimalDescription'
   | 'presetCordisName'
   | 'presetCordisDescription'
+  | 'presetInternationalTaxName'
+  | 'presetInternationalTaxDescription'
   | 'inUse'
   | 'noDescription'
   | 'brokenBadge'
@@ -73,6 +75,9 @@ export const en: Record<AgentPresetSettingsKey, string> = {
   presetCordisName: 'Creator mode',
   presetCordisDescription:
     'Customize DSH through conversation. Let the agent write plugins that add features or UI, or combine tools and prompts to create your own mode.',
+  presetInternationalTaxName: 'International Tax mode',
+  presetInternationalTaxDescription:
+    'LoLR international tax hybrid model system · Beta v0.8. Deterministic accounting runs on this machine; complex questions are handled by TaxEngine together with the currently selected model. You can switch models at any time. Mask sensitive data before using a remote model.',
 
   inUse: 'New task default',
 
@@ -121,6 +126,8 @@ export const zh: Record<AgentPresetSettingsKey, string> = {
   presetMinimalDescription: 'Agent 使用终端和图片读取工具，并支持上下文压缩，适合测试和对比其基础表现。',
   presetCordisName: '创造模式',
   presetCordisDescription: '用对话定制 DSH：让 Agent 编写插件，添加新功能或界面；也能组合工具和提示词，创建自己的模式。',
+  presetInternationalTaxName: '国际税模式',
+  presetInternationalTaxDescription: 'LoLR 国际税混合模型体系 · Beta v0.8。明确核算在本机完成，复杂问题由 TaxEngine 与当前所选模型协同。可随时改选模型。使用远程模型时请先脱敏。',
 
   inUse: '新任务默认',
 
@@ -174,6 +181,8 @@ export const ja = {
   'presetMinimalDescription': 'エージェントはターミナルと画像読み取りを使用し、コンテキスト圧縮にも対応します。基本的な性能のテストや比較に役立ちます。',
   'presetCordisName': 'クリエイターモード',
   'presetCordisDescription': '会話を通じて DSH をカスタマイズします。機能や UI を追加するプラグインをエージェントに書かせたり、ツールとプロンプトを組み合わせて独自のモードを作成したりできます。',
+  'presetInternationalTaxName': '国際税モード',
+  'presetInternationalTaxDescription': 'LoLR 国際税ハイブリッドモデル体系 · Beta v0.8。確定した計算はこのマシン上で実行され、複雑な問題は TaxEngine と現在選択中のモデルが連携して処理します。モデルはいつでも切り替えられます。リモートモデルを使用する前に、機密データをマスキングしてください。',
   'inUse': '新しいタスクの既定',
   'noDescription': '説明はありません。',
   'brokenBadge': '読み込みに失敗',
@@ -221,6 +230,9 @@ export const es = {
   presetCordisName: 'Modo creador',
   presetCordisDescription:
     'Personaliza DSH a través de la conversación. Deje que el agente escriba complementos que agreguen funciones o interfaz de usuario, o combine herramientas e indicaciones para crear su propio modo.',
+  presetInternationalTaxName: 'Modo de impuestos internacionales',
+  presetInternationalTaxDescription:
+    'Sistema de modelo híbrido de impuestos internacionales LoLR · Beta v0.8. La contabilidad determinista se ejecuta en esta máquina; las preguntas complejas las gestiona TaxEngine junto con el modelo seleccionado actualmente. Puede cambiar de modelo en cualquier momento. Enmascare los datos sensibles antes de usar un modelo remoto.',
 
   inUse: 'Nueva tarea predeterminada',
 
@@ -274,6 +286,9 @@ export const fr = {
   presetCordisName: 'Mode Créateur',
   presetCordisDescription:
     "Personnalisez DSH via la conversation. Laissez l'agent écrire des plugins qui ajoutent des fonctionnalités ou une interface utilisateur, ou combinez des outils et des invites pour créer votre propre mode.",
+  presetInternationalTaxName: 'Mode fiscalité internationale',
+  presetInternationalTaxDescription:
+    'Système de modèle hybride de fiscalité internationale LoLR · Beta v0.8. La comptabilité déterministe s’exécute sur cette machine ; les questions complexes sont traitées par TaxEngine avec le modèle actuellement sélectionné. Vous pouvez changer de modèle à tout moment. Masquez les données sensibles avant d’utiliser un modèle distant.',
 
   inUse: 'Nouvelle tâche par défaut',
 
@@ -327,6 +342,9 @@ export const de = {
   presetCordisName: 'Erstellermodus',
   presetCordisDescription:
     'Passen Sie DSH durch Gespräche an. Lassen Sie den Agenten Plugins schreiben, die Funktionen oder Benutzeroberflächen hinzufügen, oder kombinieren Sie Tools und Eingabeaufforderungen, um Ihren eigenen Modus zu erstellen.',
+  presetInternationalTaxName: 'Modus für internationales Steuerrecht',
+  presetInternationalTaxDescription:
+    'LoLR-Hybridmodellsystem für internationales Steuerrecht · Beta v0.8. Deterministische Berechnungen laufen auf diesem Rechner; komplexe Fragen bearbeitet TaxEngine gemeinsam mit dem aktuell gewählten Modell. Sie können das Modell jederzeit wechseln. Maskieren Sie sensible Daten, bevor Sie ein Remote-Modell verwenden.',
 
   inUse: 'Neuer Aufgabenstandard',
 
@@ -380,6 +398,9 @@ export const ru = {
   presetCordisName: 'Режим автора',
   presetCordisDescription:
     'Настройте DSH через разговор. Позвольте агенту писать плагины, которые добавляют функции или пользовательский интерфейс, или комбинируйте инструменты и подсказки для создания собственного режима.',
+  presetInternationalTaxName: 'Режим международного налогообложения',
+  presetInternationalTaxDescription:
+    'Гибридная модельная система международного налогообложения LoLR · Beta v0.8. Детерминированные расчёты выполняются на этой машине; сложные вопросы обрабатывает TaxEngine совместно с текущей выбранной моделью. Модель можно сменить в любой момент. Перед использованием удалённой модели скройте конфиденциальные данные.',
 
   inUse: 'Новая задача по умолчанию',
 
@@ -433,6 +454,9 @@ export const pt = {
   presetCordisName: 'Modo criador',
   presetCordisDescription:
     'Personalize DSH por meio de conversa. Deixe o agente escrever plug-ins que adicionem recursos ou UI, ou combine ferramentas e prompts para criar seu próprio modo.',
+  presetInternationalTaxName: 'Modo de tributação internacional',
+  presetInternationalTaxDescription:
+    'Sistema de modelo híbrido de tributação internacional LoLR · Beta v0.8. A contabilidade determinística é executada nesta máquina; questões complexas são tratadas pelo TaxEngine em conjunto com o modelo selecionado no momento. Você pode trocar de modelo a qualquer momento. Mascare dados sensíveis antes de usar um modelo remoto.',
 
   inUse: 'Novo padrão de tarefa',
 
