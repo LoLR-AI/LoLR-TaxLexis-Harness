@@ -1,4 +1,4 @@
-# <img src="docs/assets/readme/lolr.png" width="38" alt=""> LoLR TaxLexis Harness
+# LoLR TaxLexis Harness
 
 [English](README.md) · **简体中文**　｜　**Beta v0.8**　｜　[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
 
@@ -7,8 +7,6 @@
 在两地工作生活，怎样判断自己的税收居民身份？收到银行发来的共同申报准则（CRS）自我证明表，哪几栏还要核实？LoLR TaxLexis Harness 把这些问题整理成一份可追问、可更正的核对单，列出**判断依据、待核实事项和下一步建议**。
 
 工作台基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建。进入「国际税模式」后，LoLR TaxEngine 负责核对事实、规则和计算。遇到需要理解语境或比较方案的问题，经你允许，可以调用 LoLR TaxLexis 或你选用的其他兼容模型。
-
-![国际税模式的两个示范应用，跨境税收居民身份认定和 CRS 辅助申报](docs/assets/readme/tax-examples-zh.png)
 
 > **第一次使用**　可以先用示例资料体验，不用登录 LoLR 账号或填写个人身份信息。示例浏览和选项互动不调用大模型。提交核对单前，请先在工作台选好可用模型，详见[模型与数据](#models)。
 

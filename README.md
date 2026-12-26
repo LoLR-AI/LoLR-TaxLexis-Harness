@@ -1,4 +1,4 @@
-# <img src="docs/assets/readme/lolr.png" width="38" alt=""> LoLR TaxLexis Harness
+# LoLR TaxLexis Harness
 
 **English** · [简体中文](README.zh.md)　|　**Beta v0.8**　|　[Quick start](#quick-start) · [TaxEngine](#taxengine) · [Run from source](#run-from-source) · [Contributing](#contributing) · [License](#license)
 
@@ -7,8 +7,6 @@
 If you live and work in two places, how do you determine where you’re a tax resident? When your bank sends you a Common Reporting Standard (CRS) self-certification form, which fields do you still need to verify? LoLR TaxLexis Harness turns questions like these into a checklist that explains **what each assessment is based on, what you still need to verify, and what to do next**. You can correct the facts and ask follow-up questions as you go.
 
 The workbench is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). In **International Tax Mode**, LoLR TaxEngine checks the facts, applicable rules, and calculations. With your permission, it can call on LoLR TaxLexis or another compatible model of your choice to interpret context or compare options.
-
-![Two demos in International Tax Mode showing a cross-border tax residency check and the CRS Filing Assistant](docs/assets/readme/tax-examples-zh.png)
 
 > **First time here?** Try the sample data without signing in to a LoLR account or entering personal identification details. Browsing the examples and selecting options won’t call a large language model (LLM). Before submitting a checklist, [select an available model in the workbench](#models).
 
