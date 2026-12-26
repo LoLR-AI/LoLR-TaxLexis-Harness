@@ -31,3 +31,13 @@ export function desktopBuildVersionPrefix(productVersion: string): string
  * @returns A validated build version ending in `YYYYMMDDHHmm`.
  */
 export function timestampDesktopBuildVersion(productVersion: string, now?: Date): string
+
+/**
+ * A build version dated to the day (Asia/Shanghai) with a two-digit sequence
+ * that increments on every build of the same day, persisted outside the repo.
+ * @param productVersion - Version the manifests declare.
+ * @param now - Packaging moment; defaults to the current time.
+ * @param stateFile - Sequence state path; defaults to ~/.lolr/desktop-build-day-sequence.json.
+ * @returns A validated build version ending in `YYMMDDNN`.
+ */
+export function dayDesktopBuildVersion(productVersion: string, now?: Date, stateFile?: string): string

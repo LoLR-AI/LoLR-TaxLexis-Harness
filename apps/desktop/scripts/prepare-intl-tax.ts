@@ -27,6 +27,8 @@ import { resolveDesktopTargetBuildPaths } from './desktop-build-paths.mjs'
 export const INTL_TAX_KIT_ENV = 'DSH_INTL_TAX_KIT'
 /** Environment variable naming the build-host Python used to run the kit's packer. */
 export const INTL_TAX_PYTHON_ENV = 'DSH_INTL_TAX_PYTHON'
+/** Environment variable overriding the pinned trusted-key SHA-256 (per-batch resealed kits). */
+export const INTL_TAX_TRUSTED_KEY_ENV = 'DSH_INTL_TAX_TRUSTED_KEY_SHA256'
 
 /**
  * SHA-256 of the trusted Ed25519 public key (DER SPKI) that signs signed-kit
@@ -138,10 +140,16 @@ function pack(python: string, kit: string, args: readonly string[]): void {
  * @param kit - absolute signed delivery kit root.
  * @param destination - brand-new payload directory outside the kit.
  */
-function stageSignedKit(kit: string, destination: string): void {
+function stageSignedKit(kit: string, destination: string, environment: NodeJS.ProcessEnv): void {
   // The checker verifies the manifest signature against the pinned key and
-  // every file hash, then runs the payload's own library check.
-  execFileSync(process.execPath, [join(kit, 'tools', 'check-kit.mjs'), INTL_TAX_TRUSTED_KEY_SHA256], {
+  // every file hash, then runs the payload's own library check. A per-batch
+  // resealed kit (e.g. a Developer ID re-signed macOS build) rotates the key,
+  // so the pin can be overridden through the environment for that build only.
+  const pin = environment[INTL_TAX_TRUSTED_KEY_ENV] ?? INTL_TAX_TRUSTED_KEY_SHA256
+  if (!/^[0-9a-f]{64}$/.test(pin)) {
+    throw new Error(`desktop intl tax: ${INTL_TAX_TRUSTED_KEY_ENV} must be a 64-character lowercase hex SHA-256`)
+  }
+  execFileSync(process.execPath, [join(kit, 'tools', 'check-kit.mjs'), pin], {
     cwd: kit, stdio: 'inherit', timeout: 300_000,
   })
   cpSync(join(kit, 'resources', INTL_TAX_PAYLOAD_DIRECTORY), destination, { recursive: true })
@@ -178,7 +186,7 @@ export function prepareInternationalTax(environment: NodeJS.ProcessEnv = process
   // stages from scratch rather than merging into a previous target's tree.
   rmSync(resources, { recursive: true, force: true })
   if (isSignedInternationalTaxKit(kit)) {
-    stageSignedKit(kit, destination)
+    stageSignedKit(kit, destination, environment)
     return { staged: true, resources }
   }
   if (!existsSync(join(kit, 'tools', 'pack.py'))) {

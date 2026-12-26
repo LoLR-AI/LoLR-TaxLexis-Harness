@@ -24,6 +24,9 @@
  */
 
 import { parse } from 'semver'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { homedir } from 'node:os'
+import { join } from 'node:path'
 
 /** Environment variable that carries the build version through one packaging and upload run. */
 export const DESKTOP_BUILD_VERSION_ENV = 'DSH_DESKTOP_BUILD_VERSION'
@@ -121,5 +124,39 @@ export function timestampDesktopBuildVersion(productVersion, now = new Date()) {
   }).formatToParts(now)
   const field = type => parts.find(part => part.type === type)?.value ?? ''
   const stamp = `${field('year')}${field('month')}${field('day')}${field('hour')}${field('minute')}`
+  return validateDesktopBuildVersion(`${desktopBuildVersionPrefix(productVersion)}${stamp}`, productVersion)
+}
+
+/**
+ * A build version dated to the day with a two-digit sequence that increments
+ * on every build of the same day: `0.3.0-rc.2.26122601`, then `…26122602`,
+ * and `…26122701` the next day. The fixed Asia/Shanghai zone keeps the day
+ * boundary identical across machines. The sequence state lives outside the
+ * repository so remote git syncs cannot reset it; each machine numbers its
+ * own builds.
+ * @param {string} productVersion - Version the manifests declare.
+ * @param {Date} now - Packaging moment; defaults to the current time.
+ * @param {string} stateFile - Sequence state path; defaults to ~/.lolr/desktop-build-day-sequence.json.
+ * @returns {string} A validated build version ending in `YYMMDDNN`.
+ */
+export function dayDesktopBuildVersion(productVersion, now = new Date(), stateFile = join(homedir(), '.lolr', 'desktop-build-day-sequence.json')) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Shanghai',
+    year: '2-digit', month: '2-digit', day: '2-digit',
+  }).formatToParts(now)
+  const field = type => parts.find(part => part.type === type)?.value ?? ''
+  const day = `${field('year')}${field('month')}${field('day')}`
+  let sequence = 0
+  try {
+    const state = JSON.parse(readFileSync(stateFile, 'utf8'))
+    if (state?.day === day && Number.isInteger(state.sequence)) sequence = state.sequence
+  } catch {
+    // Missing or unreadable state starts the day's numbering at 01.
+  }
+  sequence += 1
+  if (sequence > 99) throw new Error(`desktop build version: day ${day} already carries 99 builds; the two-digit sequence is exhausted`)
+  mkdirSync(join(stateFile, '..'), { recursive: true })
+  writeFileSync(stateFile, `${JSON.stringify({ day, sequence })}\n`)
+  const stamp = `${day}${String(sequence).padStart(2, '0')}`
   return validateDesktopBuildVersion(`${desktopBuildVersionPrefix(productVersion)}${stamp}`, productVersion)
 }
