@@ -39,7 +39,9 @@ export interface WindowsCodeSigningOptions {
 }
 
 /**
- * Enumerate PE files by content without following links.
+ * Enumerate PE files by content without following links, skipping the integrity-sealed
+ * international tax payload (resources/lolr-international-tax) whose vendor kernels must
+ * stay byte-identical to their release.json seal.
  * @param root Materialized directory to scan.
  * @returns Sorted PE paths; eight bounded readers reject links or malformed executables and drain open handles before failure.
  */

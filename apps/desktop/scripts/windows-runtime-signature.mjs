@@ -51,19 +51,26 @@ export async function preserveWindowsRuntimeSignature(path, options) {
 
 /**
  * Enumerate Windows code without following links or treating foreign .node files as PE binaries.
+ * The integrity-sealed international tax payload (resources/lolr-international-tax) is excluded:
+ * Authenticode-signing its vendor kernels would break the release.json hash seal, and the engine
+ * would decline to boot. Both the signing pass and the post-build smoke share this enumeration.
  * @param {string} root - Owned, materialized runtime directory.
  * @returns {Promise<string[]>} Sorted real PE files; eight bounded readers reject links or malformed executables and drain open handles before failure.
  */
 export async function windowsRuntimeCode(root) {
   return packagingStep(process.env.DSH_DESKTOP_PACKAGING_RUN_DIR, 'windows:enumerate-code', async () => {
     const candidates = []
+    const sealedPayload = join('resources', 'lolr-international-tax')
     async function collect(directory) {
       const rootStat = await lstat(directory)
       if (!rootStat.isDirectory() || rootStat.isSymbolicLink()) throw new Error('Windows code: expected a real directory')
       for (const entry of await readdir(directory, { withFileTypes: true })) {
         const path = join(directory, entry.name)
         if (entry.isSymbolicLink()) throw new Error(`Windows code: directory links are not signable: ${path}`)
-        if (entry.isDirectory()) await collect(path)
+        if (entry.isDirectory()) {
+          if (relative(root, path) === sealedPayload) continue
+          await collect(path)
+        }
         else if (entry.isFile()) candidates.push(path)
       }
     }
