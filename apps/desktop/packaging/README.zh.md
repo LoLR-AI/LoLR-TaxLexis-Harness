@@ -67,6 +67,8 @@ pnpm --dir apps/desktop run package:win:x64 --build-version 0.1.6-alpha.1.202609
 
 `--build-version auto` 会给出当天的下一个序号：读取目标 bucket 中已发布的对象，未配置 bucket 或列举未能在期限内完成时回退到本目标的本地输出目录。上传前请确认它打印的版本号；run script 会自行透传 `--`，打包入口两种写法都接受。
 
+`--build-version ts` 用打包时刻（Asia/Shanghai）打一个 `YYYYMMDDHHmm` 时间戳段，例如产品版本 `0.3.0-rc.2` 生成 `0.3.0-rc.2.202612261530`（稳定基础版本用 `-test.<时间戳>`）。时钟取代了需要记忆的序号：分钟精度无需记账即可保持时间戳唯一，同一分钟内的两次打包会共用版本号，因此重新打包至少间隔一分钟。12 位时间戳高于同一基础版本下的任何 8 位日期构建，因此同一基础版本要么用时间戳、要么用日期序号，不可混用。时间戳须连写为一段；用点拆分会破坏它与日期构建之间的排序。
+
 production 发布使用产品版本本身，不传 `--build-version`。其上传成功后会把打包所用 commit 打成 `desktop-v<版本>` 标签；来自有改动工作区的构建不打标签，打标签失败也只打印手工命令，不会让已完成的上传变成失败。test 与本地构建有意不留标签，而所有产物的清单都记录 `dshBuildCommit` 与 `dshBuildDirty`，直接分发的构建同样可溯源。
 
 安装包独立于版本和发布环境内置 `DSH_DESKTOP_UPDATE_CHANNEL`（默认 `stable`，也可选择 `develop` 或 `nightly`）作为包内渠道标记；运行时由[桌面设置](../README.zh.md#local-desktop-settings)选择渠道。未保存渠道时，develop 包默认使用 `develop`，其他包默认使用 `stable`，仅 `nightly` 要求解锁资格，发布工作流也独立于该包内标记选择发布目标渠道。操作人员独立于版本后缀选择目标渠道；三个渠道均接受正式版本和预发布版本。稳定产品可生成 `-test.<date>.<sequence>` 构建，但该版本低于稳定基准，不能升级已安装的更高版本。保持自动降级关闭；稳定修复版需要提升产品版本。CI 版本选择与发布见 [CI 发布](../publishing/ci/README.zh.md#package-and-publish)。

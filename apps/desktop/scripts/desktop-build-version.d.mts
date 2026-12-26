@@ -23,3 +23,11 @@ export function resolveDesktopBuildVersion(env: NodeJS.ProcessEnv, productVersio
  * @returns The prefix shared by every build version of that product version.
  */
 export function desktopBuildVersionPrefix(productVersion: string): string
+
+/**
+ * A build version stamped with the packaging moment in Asia/Shanghai.
+ * @param productVersion - Version the manifests declare.
+ * @param now - Packaging moment; defaults to the current time.
+ * @returns A validated build version ending in `YYYYMMDDHHmm`.
+ */
+export function timestampDesktopBuildVersion(productVersion: string, now?: Date): string

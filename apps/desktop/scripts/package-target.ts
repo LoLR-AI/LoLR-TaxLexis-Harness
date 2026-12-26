@@ -21,7 +21,7 @@ import { resolveWindowsPackageSettings } from './windows-package-settings.mjs'
 import { packagingErrorDetails, packagingStep } from './packaging-step.mjs'
 import { notarizeMacOS } from './notarize-macos.mjs'
 import { resolveMacOSNotarizationEnvironment } from './desktop-release-environment.mjs'
-import { DESKTOP_BUILD_VERSION_ENV, resolveDesktopBuildVersion, validateDesktopBuildVersion } from './desktop-build-version.mjs'
+import { DESKTOP_BUILD_VERSION_ENV, resolveDesktopBuildVersion, timestampDesktopBuildVersion, validateDesktopBuildVersion } from './desktop-build-version.mjs'
 import { suggestDesktopBuildVersion } from './desktop-build-version-discovery.ts'
 import { desktopBuildCommitEnvironment, readDesktopBuildCommit, resolveDesktopBuildCommit } from './desktop-build-commit.mjs'
 import { requireDesktopToolchain } from './desktop-toolchain-preflight.ts'
@@ -48,6 +48,9 @@ const DESKTOP_UPLOAD_CREDENTIAL_ENV_NAMES = new Set([
 
 /** `--build-version` value that numbers a build after the ones already taken. */
 const AUTOMATIC_BUILD_VERSION = 'auto'
+
+/** `--build-version` value that stamps a build with the packaging moment instead of a sequence. */
+const TIMESTAMP_BUILD_VERSION = 'ts'
 
 /** Fixed platform and architecture identifiers exposed by package scripts. */
 export type DesktopPackageTargetName = DesktopBuildTarget
@@ -324,7 +327,7 @@ function runPnpm(
  * @param invocation - Validated packaging request.
  * @param productVersion - Version the manifests declare.
  * @param environment - Release settings, which name the bucket automatic numbering reads.
- * @returns The product version, the requested version, or the next free index for today.
+ * @returns The product version, the requested version, the packaging-moment stamp, or the next free index for today.
  */
 async function resolveRequestedBuildVersion(
   invocation: DesktopPackageInvocation,
@@ -333,6 +336,7 @@ async function resolveRequestedBuildVersion(
 ): Promise<string> {
   const requested = invocation.requestedBuildVersion
   if (requested === undefined) return productVersion
+  if (requested === TIMESTAMP_BUILD_VERSION) return timestampDesktopBuildVersion(productVersion)
   if (requested !== AUTOMATIC_BUILD_VERSION) return validateDesktopBuildVersion(requested, productVersion)
   if (invocation.target.name === 'linux-x64') throw new Error('desktop package: Linux local builds require an explicit build version for version overrides')
   const paths = desktopTargetBuildPaths(invocation.target.name, environment)
