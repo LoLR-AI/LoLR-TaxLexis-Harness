@@ -1,75 +1,130 @@
-# LoLR TaxLexis Harness
+# <img src="docs/assets/readme/lolr.png" width="38" alt=""> LoLR TaxLexis Harness
 
-[English](README.md) | 中文
+[English](README.md) · **简体中文**　｜　**Beta v0.8**　｜　[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
 
-[![License: LoLR EULA](https://img.shields.io/badge/License-LoLR_EULA-blue.svg)](LICENSE.md)
-[![Node.js](https://img.shields.io/badge/Node.js-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?logo=node.js&logoColor=white)](package.json)
-[![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh.md)
+**面向跨境家庭、财税专业人士、师生和研究人员的国际税 AI 工作台。**
 
-LoLR TaxLexis Harness 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`，由 [DeepSeek AI](https://deepseek.com) 开发）深度定制、面向国际税法工作的开源智能体工作台。
+在两地工作生活，怎样判断自己的税收居民身份？收到银行发来的共同申报准则（CRS）自我证明表，哪几栏还要核实？LoLR TaxLexis Harness 把这些问题整理成一份可追问、可更正的核对单，列出**判断依据、待核实事项和下一步建议**。
 
-它继承了上游**一切皆插件**的架构，由 [Cordis](https://github.com/cordiverse/cordis) 驱动——其设计参见论文 [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512)——并在此之上新增税法 Agent 预设、完全本地化的模型中心，以及无账号的纯净产品体验。下文每项能力都是插件，无需改动核心代码即可挂载、配置或替换。
+工作台基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建。进入「国际税模式」后，LoLR TaxEngine 负责核对事实、规则和计算。遇到需要理解语境或比较方案的问题，经你允许，可以调用 LoLR TaxLexis 或你选用的其他兼容模型。
 
-## 功能特性
+![国际税模式的两个示范应用，跨境税收居民身份认定和 CRS 辅助申报](docs/assets/readme/tax-examples-zh.png)
 
-### 国际税法 Agent
+> **第一次使用**　可以先用示例资料体验，不用登录 LoLR 账号或填写个人身份信息。示例浏览和选项互动不调用大模型。提交核对单前，请先在工作台选好可用模型，详见[模型与数据](#models)。
 
-`intl-tax` 预设把工作台变为跨境税务分析师：
+<a id="quick-start"></a>
 
-- **领域覆盖**：税收协定（OECD 与 UN 范本、MAP）、常设机构、转让定价与独立交易方法、BEPS 行动计划与支柱二、预提税、双重征税消除、税收居民身份。
-- **内置知识库**：挂载的技能包附带协定救济方法、转让定价方法选择、支柱二计算与安全港的参考笔记。
-- **来源优先的研究顺序**：用户事实 → 协定文本 → 国内法 → OECD/UN 官方释义 → 联网检索时效信息；关键事实缺失时主动询问，不做假设。
-- **引用与不确定性纪律**：回答引用协定条款与国内法条文，区分既定规则、解释与尚未生效的提案，列明结论所依赖的假设，并在需要时提示寻求当地专业复核。
+## 快速开始
 
-### 本地模型中心——完全离线推理
+从[版本发布页](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases)选择与你的操作系统匹配、已集成 TaxEngine 的桌面版。已有客户端可直接试用下方案例。开发者也可以[从源码运行](#run-from-source)。
 
-在自己的机器上跑模型，无需 API key：
+### 用一封银行来函试一次
 
-- **模型市场**：HuggingFace（经镜像）与 ModelScope 实时搜索，支持来源/格式/量化过滤，并带精选默认目录。
-- **断点续传下载**：HTTP Range 续传、暂停/恢复/取消、进度跟踪，来源发布摘要时执行 SHA-256 校验。
-- **一键运行**：把 GGUF 模型加载进内置 llama.cpp 引擎；模型以 OpenAI 兼容提供方出现在模型选择器中，像远端模型一样服务会话。加载参数跨重启持久化。
-- **硬件感知引擎**：实测 CPU/GPU/内存/磁盘（含 Windows WMI 显卡枚举），只推荐本机后端真正支持的 llama.cpp 构建；引擎构建在应用内下载解压。
-- **Agent 可操作**：十三个 `local_model_center_*` 工具让 Agent 代你搜索、下载、加载与配置本地模型。
+假设你收到香港开户银行的来函，要求更新税收居民地和税务编号。你已经发出资料，但还没有收到回函。
 
-### 通用 Agent 能力
+1. **打开示例。** 新建会话，在智能体预设（Agent Presets）中选择「国际税模式」。向导可以先关闭，从输入框旁的「向导」随时重开。
+2. **先看初步梳理。** 点击「CRS 辅助申报」，选择「请确认所有税收居民地及税务编号」。查看表格中需要核实的栏目。只想试用示例，可以停在这里。
+3. **生成核对单。** 确认当前会话[已选好可用模型](#models)后，点击「核对并提交」。把「银行进度」设为「仅显示已发送」，不确定的栏目保留「待核实」。依次点击「核对提交内容」和「确认提交并查看结果」。
+4. **继续追问。** 查看逐栏建议、询问草稿和官方依据，再依次发送下表中的三句话。
 
-上游 harness 的全部能力继续可用：
+| 在同一会话中输入 | 观察结果 |
+| --- | --- |
+| 银行说资料已收，待审 | 进度更新为「资料已收，待审」，居民地和税务编号保持原值 |
+| 收到回函就算完成了吗？ | 区分收件、审核和后续报送，保留原记录 |
+| 银行撤回了收件确认 | 进度更新为「收件确认已撤回」。点「重看最新结果」可以查看更正后的核对单 |
 
-- **工作区编码 Agent**：读写文件、执行 shell 命令（bash/PowerShell），敏感操作受权限策略、沙箱与审批提示约束。
-- **计划模式、目标与待办**：实施前先审阅计划，推进长期目标，跟踪任务清单。
-- **子 Agent 与团队**：把任务委派给子 Agent，在共享任务板上运行 Agent 团队，编排工作流。
-- **技能与 MCP**：挂载技能包，连接支持凭据模板的 MCP 服务器。
-- **浏览器与计算机操作**：在明确审批下让 Agent 操作网页与桌面应用。
-- **联网搜索、LSP、终端与会话管理**：搜索网页、使用代码智能、运行交互式终端，对长会话做分叉与压缩管理。
-- **DeepSeek 对话导入**：把 chat.deepseek.com 的历史对话导入工作台继续聊。
+**「提交」只把核对单送入当前会话。** 系统不会替你向银行发信、向税务机关申报或签发税收居民身份证明。换一个人或另一件事时，请新建会话。
 
-### Office 文档工作流
+### 还可以从这些问题开始
 
-产出真实交付物：可编辑 PPTX 生成（模板库与预览），以及带应用内预览的 Word/Excel 文档工作流。
+| 适用人群 | 可以这样问 | 可以得到什么 |
+| --- | --- | --- |
+| 跨境工作者、投资者和家庭 | 我从深圳外派到新加坡，家人还在深圳。除了天数，还要核实什么？ | 梳理居住、受雇、家庭与住所信息，列出待补证据 |
+| 企业财务、出海业务团队 | 合同里既有境外技术服务，又有软件许可。付款前先核对哪些条款？ | 分开检查交易内容、权利范围、履约地点和付款安排 |
+| 税务师、会计师和财富顾问 | 请把这笔付款整理成复核底稿，分列已知事实、依据和可能改变判断的条件。 | 复核关键假设，准备面向客户的说明或内部交接材料 |
+| 考生和教师 | CPA 来一道协定模拟题，先让我作答，再讲错因。 | 专项练习、模拟考试和错题复盘 |
+| 研究人员和政策分析团队 | 比较两份协定的常设机构条款，分开列出原文差异和有待验证的解释。 | 建立比较框架，整理出处、适用期间与争议点 |
 
-### 一个产品，四种形态
+<a id="taxengine"></a>
 
-- **Web UI**——浏览器中的完整工作台，可本地服务或置于反向代理之后。
-- **桌面端**——面向 macOS（Intel/Apple Silicon）与 Windows 的 Electron 外壳，支持签名打包、自动更新与原生窗口集成。
-- **CLI**——`dsh` 命令行，面向终端优先的使用与 profile 编排。
-- **Python SDK**——通过 JSON-RPC 以类型化 API 编程驱动会话。
+## LoLR 领域能力引擎模型
 
-### 插件生态与纯净体验
+**LoLR TaxEngine** 是罗格科技（北京）有限公司自主研发的领域能力引擎在国际税领域的实现。它把专家的核查方法、可追溯的资料和可执行的规则组织在一起。对于条件明确的任务，引擎可以独立完成判断和复算。对于需要理解语境的任务，它为所选大模型补充场景知识、核查步骤和事实背景。
 
-- **插件市场与预设**：浏览安装插件、整体导出/导入预设档案，经分层 Cordis patch 装配组合包。
-- **首次启动引导**：四页欢迎导览加四步聚光引导，带新用户直达本地模型中心。
-- **LoLR TaxLexis Harness 品牌、无账号体系**：定制品牌界面替换官方界面；登录、账号通知与赞/踩反馈由配套 patch 行移除——产品完全本地运行，无需任何账号。
+例如，问「如果两地都有住处呢？」时，引擎会解释这个假设的影响，原记录保持不变。改为「两地都有住处」后，引擎才会在支持的核对单里更新这一项事实。
 
-## 运行
+### 三个组件如何协同
+
+| 组件 | 分工 | 交付方式 |
+| --- | --- | --- |
+| **LoLR TaxLexis Harness** | 提供会话、工作区、表单、结果卡片、模型选择与本地推理管理 | 本仓库提供客户端源码，使用范围见[软件许可](#license) |
+| **LoLR TaxEngine** | 识别任务、组织事实，调用场景技能与知识库，执行规则判断和计算，核对交付结果 | 闭源部署包。专有的核心引擎模型 |
+| **LoLR TaxLexis** | 国际税领域大语言模型，负责复杂语义理解、方案分析和自然语言解释 | 模型权重单独获取、单独授权，也可以选用其他兼容模型 |
+
+### 从问题到结果
+
+引擎把**处理方法**放在场景技能（Skills）中，把**政策及出处**放在知识库中，把**能够明确执行的条件和公式**交给本地程序。更新政策资料、调整核对流程和更换大模型可以分别进行。
+
+这套分工也让专业团队可以先把一个高频场景整理成核查步骤、证据清单和计算规则，再用相似案例检查结果，减少对基座模型重新训练的依赖。
+
+| 环节 | 引擎关注什么 | 你能看到什么 |
+| --- | --- | --- |
+| **理 · 理解需求** | 谁的事项、哪个期间、涉及哪些地区，要结论还是要底稿 | 已知事实和需要补充的问题 |
+| **分 · 分析方案** | 哪些问题应分开判断，什么条件会改变结论 | 判断路径、备选方案和关键假设 |
+| **引 · 核对依据** | 资料是否适用、是否到复核期，原文从哪里查 | 支持范围内的官方出处、适用条件和待核实项 |
+| **算 · 执行规则** | 金额、单位与币种能否对应，输入是否齐备 | 可复算的数字、计算口径或缺项提示 |
+| **解 · 解释结果** | 面向个人、专业复核、教学还是研究 | 简明答复、核对清单、复核底稿或分步讲解 |
+
+### 两种工作模式
+
+- **快速决策计算模式**　条件清楚且规则已覆盖时，TaxEngine 可以用本机 CPU 完成核对，本轮不请求大语言模型。例如「买入 247 美元，卖出 316 美元，无手续费。只核对价差。」可按 `316 − 247 = 69 美元` 复算。这个结果只表示交易价差。
+- **混合推理模式**　遇到复杂语义、跨地区比较或多种解释时，经你允许，所选模型参与分析和表达，TaxEngine 提供场景方法、事实依据和可执行的核对步骤。资料不足时，可能先追问或暂缓判断。
+
+选择模型表示它可供协同。**本轮有没有用到它，请看回答中的工作状态**，也可以输入 `上轮处理方式`。TaxEngine 通过「国际税模式」启用，无需在大模型列表中查找它。
+
+### Beta 能力范围与表现
+
+| 能力 | 当前重点覆盖 | 使用边界 |
+| --- | --- | --- |
+| 税收居民身份核对 | 中国内地与新加坡普通外籍受雇情形，居住与受雇天数、住所、家庭联系、协定判断前提 | 专用表单不覆盖所有国家和人员类型 |
+| CRS 辅助申报 | 香港银行个人账户自证，居民地、税务编号、地址变化和回函 | 提供逐栏核对与沟通草稿，银行实际处理状态以银行回函为准 |
+| 交易与跨境付汇 | 单笔证券买卖价差、汇率口径、服务费与软件许可的合同核查 | 确定性复算限于已支持的输入。计税、扣缴与付款审批需要另核适用条件 |
+| 国际税专业咨询 | 协定待遇、常设机构、预提税、境外所得与抵免、转让定价、BEPS 与支柱二等 | 可辅助梳理问题、比较依据。不同法域、年度和税种的规则覆盖程度不同 |
+| 教学与研究 | 中国 CPA、CTA、美国 EA、ACCA ATX-UK、香港 CTA 的相关模拟练习，以及政策比较 | 练习用于教学。考纲、考试安排与政策版本请查阅发布机构原文 |
+
+**合成案例 · 更正一项事实**　在税收居民核对记录中，输入「内地居住改为 160 天」会更新原来的 155 天，新加坡受雇天数保持 210 天。若随后误填 430 天，引擎会提示更正无效，并保留 160 天。
+
+Beta v0.8 的两组[本机核对示例](docs/taxengine.zh.md#examples)记录了 16 轮操作，涵盖假设、事实更正、异常输入和结果重看。示例使用虚构资料，未调用外部大模型。
+
+<a id="models"></a>
+
+## 模型与数据
+
+### 选择运行方式
+
+| 我想做什么 | 操作 |
+| --- | --- |
+| 先看示例 | 在「国际税模式」中打开任一示范应用，选择示例条件，查看初步梳理。此阶段无需下载模型 |
+| 在本机运行大模型 | 打开「设置 → 本地推理服务」，在「硬件与引擎」选择适配的 llama.cpp 构建，从「模型市场」下载或导入兼容的 GGUF 文件，在「我的模型」中加载，再回到会话选择模型 |
+| 使用已有模型服务 | 在「设置 → 模型」中添加服务商和模型，按需配置 API 密钥或兼容端点。回到会话选择对应模型 |
+| 为国际税模式设置默认模型 | 打开「向导 → 协同模型」，选中模型并确认是否「允许与所选模型协同」。选「保存默认模型」供后续使用，选「保存并应用」同时应用到当前会话 |
+
+本地模型中心支持从 Hugging Face 和 ModelScope 查找模型、暂停和继续下载。模型和推理框架就绪后，可在本机推理，无需远程模型的 API 密钥。若发行版未提供 LoLR TaxLexis 下载入口，可以导入已有的兼容文件，或选用已配置的模型。
+
+**未配置模型时能做到哪一步？** 示例互动可以直接使用。正式核对单及后续追问通过工作台会话发送，当前版本需要会话有可用的模型选择。即使关闭协同，支持的结构化核对仍可由引擎在本机执行。超出本机处理范围的问题会提示补充条件或配置协同。
+
+### 控制资料去向
+
+- 在国际税会话输入 `仅本机` 可限制本会话的模型协同。输入 `恢复自动` 可恢复按需判断，仍受向导中的授权约束。
+- 远程协同可能把本次问题、必要上下文、规则摘要或经你确认的脱敏资料发送至所选服务商。使用「带上这版摘要追问」时，先核对草稿再发送。切换模型后请重新确认协同设置。
+- 使用工作台无需注册 LoLR 账号。模型下载、访问政策原文、远程推理和外部工具可能联网，第三方服务可能要求账号或密钥。请勿在会话或公开 Issue 中粘贴证件号、税号、银行账号、密钥或完整客户文件。
 
 <a id="run"></a>
-
-### 从源码运行
-
 <a id="run-from-source"></a>
 
-安装 `Node.js`（`^24.22.3 || >=26.13.1`）与 `pnpm`，然后：
+## 从源码运行
+
+准备 Git、Node.js（`^24.22.3 || >=26.13.1`）和 pnpm（`11.28.5`）。版本要求以 [package.json](package.json) 为准。
 
 ```sh
 git clone https://github.com/LoLR-AI/LoLR-TaxLexis-Harness.git
@@ -79,77 +134,62 @@ pnpm run build
 pnpm dsh web
 ```
 
-Web UI 默认在 `http://127.0.0.1:3080` 启动并用浏览器打开；传入 `--no-open` 可保持无头运行。详见 [Web UI 指南](docs/user/guide/index.zh.md)。
+浏览器默认打开 [http://127.0.0.1:3080](http://127.0.0.1:3080)。如需手动打开页面，使用 `pnpm dsh web --no-open`。更多配置见 [Web UI 指南](docs/user/guide/index.zh.md)。
 
-日常开发：
+以上命令启动工作台。完整的国际税核对、专有技能和示范应用需要配套的 TaxEngine 部署包。模型权重另行获取。只修改客户端或开发通用插件时，可以从工作台源码开始。
 
-```sh
-pnpm dsh web             # Web UI from built artifacts
-pnpm run dev:web         # Web UI with hot reload
-pnpm run dev:desktop     # Desktop app in development mode
-pnpm run start:desktop   # Desktop app from built artifacts
-```
+<details>
+<summary>开发、桌面打包和环境变量</summary>
 
-状态默认落在 `~/.tax`（会话、profile、插件与本地模型）；设置 `DSH_HOME` 环境变量可指定其他位置。
-
-### 桌面端打包
-
-未签名安装包在本机用平台工具链构建（macOS 构建需要 Xcode 命令行工具；Windows 构建需要 Windows x64 机器）：
+在仓库根目录按需执行以下命令。
 
 ```sh
-pnpm run package:desktop:mac:arm64:unsigned   # macOS Apple Silicon DMG
-pnpm run package:desktop:mac:x64:unsigned     # macOS Intel DMG
-pnpm run package:desktop:win:x64:unsigned     # Windows x64 installer
+pnpm run dev:web         # Web 开发，支持热更新
+pnpm run dev:desktop     # 桌面开发
+pnpm run start:desktop   # 运行已构建的桌面端
 ```
 
-签名与公证构建使用去掉 `:unsigned` 后缀的同名脚本，并需要你自备签名证书；参见[桌面端打包配置](apps/desktop/packaging/README.zh.md#configuration-and-local-builds)。
+本机开发可按目标平台选择对应的未签名构建命令。macOS 需要 Xcode 命令行工具，Windows 构建需要 Windows x64 环境。
 
-### 配置模型
+```sh
+pnpm run package:desktop:mac:arm64:unsigned
+pnpm run package:desktop:mac:x64:unsigned
+pnpm run package:desktop:win:x64:unsigned
+```
 
-打开**设置 → 模型**，填入 DeepSeek API key（或任意 OpenAI 兼容端点）；或打开**设置 → 本地推理服务**下载并加载本地 GGUF 模型——然后在模型选择器中选中它。模型变更在下一次请求生效，无需重启。
+签名与公证构建请参阅[桌面端打包配置](apps/desktop/packaging/README.zh.md#configuration-and-local-builds)。引擎原生组件的适配范围与桌面安装包的发布范围分别管理。
 
-### 环境变量
+工作台状态目录默认为 `~/.tax`。如需切换目录，请在启动前通过系统或终端设置 `DSH_HOME`。本地模型的下载位置请在模型中心核对。启动器可从启动目录和工作台状态目录读取 `.env`，格式见 [.env.example](.env.example)。可选变量 `MODELSCOPE_TOKEN` 用于 ModelScope 认证访问。请勿把含凭据的 `.env` 提交到仓库。
 
-启动器在启动时从启动目录与 `DSH_HOME` 读取可选的 `.env` 文件；可把 [`.env.example`](.env.example) 复制为 `.env` 作为起点。
+</details>
 
-- `DSH_HOME`——会话、profile、插件与本地模型的状态目录（默认 `~/.tax`）。请在 shell 中导出：控制进程引导或网络路由的变量不接受从 `.env` 文件设置。
-- `MODELSCOPE_TOKEN`——可选的 ModelScope API token，用于本地模型中心市场的认证访问；不设置 token 也可搜索。
+## 架构与开发文档
 
-## 仓库结构
+本项目是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的派生项目，沿用 [Cordis](https://github.com/cordiverse/cordis) 插件架构。工作台提供 Web、桌面端、`dsh` 命令行和 [Python SDK](python/sdk/README.zh.md)。国际税模式通过预设接入引擎，图形化向导与示范卡片依赖客户端界面。Beta 期间配置和插件接口可能发生不兼容变更，升级前请备份本地配置与会话。
 
-| 路径 | 内容 |
-|---|---|
-| `apps/` | CLI、Desktop（Electron）、Desktop Host、Web 前端、插件市场生成器、发布器 |
-| `packages/` | 按领域分组的能力插件：`client/`（UI）、`core/`、`llm/`、`skill/`、`mcp/`、`sandbox/`、`document/` 等 |
-| `packages/tax/` | 改版专属插件：`local-model-center`、`ui-app-guide`、`ui-simple-app` |
-| `packages/bundle/` | 装配产品的分层 Cordis patch 组合包（`base`、`web-app`、`headless`、`sdk-*`） |
-| `python/` | Python SDK 及其运行时绑定 |
-| `docs/` | 用户指南、架构、子系统参考、插件开发 cookbook |
-| `scripts/` | 构建编排、catalog、质量门禁与发布工具 |
+| 想了解什么 | 从这里开始 |
+| --- | --- |
+| Web、桌面应用及 CLI | `apps/` · [开发指南](docs/development.zh.md) |
+| 国际税模式与本地模型中心 | [TaxEngine 工作说明](docs/taxengine.zh.md) · [工作台扩展](packages/tax/README.zh.md) |
+| 通用插件、技能与 MCP | `packages/` · [插件开发指南](docs/user/develop/basic/index.zh.md) |
+| 应用如何装配 | `packages/bundle/` · [系统架构](docs/architecture.zh.md) |
+| 构建与发布 | `scripts/` · [桌面端打包](apps/desktop/packaging/README.zh.md) |
 
-## 与上游的关系
+通用工作台支持工作区文件与终端、计划与待办、子智能体协作、网页检索、浏览器操作和 Office 文档工作流。可用工具取决于预设、插件和权限。国际税模式限制通用工具调用，普通会话中的联网搜索等能力不会自动带入。运行前请阅读[安全说明](SAFETY.zh.md)。
 
-本仓库是 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) 的 fork。改版新增集中在 [`packages/tax/`](packages/tax/README.zh.md)，使上游同步保持最小冲突面；组合包 patch 行在不改动上游文件的前提下禁用或替换官方界面（品牌、账号、反馈）。通用改进打算回馈上游。
+<a id="contributing"></a>
 
-## 文档
+## 参与贡献
 
-- [Web UI 指南](docs/user/guide/index.zh.md)——模型、工作区、计算机操作、对话导入、公网部署
-- [架构](docs/architecture.zh.md)与[开发指南](docs/development.zh.md)
-- [插件开发 cookbook](docs/user/develop/basic/index.zh.md)
-- [Python SDK](python/sdk/README.zh.md)
-- [安全说明](SAFETY.zh.md)——运行前请阅读
+欢迎通过 [Issues](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues) 提交可复现的问题或建议。请提供客户端版本、运行平台、使用的预设、模型所在位置（本机或远程）、脱敏后的最小示例、预期结果和实际结果。反馈规则问题时，请附适用地区、年度和官方原文链接。
 
-本项目继承上游的 _开发者预览_ 状态：快速迭代中，**未来将出现破坏兼容性的变更**。
+- 开发与文档贡献请阅读[贡献指南](CONTRIBUTING.zh.md)和[社区准则](CODE_OF_CONDUCT.zh.md)。使用编程智能体参与开发时请参考 [AGENTS.md](AGENTS.md)。
+- 安全漏洞请按[安全报告流程](SECURITY.zh.md)私下提交，避免在公开 Issue 中披露敏感细节。
 
-## 社区与贡献
+<details>
+<summary>上游项目与学术引用</summary>
 
-- 在 [GitHub 仓库](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues)提交 issue 与建议。
-- 上游基础项目的社区：[DeepSeek Harness Discord](https://discord.gg/4MrtZUhpxg) 或 [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions)。
-- 贡献流程见 [CONTRIBUTING.md](CONTRIBUTING.zh.md)，漏洞报告见 [SECURITY.md](SECURITY.zh.md)，社区准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.zh.md)；面向 agent 请遵循 [AGENTS.md](AGENTS.md)。
-
-## 引用
-
-若基于上游 harness 构建，请引用：
+本项目基于 [DeepSeek AI](https://deepseek.com) 开发的 DeepSeek Harness。相关架构思想见 [A Programming Paradigm for Spatiotemporal Composability](https://arxiv.org/abs/2608.25512)。如研究使用了上游框架，可引用以下条目。
 
 ```bibtex
 @misc{deepseek-harness2026,
@@ -161,14 +201,15 @@ pnpm run package:desktop:win:x64:unsigned     # Windows x64 installer
 }
 ```
 
-## 许可证
+</details>
 
-[LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md)
+<a id="license"></a>
 
-本项目整体依据 [LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md) 发布，[LICENSE](LICENSE.md) 为许可概览。个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用；商业使用须事先签署书面商用授权协议，见 [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)。
+## 许可与使用边界
 
-本项目 fork 自 [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)（Copyright (c) 2026 DeepSeek，MIT）。源自 DeepSeek Harness 的部分继续依 MIT 许可提供，原版权声明与许可声明全文保留在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 中。
+- **客户端**　适用 [LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md)，概览见 [LICENSE.md](LICENSE.md)。个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用。商业使用须事先签署[书面商用授权协议](COMMERCIAL_LICENSE.md)。
+- **领域引擎**　LoLR TaxEngine 以闭源部署包提供，使用与分发请遵守随包许可。客户端源码不包含引擎核心源码、专有 Skills 和知识库原件。
+- **模型权重**　LoLR TaxLexis 单独适用《罗拉模型许可协议》（[中文](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)）。基座模型 Qwen4-35B-A3B 的许可与来源见 [Apache License 2.0](LICENSE-APACHE-2.0.txt) 和 [NOTICE](NOTICE)。
+- **上游与第三方**　源自 DeepSeek Harness 的部分保留 MIT 许可。原版权与许可声明及第三方依赖说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-LoLR TaxLexis 模型权重单独依《罗拉模型许可协议》（[中文](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)）授权；基座模型 Qwen4-35B-A3B 依 [Apache License 2.0](LICENSE-APACHE-2.0.txt) 许可，来源声明见 [NOTICE](NOTICE)。生成内容为 AI 输出，仅供参考，见 [DISCLAIMER.md](DISCLAIMER.md)。
-
-第三方依赖及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+输出仅供学习、研究和专业复核参考。实际申报、付款或其他重要决定前，请核对适用期间的官方原文和个案事实，必要时请合资格专业人士复核。详见[免责声明](DISCLAIMER.md)。

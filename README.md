@@ -1,75 +1,130 @@
-# LoLR TaxLexis Harness
+# <img src="docs/assets/readme/lolr.png" width="38" alt=""> LoLR TaxLexis Harness
 
-English | [中文](README.zh.md)
+**English** · [简体中文](README.zh.md)　|　**Beta v0.8**　|　[Quick start](#quick-start) · [TaxEngine](#taxengine) · [Run from source](#run-from-source) · [Contributing](#contributing) · [License](#license)
 
-[![License: LoLR EULA](https://img.shields.io/badge/License-LoLR_EULA-blue.svg)](LICENSE.md)
-[![Node.js](https://img.shields.io/badge/Node.js-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?logo=node.js&logoColor=white)](package.json)
-[![pnpm](https://img.shields.io/badge/pnpm-11.28.5-F69220?logo=pnpm&logoColor=white)](package.json)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+**An international tax AI workbench for cross-border families, tax and finance professionals, students, educators, and researchers.**
 
-LoLR TaxLexis Harness is an open-source agent workbench customized for international tax law work, built on top of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) by [DeepSeek AI](https://deepseek.com).
+If you live and work in two places, how do you determine where you’re a tax resident? When your bank sends you a Common Reporting Standard (CRS) self-certification form, which fields do you still need to verify? LoLR TaxLexis Harness turns questions like these into a checklist that explains **what each assessment is based on, what you still need to verify, and what to do next**. You can correct the facts and ask follow-up questions as you go.
 
-It inherits the upstream **everything-is-a-plugin** architecture powered by [Cordis](https://github.com/cordiverse/cordis) — whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512) — and adds a tax-law agent preset, a fully local model center, and a clean, account-free product experience. Every capability below is a plugin that can be mounted, configured, or replaced without touching core code.
+The workbench is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). In **International Tax Mode**, LoLR TaxEngine checks the facts, applicable rules, and calculations. With your permission, it can call on LoLR TaxLexis or another compatible model of your choice to interpret context or compare options.
 
-## Features
+![Two demos in International Tax Mode showing a cross-border tax residency check and the CRS Filing Assistant](docs/assets/readme/tax-examples-zh.png)
 
-### International tax law agent
+> **First time here?** Try the sample data without signing in to a LoLR account or entering personal identification details. Browsing the examples and selecting options won’t call a large language model (LLM). Before submitting a checklist, [select an available model in the workbench](#models).
 
-The `intl-tax` preset turns the workbench into a cross-border tax analyst:
+<a id="quick-start"></a>
 
-- **Domain coverage**: tax treaties (OECD and UN Models, MAP), permanent establishment, transfer pricing and arm's-length methods, BEPS actions and Pillar Two, withholding tax, double-taxation relief, and tax residency.
-- **Knowledge base built in**: a mounted skill ships reference notes on treaty relief methods, transfer-pricing method selection, and Pillar Two computation with safe harbors.
-- **Source-first research order**: user facts → treaty text → domestic law → official OECD/UN commentary → web search for currency; missing material facts are asked, not assumed.
-- **Citation and uncertainty discipline**: answers cite treaty articles and domestic provisions, distinguish established rules from interpretation and pending proposals, list assumptions, and flag when local professional review is required.
+## Quick start
 
-### Local model center — fully offline inference
+On the [Releases page](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases), choose a desktop build for your operating system that includes TaxEngine. If you already have the client installed, try the example below. Developers can also [run the workbench from source](#run-from-source).
 
-Run models on your own machine, no API key required:
+### Try it with a letter from your bank
 
-- **Model market**: live search across HuggingFace (via mirror) and ModelScope, with source/format/quantization filters and a curated default catalog.
-- **Resumable downloads**: HTTP Range continuation, pause/resume/cancel, progress tracking, and SHA-256 verification when the source publishes a digest.
-- **One-click run**: load a GGUF model into the built-in llama.cpp engine; it appears in the model picker as an OpenAI-compatible provider and serves conversations like any remote model. Load parameters persist across restarts.
-- **Hardware-aware engines**: real CPU/GPU/memory/disk detection (including Windows WMI GPU enumeration) recommends only the llama.cpp build whose backend your machine actually supports; engine builds download and unpack in-app.
-- **Agent-operable**: thirteen `local_model_center_*` tools let the agent search, download, load, and configure local models on your behalf.
+Suppose you receive a letter from your bank in Hong Kong asking you to update your jurisdictions of tax residence and tax identification numbers (TINs). You’ve sent the information and are waiting for a reply.
 
-### General agent capabilities
+1. **Open the demo.** Start a new conversation and select **International Tax Mode** under **Agent Presets**. You can close the wizard for now and reopen it at any time by clicking **Wizard** next to the message box.
+2. **Review the preliminary findings.** Click **CRS Filing Assistant** and select **Please confirm all jurisdictions of tax residence and TINs**. The table shows which fields need verification. If you just want to explore the demo, you can stop here.
+3. **Generate a checklist.** Make sure you’ve [selected an available model](#models) for this conversation, then click **Review and submit**. Set **Bank status** to **Sent only** and leave any fields you’re unsure about as **To be verified**. Click **Review submission**, then **Confirm submission and view results**.
+4. **Ask follow-up questions.** Review the guidance for each field, the draft inquiry to the bank, and the official sources. Then send the three messages below in order.
 
-Everything the upstream harness offers remains available:
+| Send in the same conversation | What to expect |
+| --- | --- |
+| The bank says it received the documents and they’re awaiting review. | The status changes to “Documents received, pending review.” Your jurisdictions of tax residence and TINs stay the same. |
+| Does getting a reply mean the process is complete? | The response explains the difference between receipt, review, and subsequent reporting. The record stays unchanged. |
+| The bank withdrew its acknowledgment of receipt. | The status changes to “Acknowledgment of receipt withdrawn.” Click **View latest results again** to see the corrected checklist. |
 
-- **Workspace coding agent**: read/edit files, run shell commands (bash/PowerShell), with permission policies and sandboxing and approval prompts for sensitive operations.
-- **Plan mode, goals, and todos**: review a plan before implementation, pursue long-running goals, and track task checklists.
-- **Subagents and teams**: delegate work to child agents, run agent teams on a shared task board, and orchestrate workflows.
-- **Skills and MCP**: mount skill packages and connect MCP servers with credential-template support.
-- **Browser use and computer use**: let the agent operate web pages and desktop applications under explicit approval.
-- **Web search, LSP, terminal, and session management**: search the web, navigate code intelligence, run interactive terminals, and fork/compaction-manage long sessions.
-- **DeepSeek chat import**: bring your chat.deepseek.com history into the workbench and continue those conversations.
+**Submitting a checklist sends it only to the current conversation.** The workbench won’t send a letter to your bank, submit a filing to a tax authority, or issue a certificate of tax residence on your behalf. Start a new conversation for a different person or matter.
 
-### Office document workflows
+### Other questions to try
 
-Create and edit real deliverables: editable PPTX generation with template libraries and preview, plus Word/Excel document workflows with in-app preview.
+| Who it’s for | Sample question | What you get |
+| --- | --- | --- |
+| Cross-border workers, investors, and families | I’m on assignment in Singapore from Shenzhen, where my family still lives. Besides counting days, what should I check? | A summary of where you live and work, your family ties, and the homes available to you, plus a list of evidence to gather. |
+| Corporate finance teams and teams expanding abroad | Our contract covers both technical services provided abroad and a software license. Which clauses should we check before paying? | Separate checks on the nature of the transaction, the scope of the rights granted, where the services are performed, and the payment arrangements. |
+| Tax advisers, accountants, and wealth advisers | Prepare a workpaper for reviewing this payment. Use separate sections for known facts, supporting authorities, and conditions that could change the assessment. | A review of key assumptions and material for a client explanation or an internal handoff. |
+| Exam candidates and educators | Give me a CPA practice question on tax treaties. Let me answer first, then explain any mistakes. | Targeted practice, mock exams, and a review of incorrect answers. |
+| Researchers and policy analysts | Compare the permanent establishment articles in two treaties. Separate differences in wording from interpretations that still need verification. | A comparison framework covering sources, applicable periods, and points of contention. |
 
-### One product, four form factors
+<a id="taxengine"></a>
 
-- **Web UI** — the full workbench in the browser, locally served or behind a reverse proxy.
-- **Desktop app** — an Electron shell for macOS (Intel/Apple Silicon) and Windows, with signed packaging, auto-update, and native window integration.
-- **CLI** — `dsh` for terminal-first usage and profile orchestration.
-- **Python SDK** — drive sessions programmatically over JSON-RPC with a typed API.
+## LoLR’s domain-specific engine architecture
 
-### Plugin ecosystem and clean experience
+Luoge Technology (Beijing) Co., Ltd. (罗格科技（北京）有限公司) developed LoLR’s domain-specific engine in-house. **LoLR TaxEngine** is its implementation for international tax. It brings together expert review methods, traceable source material, and rules that software can execute. When the conditions are clear, TaxEngine can assess a case and independently verify the calculations. When a task calls for contextual understanding, it gives the selected LLM the relevant domain knowledge, review steps, and facts of the case.
 
-- **Plugin market and presets**: browse and install plugins, export/import whole preset archives, and compose bundles through layered Cordis patches.
-- **First-launch guide**: a four-page welcome tour followed by a four-step spotlight guide walks new users straight to the local model center.
-- **LoLR TaxLexis Harness branding, no account system**: custom brand surfaces replace the official ones; login, account notifications, and like/dislike feedback are removed by companion patch rows — the product runs fully locally without any account.
+Suppose you ask, “What if I have a home in both places?” TaxEngine explains how that would affect the assessment and leaves the record unchanged. Only when you state “I have a home in both places” does it update that fact in a supported checklist.
 
-## Run
+### How the three components work together
+
+| Component | Role | Availability |
+| --- | --- | --- |
+| **LoLR TaxLexis Harness** | Provides conversations, workspaces, forms, result cards, model selection, and local inference management. | This repository contains the client source code. See the [software license](#license) for permitted uses. |
+| **LoLR TaxEngine** | Identifies the task, organizes the facts, draws on task-specific skills and knowledge bases, applies rules, performs calculations, and checks the results. | The core engine model is proprietary and distributed in a closed-source deployment package. |
+| **LoLR TaxLexis** | An international tax LLM that interprets complex language, analyzes options, and explains results in plain language. | Model weights are obtained and licensed separately. You can also use another compatible model. |
+
+### From question to result
+
+TaxEngine stores **review procedures** in task-specific skills, keeps **policy documents and their sources** in a knowledge base, and uses local code to evaluate **explicit conditions and formulas**. You can update policy materials, revise review procedures, and switch LLMs independently.
+
+This lets professional teams document the review steps, evidence requirements, and calculation rules for a common task, then check the results against similar cases. It reduces the need to retrain the base model.
+
+| Stage | What TaxEngine checks | What you see |
+| --- | --- | --- |
+| **Understand the request** | Whose case is this? Which period and jurisdictions are involved? Do you need a conclusion or a workpaper? | Known facts and follow-up questions. |
+| **Analyze the options** | Which issues need separate assessments? What conditions could change the outcome? | The steps behind the assessment, alternatives, and key assumptions. |
+| **Verify the sources** | Does the material apply? Is it due for review? Where can you find the original text? | Official sources within the engine’s coverage, conditions for applying them, and items to verify. |
+| **Apply the rules** | Do amounts, units, and currencies match up? Are all required inputs available? | Figures you can recalculate, the basis for the calculation, or a notice about missing inputs. |
+| **Explain the result** | Is the answer for personal use, professional review, teaching, or research? | A concise answer, a checklist, a review workpaper, or a step-by-step explanation. |
+
+### Two operating modes
+
+- **Fast assessment and calculation.** When the facts are clear and the rules are supported, TaxEngine can run the checks on your CPU without calling an LLM for that turn. For example, try “I bought for USD 247 and sold for USD 316, with no fees. Just check the price difference.” You can verify the calculation yourself (`USD 316 − USD 247 = USD 69`). The result represents only the difference between the purchase and sale prices.
+- **Hybrid reasoning.** With your permission, the selected model helps analyze and explain questions involving complex language, comparisons across jurisdictions, or multiple interpretations. TaxEngine supplies the review method, supporting facts, and checks it can run. If information is missing, it may ask follow-up questions or defer the assessment.
+
+Selecting a model makes it available to assist. **Check the status in each response to see whether the model was used for that turn.** You can also type `上轮处理方式` (“How was the previous turn handled?”). Selecting **International Tax Mode** activates TaxEngine, so you don’t need to look for it in the LLM list.
+
+### Beta coverage and performance
+
+| Capability | Current focus | Limitations |
+| --- | --- | --- |
+| Tax residency checks | Common employment scenarios for foreign nationals in mainland China and Singapore, including days of residence and employment, domicile, family ties, and prerequisites for applying a tax treaty. | The dedicated forms cover only certain countries and taxpayer profiles. |
+| CRS Filing Assistant | Self-certification for individual accounts at Hong Kong banks, including jurisdictions of tax residence, TINs, address changes, and bank replies. | The assistant checks each field and drafts correspondence. Refer to the bank’s own reply for the actual processing status. |
+| Transactions and cross-border payments | The difference between the purchase and sale prices of a security, the choice of exchange rate, and contract terms for service fees and software licenses. | Rule-based recalculation requires supported inputs. Tax calculations, withholding, and payment approvals each require a separate check of the applicable conditions. |
+| International tax advice | Treaty benefits, permanent establishments, withholding tax, foreign income and tax credits, transfer pricing, BEPS, Pillar Two, and related issues. | The engine can help organize questions and compare supporting authorities. Coverage varies by jurisdiction, year, and tax type. |
+| Teaching and research | Practice questions for China’s CPA and CTA exams, the US EA exam, ACCA ATX-UK, and Hong Kong’s CTA exam, as well as policy comparisons. | Exercises are for teaching and practice. Consult the issuing bodies for official syllabi, exam schedules, and policy versions. |
+
+**Correcting a fact in a simulated case.** In a tax residency record, entering “Change my days of residence in mainland China to 160” updates the previous value of 155. The number of days employed in Singapore remains 210. If you then enter 430 days by mistake, TaxEngine flags the correction as invalid and keeps the value at 160.
+
+Two [examples of local checks in Beta v0.8](docs/taxengine.zh.md#examples) document 16 turns. They show how to ask hypothetical questions, correct facts, handle invalid inputs, and revisit results. Both examples used fictional data and ran without calling an external LLM.
+
+<a id="models"></a>
+
+## Models and data
+
+### Choose how to run the workbench
+
+| Goal | Steps |
+| --- | --- |
+| Explore the examples | Open either demo in **International Tax Mode**, select sample conditions, and review the preliminary findings. You can do this without downloading a model. |
+| Run an LLM locally | Go to **Settings → Local Inference Service**. Under **Hardware and Engine**, select a compatible llama.cpp build. Download or import a compatible GGUF file in **Model Marketplace**, load it in **My Models**, then return to the conversation and select it. |
+| Use an existing model service | Add the provider and model under **Settings → Models**. Configure an API key or compatible endpoint as needed, then return to the conversation and select the model. |
+| Set a default model for International Tax Mode | Open **Wizard → Model Assistance**, select a model, and choose whether to enable **Allow assistance from the selected model**. Select **Save default model** for future use or **Save and apply** to use it in the current conversation as well. |
+
+The local model hub lets you search Hugging Face and ModelScope and pause or resume downloads. Once the model and inference engine are ready, you can run inference locally without an API key for a remote model. If your build doesn’t offer a LoLR TaxLexis download, import a compatible file you already have or select a model you’ve configured.
+
+**How far can I get without configuring a model?** You can explore the interactive demos right away. Checklist submissions and follow-up questions go through the workbench conversation, which currently requires you to select an available model. Even with model assistance turned off, TaxEngine can run supported structured checks locally. If a question exceeds its local capabilities, it will prompt you to provide more information or configure model assistance.
+
+### Control where your data goes
+
+- In an International Tax Mode conversation, type `仅本机` (“Local only”) to restrict model assistance to your device for that conversation. Type `恢复自动` (“Resume automatic mode”) to let TaxEngine decide when to use a model again, subject to the permissions you set in the wizard.
+- Remote model assistance may send your question, necessary context, a summary of the rules, or redacted material you’ve approved to the selected provider. When using **Ask a follow-up with this summary**, review the draft before sending it. Recheck your model assistance settings after switching models.
+- You can use the workbench without a LoLR account. Downloading models, opening original policy documents, running remote inference, and using external tools may require internet access. Third-party services may require an account or API key. Never paste identity document numbers, TINs, bank account numbers, secret keys, or complete client files into a conversation or a public issue.
 
 <a id="run"></a>
-
-### Run from source
-
 <a id="run-from-source"></a>
 
-Install `Node.js` (`^24.22.3 || >=26.13.1`) and `pnpm`, then:
+## Run from source
+
+Install Git, Node.js (`^24.22.3 || >=26.13.1`), and pnpm (`11.28.5`). See [package.json](package.json) for the authoritative version requirements.
 
 ```sh
 git clone https://github.com/LoLR-AI/LoLR-TaxLexis-Harness.git
@@ -79,77 +134,62 @@ pnpm run build
 pnpm dsh web
 ```
 
-The Web UI starts at `http://127.0.0.1:3080` by default and opens in your browser; pass `--no-open` to keep it headless. See the [Web UI guide](docs/user/guide/index.md).
+By default, your browser opens [http://127.0.0.1:3080](http://127.0.0.1:3080). To open the page manually, start the workbench with `pnpm dsh web --no-open`. For more configuration options, see the [Web UI guide](docs/user/guide/index.zh.md).
 
-For day-to-day development:
+These commands start the workbench. To use the full set of international tax checks, proprietary skills, and demos, you’ll need the corresponding TaxEngine deployment package. Model weights are available separately. If you’re only modifying the client or developing general-purpose plugins, you can start with the workbench source code.
 
-```sh
-pnpm dsh web             # Web UI from built artifacts
-pnpm run dev:web         # Web UI with hot reload
-pnpm run dev:desktop     # Desktop app in development mode
-pnpm run start:desktop   # Desktop app from built artifacts
-```
+<details>
+<summary>Development, desktop packaging, and environment variables</summary>
 
-State lives under `~/.tax` by default (sessions, profiles, plugins, and local models); set the `DSH_HOME` environment variable to select another location.
-
-### Desktop packaging
-
-Unsigned installers build locally with the platform toolchain (macOS builds need Xcode command line tools; Windows builds need a Windows x64 machine):
+Run the following commands from the repository root as needed.
 
 ```sh
-pnpm run package:desktop:mac:arm64:unsigned   # macOS Apple Silicon DMG
-pnpm run package:desktop:mac:x64:unsigned     # macOS Intel DMG
-pnpm run package:desktop:win:x64:unsigned     # Windows x64 installer
+pnpm run dev:web         # Run the web app with hot reload
+pnpm run dev:desktop     # Run the desktop app in development mode
+pnpm run start:desktop   # Run the built desktop app
 ```
 
-Signed and notarized builds use the same scripts without the `:unsigned` suffix and require your own signing certificates; see [desktop packaging configuration](apps/desktop/packaging/README.md#configuration-and-local-builds).
+For local development, choose the unsigned build command for your target platform. macOS builds require the Xcode Command Line Tools. Windows builds require a Windows x64 environment.
 
-### Configure a model
+```sh
+pnpm run package:desktop:mac:arm64:unsigned
+pnpm run package:desktop:mac:x64:unsigned
+pnpm run package:desktop:win:x64:unsigned
+```
 
-Open **Settings → Models** and either enter a DeepSeek API key (or any OpenAI-compatible endpoint), or open **Settings → Local inference** to download and load a local GGUF model — then pick it in the model picker. Model changes apply on the next request without a restart.
+For signed and notarized builds, see the [desktop packaging configuration](apps/desktop/packaging/README.zh.md#configuration-and-local-builds). The project manages platform support for native engine components and the availability of desktop installers separately.
 
-### Environment variables
+The workbench stores its state in `~/.tax` by default. To use a different directory, set `DSH_HOME` in your system or shell environment before starting the workbench. Check the model hub for the local model download location. The launcher can read `.env` files from both the directory where you start it and the workbench state directory. See [.env.example](.env.example) for the format. Set the optional `MODELSCOPE_TOKEN` variable for authenticated access to ModelScope. Never commit a `.env` file containing credentials.
 
-The launcher reads an optional `.env` file from the launch directory and from `DSH_HOME` at startup; copy [`.env.example`](.env.example) to `.env` as a starting point.
+</details>
 
-- `DSH_HOME` — state directory for sessions, profiles, plugins, and local models (default `~/.tax`). Export it in your shell: variables that control process bootstrap or network routing are not accepted from `.env` files.
-- `MODELSCOPE_TOKEN` — optional ModelScope API token for authenticated market access in the local model center; search also works without a token.
+## Architecture and developer documentation
 
-## Repository layout
+This project is derived from [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and uses its [Cordis](https://github.com/cordiverse/cordis) plugin architecture. The workbench provides web and desktop apps, the `dsh` command-line interface (CLI), and a [Python SDK](python/sdk/README.zh.md). The International Tax Mode preset connects the workbench to the engine. The graphical wizard and demo cards require the client UI. Configuration and plugin interfaces may undergo breaking changes during beta. Back up your local configuration and conversations before upgrading.
 
-| Path | Contents |
-|---|---|
-| `apps/` | CLI, Desktop (Electron), Desktop Host, Web frontend, plugin-market generator, publisher |
-| `packages/` | Capability plugins grouped by domain: `client/` (UI), `core/`, `llm/`, `skill/`, `mcp/`, `sandbox/`, `document/`, … |
-| `packages/tax/` | Fork-specific plugins: `local-model-center`, `ui-app-guide`, `ui-simple-app` |
-| `packages/bundle/` | Layered Cordis patch bundles (`base`, `web-app`, `headless`, `sdk-*`) that assemble the product |
-| `python/` | Python SDK and its runtime bindings |
-| `docs/` | User guides, architecture, subsystem references, plugin-development cookbook |
-| `scripts/` | Build orchestration, catalogs, quality gates, and release tooling |
+| Topic | Where to start |
+| --- | --- |
+| Web app, desktop app, and CLI | `apps/` · [Development guide](docs/development.zh.md) |
+| International Tax Mode and the local model hub | [How TaxEngine works](docs/taxengine.zh.md) · [Workbench extensions](packages/tax/README.zh.md) |
+| General-purpose plugins, skills, and MCP | `packages/` · [Plugin development guide](docs/user/develop/basic/index.zh.md) |
+| How the application is assembled | `packages/bundle/` · [System architecture](docs/architecture.zh.md) |
+| Builds and releases | `scripts/` · [Desktop packaging](apps/desktop/packaging/README.zh.md) |
 
-## Relationship with upstream
+The general-purpose workbench supports workspace files and terminal access, plans and to-do lists, collaboration between subagents, web search, browser automation, and Office document workflows. Available tools depend on the preset, plugins, and permissions. International Tax Mode restricts general-purpose tools. Features such as web search in a standard conversation don’t automatically carry over. Read the [safety notes](SAFETY.zh.md) before running the workbench.
 
-This repository is a fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness). Fork additions are concentrated in [`packages/tax/`](packages/tax/README.md) so upstream syncs keep a minimal merge surface, and bundle patch rows disable or replace official surfaces (brand, account, feedback) without editing upstream files. Generic improvements are intended to flow back upstream.
+<a id="contributing"></a>
 
-## Documentation
+## Contributing
 
-- [Web UI guide](docs/user/guide/index.md) — models, workspaces, computer use, chat import, public deployments
-- [Architecture](docs/architecture.md) and [development guide](docs/development.md)
-- [Plugin development cookbook](docs/user/develop/basic/index.md)
-- [Python SDK](python/sdk/README.md)
-- [Safety notice](SAFETY.md) — read before running
+We welcome reproducible bug reports and suggestions through [GitHub Issues](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues). Include the client version, platform, preset, where the model runs (locally or remotely), a minimal example with sensitive data removed, and the expected and actual results. For issues with a tax rule, include the jurisdiction, year, and a link to the original official text.
 
-The project inherits the upstream _developer preview_ status: it iterates rapidly and **there will be compatibility-breaking changes**.
+- Before contributing code or documentation, read the [contributing guide](CONTRIBUTING.zh.md) and [code of conduct](CODE_OF_CONDUCT.zh.md). If you use a coding agent, see [AGENTS.md](AGENTS.md).
+- Report security vulnerabilities privately through the [security reporting process](SECURITY.zh.md). Keep sensitive details out of public issues.
 
-## Community and contributing
+<details>
+<summary>Upstream project and academic citation</summary>
 
-- Report issues and suggestions on the [GitHub repository](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues).
-- For the upstream base project, join the [DeepSeek Harness Discord](https://discord.gg/4MrtZUhpxg) or [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
-- See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution workflow, [SECURITY.md](SECURITY.md) for vulnerability reporting, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community standards; agents should follow [AGENTS.md](AGENTS.md).
-
-## Citation
-
-If you build on the upstream harness, please cite:
+This project builds on DeepSeek Harness, developed by [DeepSeek AI](https://deepseek.com). For the architectural ideas behind it, see [A Programming Paradigm for Spatiotemporal Composability](https://arxiv.org/abs/2608.25512). If your research uses the upstream framework, you can cite it as follows.
 
 ```bibtex
 @misc{deepseek-harness2026,
@@ -161,14 +201,15 @@ If you build on the upstream harness, please cite:
 }
 ```
 
-## License
+</details>
 
-[LoLR TaxLexis Harness Software License (Free Edition)](EULA.md)
+<a id="license"></a>
 
-This project as a whole is distributed under the [LoLR TaxLexis Harness Software License (Free Edition)](EULA.md); [LICENSE](LICENSE.md) gives an overview. Personal study, academic research, teaching and internal evaluation of up to 90 days are free; commercial use requires a signed written agreement — see [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+## License and permitted uses
 
-This project is a fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (Copyright (c) 2026 DeepSeek, MIT). Portions derived from DeepSeek Harness remain under the MIT License; the original copyright notice and permission notice are retained in full in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Client.** The [LoLR TaxLexis Harness Software License Agreement (Free Edition)](EULA.md) applies. See [LICENSE.md](LICENSE.md) for an overview. You may use the client free of charge for personal study, academic research, and teaching. Organizations may also evaluate it internally free of charge for up to 90 days. Commercial use requires a [written commercial license agreement](COMMERCIAL_LICENSE.md) signed in advance.
+- **Domain-specific engine.** LoLR TaxEngine is distributed as a closed-source deployment package. Its use and distribution are subject to the license included in the package. The client source code excludes the engine’s core source code, proprietary skills, and original knowledge base materials.
+- **Model weights.** LoLR TaxLexis is separately licensed under the LoLR Model License Agreement ([Chinese](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)). For the license and provenance of the Qwen4-35B-A3B base model, see the [Apache License 2.0](LICENSE-APACHE-2.0.txt) and [NOTICE](NOTICE).
+- **Upstream and third-party components.** Portions derived from DeepSeek Harness retain the MIT License. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the original copyright and license notices and details of third-party dependencies.
 
-The LoLR TaxLexis model weights are licensed separately under the LoLR Model License ([中文](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)); the base model Qwen4-35B-A3B is under the [Apache License 2.0](LICENSE-APACHE-2.0.txt) with its origin notice in [NOTICE](NOTICE). Generated content is AI output for reference only — see [DISCLAIMER.md](DISCLAIMER.md).
-
-Third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Use the results only as a reference for study, research, and professional review. Before filing a return, making a payment, or making any other important decision, verify the facts of your case and consult the original official documents in force for the period in question. If needed, have a qualified professional review your case. See the [disclaimer](DISCLAIMER.md) for details.
