@@ -102,3 +102,24 @@ export function desktopBuildVersionPrefix(productVersion) {
   const [release] = product.version.split('-')
   return `${release}-${requiredFields(product).join('.')}.`
 }
+
+/**
+ * A build version stamped with the packaging moment, so the clock supplies the
+ * identifier instead of a remembered sequence. Minute precision keeps two builds
+ * in one hour apart, and the fixed Asia/Shanghai zone keeps stamps from different
+ * machines ordered. A 12-digit stamp outranks every 8-digit date build of the
+ * same base, so one base uses either stamp or date numbering, never both.
+ * @param {string} productVersion - Version the manifests declare.
+ * @param {Date} now - Packaging moment; defaults to the current time.
+ * @returns {string} A validated build version ending in `YYYYMMDDHHmm`.
+ */
+export function timestampDesktopBuildVersion(productVersion, now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(now)
+  const field = type => parts.find(part => part.type === type)?.value ?? ''
+  const stamp = `${field('year')}${field('month')}${field('day')}${field('hour')}${field('minute')}`
+  return validateDesktopBuildVersion(`${desktopBuildVersionPrefix(productVersion)}${stamp}`, productVersion)
+}
