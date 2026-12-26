@@ -57,7 +57,7 @@ LoLR TaxLexis Harness 发行版的本地 AI 模型管理：浏览 HuggingFace �
 |---|---|
 | `src/index.ts` | Host 入口：工具定义、HTTP 路由、llama-server 进程监管、加载持久化。 |
 | `src/core/types.ts` | 共享 wire 类型（`CatalogModel`、`LocalModel`、`DownloadTask`、`EngineStatus` 等）。 |
-| `src/market/providers/` | HuggingFace（经 `hf-mirror.com` 代理）与 ModelScope OpenAPI 访问，统一收在 `searchModels` 之后。 |
+| `src/market/providers/` | HuggingFace（默认官方 `huggingface.co`；设置 `HF_ENDPOINT`，如 `https://hf-mirror.com`，可切换镜像）与 ModelScope OpenAPI 访问，统一收在 `searchModels` 之后。 |
 | `src/market/catalog-service.ts` | 提供方层之上的 re-export 桶文件。 |
 | `src/download/download-manager.ts` | 可断点续传下载（HTTP Range 追加）、进度、来源发布摘要时的 SHA-256 校验、暂停/恢复/取消、磁盘任务缓存。 |
 | `src/hardware/detector.ts` | 实测 CPU/内存/GPU/磁盘检测，含 Windows WMI 显卡枚举与虚拟适配器过滤，以及平台→引擎后端匹配。 |

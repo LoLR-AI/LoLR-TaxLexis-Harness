@@ -1,6 +1,7 @@
 /**
  * Model market panel: search box, source filter, catalog cards, and the
- * download-queue block. Searches HuggingFace (via hf-mirror.com) and
+ * download-queue block. Searches HuggingFace (official endpoint by default,
+ * host `HF_ENDPOINT` override) and
  * ModelScope live from the browser through `api.ts`. Downloads go through
  * the host-side proxy for resumable (HTTP Range) transfer with progress
  * tracking, pause/resume, and cross-tab state sharing.
@@ -13,6 +14,7 @@ import type { LocalModelCenterKey } from '../locales.ts'
 import {
   searchMarket,
   getModelDetail,
+  getModelInfo,
   type ModelDetail,
   type ModelDetailFile,
   startDownload,
@@ -62,6 +64,17 @@ interface MarketSearchSnapshot {
 
 /** Last market search state; reused when the market tab is opened again. */
 let lastSearchSnapshot: MarketSearchSnapshot | null = null
+
+/** Session cache of live-resolved license/capabilities for default entries. */
+const defaultInfoCache = new Map<string, { license: string; capabilities: readonly string[] }>()
+
+/** Apply cached license/capabilities to freshly expanded default entries. */
+function withCachedInfo(models: readonly MarketCatalogModel[]): readonly MarketCatalogModel[] {
+  return models.map((model) => {
+    const cached = defaultInfoCache.get(`${model.source}/${model.id}`)
+    return cached ? { ...model, license: cached.license, capabilities: cached.capabilities } : model
+  })
+}
 
 /** Translate one capability string to its label. */
 function capabilityLabel(t: MarketPanelProps['t'], capability: string): string {
@@ -278,12 +291,29 @@ export function MarketPanel({
     const trimmed = query.trim()
     if (trimmed === '') {
       // No user query: show the hardcoded default models for the selected
-      // source instead of running a live search.
-      setModels(defaultModelsFor(source))
+      // source instead of running a live search. License/capabilities are
+      // enriched asynchronously so the first paint never waits on network.
+      const defaults = withCachedInfo(defaultModelsFor(source))
+      setModels(defaults)
       setError(null)
       setSearchFailed(false)
       setHasMore(false)
       setLoading(false)
+      for (const model of defaults) {
+        const cacheKey = `${model.source}/${model.id}`
+        if (defaultInfoCache.has(cacheKey)) continue
+        void getModelInfo(model.id, model.source)
+          .then((info) => {
+            defaultInfoCache.set(cacheKey, info)
+            // A newer search may have replaced the list meanwhile.
+            if (searchId !== searchIdRef.current) return
+            setModels(prev => prev.map(m =>
+              m.id === model.id && m.source === model.source
+                ? { ...m, license: info.license, capabilities: info.capabilities }
+                : m))
+          })
+          .catch(() => { /* Keep the locally derived placeholders. */ })
+      }
       return
     }
     setLoading(true)
@@ -438,7 +468,9 @@ export function MarketPanel({
               <div>
                 <h3 className={styles.cardTitle}>{model.name}</h3>
                 <p className={styles.cardMeta}>
-                  {[model.publisher, model.license, model.capabilities.map(c => capabilityLabel(t, c)).join(' · ')].join(' · ')}
+                  {[model.publisher, model.license, model.capabilities.map(c => capabilityLabel(t, c)).join(' · ')]
+                    .filter(segment => segment.trim() !== '')
+                    .join(' · ')}
                 </p>
               </div>
               <span className={styles.badgeOk}>

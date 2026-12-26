@@ -260,7 +260,7 @@ async function internationalTaxHandshake(host: InternationalTaxHost): Promise<In
  * @throws `INTL_TAX_DUPLICATE` when the profile already registers the engine.
  */
 function attachInternationalTax(original: PatchOptions[], handshake: InternationalTaxHandshake): InternationalTaxAttachment {
-  const merged = handshake.api.mergeInternationalTax(original, handshake.options)
+  const merged = localizeInternationalTaxCopy(handshake.api.mergeInternationalTax(original, handshake.options))
   // The probe passed, so the preset is registered and may serve as the default.
   return {
     patches: withInternationalTaxDefault(merged),
@@ -270,6 +270,37 @@ function attachInternationalTax(original: PatchOptions[], handshake: Internation
     configuredModels: handshake.options.allowedModels?.length ?? null,
     reviewRequested: handshake.options.expertReview,
   }
+}
+
+/** Insert row id of the payload's preset declaration. */
+const INTL_TAX_PRESET_ROW_ID = 'preset-lolr-international-tax'
+
+/**
+ * Drop the sealed payload's published preset copy so the display layer resolves
+ * it through the roster's locale dictionaries like every other shipped mode.
+ *
+ * The payload is integrity-sealed and ships Chinese-only copy; rewriting its
+ * files would break the signature, so the localization happens on the merged
+ * in-memory rows instead. Only the display metadata is removed — the preset id,
+ * order, and guard plugin stay exactly as the payload declared them.
+ * @param patches - merged patch list carrying the engine's insert rows.
+ * @returns the list with the preset's unlocalized name and description removed.
+ */
+export function localizeInternationalTaxCopy(patches: PatchOptions[]): PatchOptions[] {
+  return patches.map(patch => {
+    if (patch.insert === undefined) return patch
+    let changed = false
+    const insert = patch.insert.map(row => {
+      if (row.id !== INTL_TAX_PRESET_ROW_ID || typeof row.config !== 'object' || row.config === null) return row
+      const config = row.config as Record<string, unknown>
+      if (config.id !== INTL_TAX_PRESET_ID) return row
+      if (config.name === undefined && config.description === undefined) return row
+      const { name: _name, description: _description, ...rest } = config
+      changed = true
+      return { ...row, config: rest }
+    })
+    return changed ? { ...patch, insert } : patch
+  })
 }
 
 /**

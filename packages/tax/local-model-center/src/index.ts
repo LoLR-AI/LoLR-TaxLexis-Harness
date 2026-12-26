@@ -8,6 +8,7 @@
  * Host-side HTTP routes:
  * - `GET /api/local-model-center/search` — paginated model search proxy.
  * - `GET /api/local-model-center/model/detail` — on-demand file metadata.
+ * - `GET /api/local-model-center/model/info` — license/capabilities by id.
  * - `POST /api/local-model-center/download` — start a resumable download.
  * - `POST /api/local-model-center/download/pause` — pause a download.
  * - `POST /api/local-model-center/download/resume` — resume a paused download.
@@ -34,7 +35,7 @@ import type {
 } from './core/types.ts'
 import { DownloadManager } from './download/download-manager.ts'
 import { detectHardware, detectEngineConfig, detectPlatformForEngine } from './hardware/detector.ts'
-import { searchModels, listGgufFiles, getModelDetail, type ModelSource } from './market/providers/index.ts'
+import { searchModels, listGgufFiles, getModelDetail, getModelInfo, getHuggingFaceEndpoint, type ModelSource } from './market/providers/index.ts'
 import { getEnginesForPlatform, type EngineCatalogEntry } from './engine/engine-catalog.ts'
 import type { EngineStatus, RuntimeStatus } from './core/types.ts'
 import { publishProvider, registerProviderProxy, withdrawAllProviders, withdrawProvider } from './provider-registry.ts'
@@ -183,6 +184,7 @@ export const inject = ['tools', 'llm']
 /** HTTP route paths for the host-side API. */
 const SEARCH_ROUTE = '/api/local-model-center/search'
 const MODEL_DETAIL_ROUTE = '/api/local-model-center/model/detail'
+const MODEL_INFO_ROUTE = '/api/local-model-center/model/info'
 const DOWNLOAD_ROUTE = '/api/local-model-center/download'
 const DOWNLOAD_PAUSE_ROUTE = '/api/local-model-center/download/pause'
 const DOWNLOAD_RESUME_ROUTE = '/api/local-model-center/download/resume'
@@ -1247,7 +1249,7 @@ export function apply(ctx: Context): void {
   ctx.tools.register(defineTool({
     name: 'local_model_center_market',
     description:
-      'Search the model market across HuggingFace (via hf-mirror.com) and ModelScope. ' +
+      'Search the model market across HuggingFace (official huggingface.co by default; override with HF_ENDPOINT) and ModelScope. ' +
       'Returns available GGUF models that can be downloaded. Supports filtering by source.',
     parameters: {
       query: { type: 'string', required: true, description: 'Search query to filter models by name' },
@@ -1389,7 +1391,7 @@ export function apply(ctx: Context): void {
     name: 'local_model_center_download',
     description:
       'Download a model from the market catalog to local storage. Fetches GGUF files from ' +
-      'HuggingFace (via hf-mirror.com) or ModelScope with resumable download support. ' +
+      'HuggingFace (official huggingface.co by default; override with HF_ENDPOINT) or ModelScope with resumable download support. ' +
       'Returns a download task that can be polled for progress. Supports pause/resume.',
     parameters: {
       modelId: { type: 'string', required: true, description: 'The catalog model ID (repo path) to download' },
@@ -1615,13 +1617,36 @@ export function apply(ctx: Context): void {
         }
         try {
           const detail = await getModelDetail(modelId, source)
-          sendJson(res, 200, detail)
+          // Ship the effective HF endpoint so the browser-side URL builder
+          // stays in sync with the host's HF_ENDPOINT override.
+          sendJson(res, 200, { ...detail, hfEndpoint: getHuggingFaceEndpoint() })
         } catch (error) {
           const message = error instanceof Error ? error.message : String(error)
           sendJson(res, 502, { error: message })
         }
       },
     }), 'local-model-center: model detail route')
+
+    webCtx.effect(() => webCtx.webServer.register({
+      kind: 'exact',
+      path: MODEL_INFO_ROUTE,
+      handler: async (req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse) => {
+        const url = new URL(req.url ?? '', 'http://localhost')
+        const modelId = url.searchParams.get('modelId') ?? ''
+        const source = url.searchParams.get('source') as ModelSource | null
+        if (modelId.trim() === '' || (source !== 'huggingface' && source !== 'modelscope')) {
+          sendJson(res, 400, { error: 'Missing or invalid modelId/source' })
+          return
+        }
+        try {
+          const info = await getModelInfo(modelId, source)
+          sendJson(res, 200, info)
+        } catch (error) {
+          const message = error instanceof Error ? error.message : String(error)
+          sendJson(res, 502, { error: message })
+        }
+      },
+    }), 'local-model-center: model info route')
 
     // POST /api/local-model-center/download — start a download
     webCtx.effect(() => webCtx.webServer.register({

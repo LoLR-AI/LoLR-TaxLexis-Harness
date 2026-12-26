@@ -9,8 +9,10 @@
 export {
   searchModels,
   listGgufFiles,
+  getModelInfo,
   type ModelSource,
   type SearchModelsResult,
+  type ModelInfo,
 } from './providers/index.ts'
 
 export {
@@ -18,6 +20,7 @@ export {
   listHuggingFaceGgufFiles,
   huggingFaceDownloadUrl,
   getHuggingFaceProxyUrl,
+  getHuggingFaceEndpoint,
   type HuggingFaceSearchResult,
 } from './providers/huggingface.ts'
 
