@@ -31,6 +31,13 @@ peerDependencyRules:
   allowedVersions:
     typescript: '>=5 <7'
 
+packageExtensions:
+  # sherpa-onnx-node 1.13.8 omits the Windows ARM64 binary from its optional
+  # dependencies; upstream publishes sherpa-onnx-win-arm64 at the same version.
+  sherpa-onnx-node@1.13.8:
+    optionalDependencies:
+      sherpa-onnx-win-arm64: ^1.13.8
+
 # pnpm 10+ blocks any dependency shipping an install/build script until it is
 # explicitly reviewed here (strictDepBuilds defaults to true: an unlisted script
 # is a hard install error). Every such package MUST be listed; we deny by

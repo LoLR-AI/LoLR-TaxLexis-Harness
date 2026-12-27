@@ -27,6 +27,7 @@ const TARGETS = {
   'mac-x64': { platform: 'darwin', arch: 'x64' },
   'linux-x64': { platform: 'linux', arch: 'x64' },
   'win-x64': { platform: 'win32', arch: 'x64' },
+  'win-arm64': { platform: 'win32', arch: 'arm64' },
 } as const satisfies Record<DesktopPackageTargetName, {
   readonly platform: NodeJS.Platform
   readonly arch: string

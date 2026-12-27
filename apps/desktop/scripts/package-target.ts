@@ -90,6 +90,13 @@ const TARGETS: Record<DesktopBuildTarget, DesktopPackageTarget> = {
     builderPlatform: '--win',
     builderArch: '--x64',
   },
+  'win-arm64': {
+    name: 'win-arm64',
+    platform: 'win32',
+    arch: 'arm64',
+    builderPlatform: '--win',
+    builderArch: '--arm64',
+  },
 }
 
 /**
@@ -190,8 +197,16 @@ export function resolveDesktopPackageTarget(
   if (target.platform === 'linux' && (hostPlatform !== 'linux' || hostArch !== 'x64')) {
     throw new Error('desktop package: linux-x64 requires a Linux x64 build host')
   }
-  if (target.platform === 'win32' && (hostPlatform !== 'win32' || hostArch !== 'x64')) {
+  if (target.platform === 'win32' && hostPlatform !== 'win32') {
+    throw new Error(`desktop package: ${name} requires a Windows build host`)
+  }
+  if (name === 'win-x64' && hostArch !== 'x64') {
     throw new Error('desktop package: win-x64 requires a Windows x64 build host')
+  }
+  // Windows-on-ARM runs x64 Node under emulation; PROCESSOR_IDENTIFIER still names the native ARM CPU.
+  if (name === 'win-arm64' && hostArch !== 'arm64'
+    && !(hostArch === 'x64' && /^ARM/iu.test(process.env.PROCESSOR_IDENTIFIER ?? ''))) {
+    throw new Error('desktop package: win-arm64 requires a Windows ARM64 build host')
   }
   if (target.platform === 'darwin' && hostPlatform !== 'darwin') {
     throw new Error(`desktop package: ${name} requires a macOS build host`)

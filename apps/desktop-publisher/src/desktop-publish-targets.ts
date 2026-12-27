@@ -7,10 +7,11 @@ export const desktopPackageWorkflows = {
   'mac-x64': '.github/workflows/macos-intel-package.yml',
   'linux-x64': '.github/workflows/linux-package.yml',
   'win-x64': '.github/workflows/windows-package.yml',
+  'win-arm64': '.github/workflows/windows-package.yml',
 } as const
 
 /** Targets accepted in original-machine routes and retained package manifests. */
-export const desktopPublishTargetSchema = z.enum(['mac-arm64', 'mac-x64', 'win-x64', 'linux-x64'])
+export const desktopPublishTargetSchema = z.enum(['mac-arm64', 'mac-x64', 'win-x64', 'win-arm64', 'linux-x64'])
 
 /**
  * Name the updater payload emitted by electron-builder for a target.
@@ -20,7 +21,7 @@ export const desktopPublishTargetSchema = z.enum(['mac-arm64', 'mac-x64', 'win-x
  */
 export function desktopUpdatePayloadFilename(version: string, target: keyof typeof desktopPackageWorkflows): string {
   if (target === 'linux-x64') return `lolr-taxlexis-harness-${version}-linux-x86_64.AppImage`
-  const suffix = `${target}.${target === 'win-x64' ? 'exe' : 'zip'}`
+  const suffix = `${target}.${target.startsWith('win-') ? 'exe' : 'zip'}`
   return `lolr-taxlexis-harness-${version}-${suffix}`
 }
 
@@ -31,7 +32,7 @@ export function desktopUpdatePayloadFilename(version: string, target: keyof type
  */
 export function desktopReleaseQualification(target: keyof typeof desktopPackageWorkflows) {
   if (target === 'linux-x64') return 'appimage'
-  return target === 'win-x64' ? 'signed' : 'notarized'
+  return target.startsWith('win-') ? 'signed' : 'notarized'
 }
 
 /** Machine labels are unique; a scalar target is shorthand for a one-element target list. */
