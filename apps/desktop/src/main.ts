@@ -8,7 +8,7 @@ import { isDesktopUpdateChannel } from './settings-file.ts'
 import type { ProductEventMap, ProductEvent } from '@deepseek-ai/dsh-client-product-analytics/types'
 import { WINDOWS_TITLEBAR_HEIGHT } from './windows-layout.ts'
 import { access, readFile, writeFile } from 'node:fs/promises'
-import { machine } from 'node:os'
+import { createRequire } from 'node:module'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
@@ -81,10 +81,26 @@ app.setName('LoLR TaxLexis Harness')
 
 // Under Prism emulation (the x64 build running on ARM64 Windows) the GPU process
 // sandbox fails to initialize; Chromium hits its GPU crash limit and aborts startup
-// ("GPU process isn't usable"). Detect the emulation through the native system
-// architecture and drop only the GPU sandbox there. Native x64 and ARM64 builds
-// keep the sandbox untouched.
-if (process.platform === 'win32' && process.arch === 'x64' && machine() === 'arm64') {
+// ("GPU process isn't usable"). os.machine() reports the emulated architecture
+// ("x86_64") under Prism, so query IsWow64Process2 instead: its nativeMachine
+// output exposes the real system (0xaa64) even though Prism bypasses WOW64.
+// Native x64 and ARM64 builds keep the sandbox untouched.
+function isPrismEmulated(): boolean {
+  if (process.platform !== 'win32' || process.arch !== 'x64') return false
+  try {
+    const koffi = createRequire(import.meta.url)('koffi') as typeof import('koffi')
+    const kernel32 = koffi.load('kernel32.dll')
+    const isWow64Process2 = kernel32.func('bool IsWow64Process2(void *process, uint16_t *processMachine, uint16_t *nativeMachine)')
+    const getCurrentProcess = kernel32.func('void *GetCurrentProcess()')
+    const processMachine = new Uint16Array(1)
+    const nativeMachine = new Uint16Array(1)
+    if (!isWow64Process2(getCurrentProcess(), processMachine, nativeMachine)) return false
+    return nativeMachine[0] === 0xaa64
+  } catch {
+    return false
+  }
+}
+if (isPrismEmulated()) {
   app.commandLine.appendSwitch('disable-gpu-sandbox')
 }
 
