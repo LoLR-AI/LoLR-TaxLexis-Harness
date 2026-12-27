@@ -83,7 +83,21 @@ export async function completeWindowsSignature(path, options) {
       const ready = join(publication, `ready${extension}`)
       await copyFile(candidate, ready)
       if (await digest(ready) !== expected || await digest(path) !== original) throw new Error('Windows timestamp: input changed before publication')
-      await rename(ready, path)
+      // Antivirus/Defender real-time scanning briefly locks the freshly built target;
+      // retry the atomic publication on transient share/permission errors before failing.
+      let published = false
+      for (let publishAttempt = 1; publishAttempt <= 8; publishAttempt++) {
+        try {
+          await rename(ready, path)
+          published = true
+          break
+        } catch (error) {
+          if (publishAttempt === 8 || !['EPERM', 'EBUSY', 'EACCES'].includes(error.code)) throw error
+          options.record({ type: 'publication-retry', path, attempt: publishAttempt, code: error.code })
+          await (options.wait ?? setTimeout)(publishAttempt * 2000)
+        }
+      }
+      if (!published) throw new Error('Windows timestamp: publication failed after retries')
       if (await digest(path) !== expected) throw new Error('Windows timestamp: committed bytes changed')
       options.record({ type: 'timestamp-success', path, attempt })
       completed = true
