@@ -9,7 +9,7 @@ import { resolveWindowsPackageSettings } from './windows-package-settings.mjs'
 import { prepareWindowsSignatureCacheDirectory, resolveWindowsSignatureCacheDirectory } from './windows-signature-cache-directory.mjs'
 import { withWindowsSigningStage } from './windows-signing-stage.mjs'
 import { failPackagingRun, recordPackagingEvent } from './packaging-run.mjs'
-import { resolveDesktopBuildTarget, resolveDesktopTargetBuildPaths } from './desktop-build-paths.mjs'
+import { desktopTargetPlatform, resolveDesktopBuildTarget, resolveDesktopTargetBuildPaths } from './desktop-build-paths.mjs'
 import { smokePrimaryRuntime } from './prepare-primary-runtime.ts'
 import { verifyDesktopRuntime, writeDesktopRuntimeAsync, type DesktopRuntimeDescriptor } from '../src/runtime-tree.ts'
 import { smokePreparedRuntime } from './smoke-prepared-runtime.ts'
@@ -37,12 +37,15 @@ export async function signWindowsPrimaryRuntime(
  */
 export async function signWindowsDesktopRuntime(root: string, version: string,
   options: WindowsCodeSigningOptions & { smoke: (descriptor: DesktopRuntimeDescriptor) => Promise<void> }): Promise<void> {
-  const descriptor = await verifyDesktopRuntime(root, version)
+  // The build host may run x64 Node under Prism emulation while the target is ARM64;
+  // verify and seal against the selected build target, not the host process architecture.
+  const target = desktopTargetPlatform(resolveDesktopBuildTarget())
+  const descriptor = await verifyDesktopRuntime(root, version, target)
   await signWindowsCode(root, options)
-  await writeDesktopRuntimeAsync(root, descriptor.release, descriptor.sharedPackages.map(entry => entry.name))
-  const signed = await verifyDesktopRuntime(root, version)
+  await writeDesktopRuntimeAsync(root, descriptor.release, descriptor.sharedPackages.map(entry => entry.name), target)
+  const signed = await verifyDesktopRuntime(root, version, target)
   await options.smoke(signed)
-  await verifyDesktopRuntime(root, version)
+  await verifyDesktopRuntime(root, version, target)
 }
 
 async function main(): Promise<void> {
