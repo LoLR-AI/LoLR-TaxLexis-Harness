@@ -8,6 +8,7 @@ import { isDesktopUpdateChannel } from './settings-file.ts'
 import type { ProductEventMap, ProductEvent } from '@deepseek-ai/dsh-client-product-analytics/types'
 import { WINDOWS_TITLEBAR_HEIGHT } from './windows-layout.ts'
 import { access, readFile, writeFile } from 'node:fs/promises'
+import { machine } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
@@ -77,6 +78,15 @@ import { DesktopBackgroundNotice } from './background-notice.ts'
 // directory and Electron single-instance lock from the upstream DeepSeek build.
 // Must run before the first app.getPath('userData') call below.
 app.setName('LoLR TaxLexis Harness')
+
+// Under Prism emulation (the x64 build running on ARM64 Windows) the GPU process
+// sandbox fails to initialize; Chromium hits its GPU crash limit and aborts startup
+// ("GPU process isn't usable"). Detect the emulation through the native system
+// architecture and drop only the GPU sandbox there. Native x64 and ARM64 builds
+// keep the sandbox untouched.
+if (process.platform === 'win32' && process.arch === 'x64' && machine() === 'arm64') {
+  app.commandLine.appendSwitch('disable-gpu-sandbox')
+}
 
 let focusPrimaryWindow = (): void => {}
 let stopForRecovery = async (): Promise<void> => { await stopOperationReports() }
