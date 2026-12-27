@@ -158,7 +158,14 @@ Function InstallerPreflight
         StrCpy $InstallerError "$(INSTALLER_PATH_WRITABLE)"
         Return
     ${EndIf}
-    IntOp $2 ${APP_64_UNPACKED_SIZE} + 65536
+    ; electron-builder only defines the unpacked-size constant for architectures in this installer.
+    StrCpy $2 65536
+    !ifdef APP_64_UNPACKED_SIZE
+        IntOp $2 $2 + ${APP_64_UNPACKED_SIZE}
+    !endif
+    !ifdef APP_ARM64_UNPACKED_SIZE
+        IntOp $2 $2 + ${APP_ARM64_UNPACKED_SIZE}
+    !endif
     System::Int64Op $2 * 1024
     Pop $2
     System::Int64Op $0 < $2
