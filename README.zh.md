@@ -2,7 +2,7 @@
 
 **[English](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.md)　·　[简体中文](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.zh.md)　·　[日本語](README.ja.md)**　·　Beta v0.8
 
-> **[↓ Download · 下载桌面版 · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
+> **[下载 · Download · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
 > **Windows 或 Mac** · 根据电脑类型选一份安装包。跳过「Source code」，那是给开发者的源码。
 
 **收到银行来信，要确认自己的税收居民地？** 用模拟来信试一次，看看哪些资料还需要核实。只看示例无需下载模型，也不用填写 API 密钥。

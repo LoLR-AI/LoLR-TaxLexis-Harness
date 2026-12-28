@@ -2,7 +2,7 @@
 
 **[English](README.md)　·　[简体中文](README.zh.md)　·　日本語**　·　Beta v0.8
 
-> **[↓ Download · 下载桌面版 · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
+> **[下载 · Download · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
 > **Windows・Mac 版**　お使いのパソコンに合うインストーラーを一つ選んでください。「Source code」は開発者向けです。
 
 **銀行から税務上の居住地を尋ねられたら、何を確認すればよいでしょうか。** まずは架空の手紙を使って試してみましょう。サンプルを見るだけなら、モデルのダウンロードも API キーの入力も不要です。

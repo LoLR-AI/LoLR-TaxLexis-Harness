@@ -2,7 +2,7 @@
 
 **[English](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.md)　·　[简体中文](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.zh.md)　·　[日本語](README.ja.md)**　·　Beta v0.8
 
-> **[↓ Download · 下载桌面版 · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
+> **[下载 · Download · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
 > **Windows or Mac** · Choose one installer for your computer. Skip “Source code”.
 
 **Has your bank asked where you’re a tax resident?** Try a sample letter to see which details you still need to check. You can view the example without a model download or an API key.
