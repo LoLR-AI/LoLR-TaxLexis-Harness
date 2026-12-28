@@ -49,7 +49,7 @@ import { DeveloperToolsRow, type DeveloperToolsRowInjected } from './DeveloperTo
 import { SettingsDocumentAction } from './SettingsDocumentAction.tsx'
 import type { SettingsDocumentActionInjected } from './SettingsDocumentAction.tsx'
 import { SettingsDocumentStore } from './settings-document-store.ts'
-// HostReleasePrompt disabled for LoLR TaxLexis Harness
+// HostReleasePrompt disabled for LoLR TaxLexis (Harness)
 // import { HostReleasePrompt, type HostReleasePromptInjected } from './HostReleasePrompt.tsx'
 import { en, ja, es, fr, de, ru, pt, zh, type SettingsKey } from './locales.ts'
 
@@ -354,7 +354,7 @@ export function apply(ctx: ClientContext): void {
       } } }
     },
   }, GeneralSection))
-  // Host release update prompt disabled for LoLR TaxLexis Harness
+  // Host release update prompt disabled for LoLR TaxLexis (Harness)
   // const releasePromptInjected = (): HostReleasePromptInjected => ({
   //   dismissRelease: () => { ctx.modules.entries.dismissRelease() },
   //   reloadPage: () => { globalThis.location.reload() },

@@ -26,6 +26,14 @@ export const PI_AI_ADAPTER_NS = 'llm-pi-ai'
  */
 export const PI_AI_PROFILE_PATH: readonly string[] = ['providers', '\u0000probe']
 
+/**
+ * Composition-owned routes the page must not offer edits for: their profile
+ * lives in the base bundle layer (so removal is already absent), and a host
+ * guard restores the canonical config against any override. The page hides
+ * the edit affordance so the locked posture is visible, not just enforced.
+ */
+export const LOCKED_PROVIDERS: ReadonlySet<string> = new Set(['lolr-cloud'])
+
 /** Field names of an object form node, in a fixed order. */
 function fieldsOf(node: unknown): string {
   return Object.keys((node as { dict?: Record<string, unknown> } | undefined)?.dict ?? {}).toSorted().join('\n')

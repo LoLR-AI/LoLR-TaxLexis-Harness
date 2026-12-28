@@ -28,6 +28,7 @@ import type { ModelSelectInjected } from './slots.ts'
 import { ModelSelect } from './ModelSelect.tsx'
 import { en, ja, es, fr, de, ru, pt, zh, type ModelKey } from './locales.ts'
 import { orderModelProviders } from './provider-order.ts'
+import { modelDisplayName, providerDisplayName } from './demo.ts'
 
 export { ModelDirectory } from './directory.ts'
 export type { ModelDirectoryState } from './directory.ts'
@@ -51,11 +52,11 @@ function rowId(providerId: string, modelId: string): string {
 function optionsOf(directory: ModelDirectoryState, t: TranslateNS<'model'>): SelectOption[] {
   const rows: SelectOption[] = []
   for (const group of orderModelProviders(directory.groups)) {
-    const name = group.id === 'deepseek-account' ? t('provider.account') : group.name
+    const name = providerDisplayName(group.id, group.id === 'deepseek-account' ? t('provider.account') : group.name, t)
     for (const model of group.models) {
       rows.push({
         id: rowId(group.id, model.id),
-        label: model.name,
+        label: modelDisplayName(group.id, model.name, t),
         group: { name: group.id, label: name },
         ...(directory.current !== null
           && directory.current.provider === group.id

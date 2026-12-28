@@ -1,10 +1,12 @@
-# LoLR TaxLexis Harness
+# LoLR TaxLexis (Harness)
 
-**English** · [简体中文](README.zh.md)　|　**Beta v0.8**　|　[Quick start](#quick-start) · [TaxEngine](#taxengine) · [Run from source](#run-from-source) · [Contributing](#contributing) · [License](#license)
+English | [中文](README.zh.md)
+
+**Beta v0.8**　|　[Quick start](#quick-start) · [TaxEngine](#taxengine) · [Run from source](#run-from-source) · [Contributing](#contributing) · [License](#license)
 
 **An international tax AI workbench for cross-border families, tax and finance professionals, students, educators, and researchers.**
 
-If you live and work in two places, how do you determine where you’re a tax resident? When your bank sends you a Common Reporting Standard (CRS) self-certification form, which fields do you still need to verify? LoLR TaxLexis Harness turns questions like these into a checklist that explains **what each assessment is based on, what you still need to verify, and what to do next**. You can correct the facts and ask follow-up questions as you go.
+If you live and work in two places, how do you determine where you’re a tax resident? When your bank sends you a Common Reporting Standard (CRS) self-certification form, which fields do you still need to verify? LoLR TaxLexis (Harness) turns questions like these into a checklist that explains **what each assessment is based on, what you still need to verify, and what to do next**. You can correct the facts and ask follow-up questions as you go.
 
 The workbench is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). In **International Tax Mode**, LoLR TaxEngine checks the facts, applicable rules, and calculations. With your permission, it can call on LoLR TaxLexis or another compatible model of your choice to interpret context or compare options.
 
@@ -55,7 +57,7 @@ Suppose you ask, “What if I have a home in both places?” TaxEngine explains 
 
 | Component | Role | Availability |
 | --- | --- | --- |
-| **LoLR TaxLexis Harness** | Provides conversations, workspaces, forms, result cards, model selection, and local inference management. | This repository contains the client source code. See the [software license](#license) for permitted uses. |
+| **LoLR TaxLexis (Harness)** | Provides conversations, workspaces, forms, result cards, model selection, and local inference management. | This repository contains the client source code. See the [software license](#license) for permitted uses. |
 | **LoLR TaxEngine** | Identifies the task, organizes the facts, draws on task-specific skills and knowledge bases, applies rules, performs calculations, and checks the results. | The core engine model is proprietary and distributed in a closed-source deployment package. |
 | **LoLR TaxLexis** | An international tax LLM that interprets complex language, analyzes options, and explains results in plain language. | Model weights are obtained and licensed separately. You can also use another compatible model. |
 
@@ -132,7 +134,7 @@ pnpm run build
 pnpm dsh web
 ```
 
-By default, your browser opens [http://127.0.0.1:3080](http://127.0.0.1:3080). To open the page manually, start the workbench with `pnpm dsh web --no-open`. For more configuration options, see the [Web UI guide](docs/user/guide/index.zh.md).
+By default, your browser opens [http://127.0.0.1:3080](http://127.0.0.1:3080). To open the page manually, start the workbench with `pnpm dsh web --no-open`. For more configuration options, see the [Web UI guide](docs/user/guide/index.md).
 
 These commands start the workbench. To use the full set of international tax checks, proprietary skills, and demos, you’ll need the corresponding TaxEngine deployment package. Model weights are available separately. If you’re only modifying the client or developing general-purpose plugins, you can start with the workbench source code.
 
@@ -155,7 +157,7 @@ pnpm run package:desktop:mac:x64:unsigned
 pnpm run package:desktop:win:x64:unsigned
 ```
 
-For signed and notarized builds, see the [desktop packaging configuration](apps/desktop/packaging/README.zh.md#configuration-and-local-builds). The project manages platform support for native engine components and the availability of desktop installers separately.
+For signed and notarized builds, see the [desktop packaging configuration](apps/desktop/packaging/README.md#configuration-and-local-builds). The project manages platform support for native engine components and the availability of desktop installers separately.
 
 The workbench stores its state in `~/.tax` by default. To use a different directory, set `DSH_HOME` in your system or shell environment before starting the workbench. Check the model hub for the local model download location. The launcher can read `.env` files from both the directory where you start it and the workbench state directory. See [.env.example](.env.example) for the format. Set the optional `MODELSCOPE_TOKEN` variable for authenticated access to ModelScope. Never commit a `.env` file containing credentials.
 
@@ -163,17 +165,17 @@ The workbench stores its state in `~/.tax` by default. To use a different direct
 
 ## Architecture and developer documentation
 
-This project is derived from [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and uses its [Cordis](https://github.com/cordiverse/cordis) plugin architecture. The workbench provides web and desktop apps, the `dsh` command-line interface (CLI), and a [Python SDK](python/sdk/README.zh.md). The International Tax Mode preset connects the workbench to the engine. The graphical wizard and demo cards require the client UI. Configuration and plugin interfaces may undergo breaking changes during beta. Back up your local configuration and conversations before upgrading.
+This project is derived from [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) and uses its [Cordis](https://github.com/cordiverse/cordis) plugin architecture. The workbench provides web and desktop apps, the `dsh` command-line interface (CLI), and a [Python SDK](python/sdk/README.md). The International Tax Mode preset connects the workbench to the engine. The graphical wizard and demo cards require the client UI. Configuration and plugin interfaces may undergo breaking changes during beta. Back up your local configuration and conversations before upgrading.
 
 | Topic | Where to start |
 | --- | --- |
-| Web app, desktop app, and CLI | `apps/` · [Development guide](docs/development.zh.md) |
-| International Tax Mode and the local model hub | [How TaxEngine works](docs/taxengine.zh.md) · [Workbench extensions](packages/tax/README.zh.md) |
-| General-purpose plugins, skills, and MCP | `packages/` · [Plugin development guide](docs/user/develop/basic/index.zh.md) |
-| How the application is assembled | `packages/bundle/` · [System architecture](docs/architecture.zh.md) |
-| Builds and releases | `scripts/` · [Desktop packaging](apps/desktop/packaging/README.zh.md) |
+| Web app, desktop app, and CLI | `apps/` · [Development guide](docs/development.md) |
+| International Tax Mode and the local model hub | [How TaxEngine works](docs/taxengine.zh.md) · [Workbench extensions](packages/tax/README.md) |
+| General-purpose plugins, skills, and MCP | `packages/` · [Plugin development guide](docs/user/develop/basic/index.md) |
+| How the application is assembled | `packages/bundle/` · [System architecture](docs/architecture.md) |
+| Builds and releases | `scripts/` · [Desktop packaging](apps/desktop/packaging/README.md) |
 
-The general-purpose workbench supports workspace files and terminal access, plans and to-do lists, collaboration between subagents, web search, browser automation, and Office document workflows. Available tools depend on the preset, plugins, and permissions. International Tax Mode restricts general-purpose tools. Features such as web search in a standard conversation don’t automatically carry over. Read the [safety notes](SAFETY.zh.md) before running the workbench.
+The general-purpose workbench supports workspace files and terminal access, plans and to-do lists, collaboration between subagents, web search, browser automation, and Office document workflows. Available tools depend on the preset, plugins, and permissions. International Tax Mode restricts general-purpose tools. Features such as web search in a standard conversation don’t automatically carry over. Read the [safety notes](SAFETY.md) before running the workbench.
 
 <a id="contributing"></a>
 
@@ -181,8 +183,8 @@ The general-purpose workbench supports workspace files and terminal access, plan
 
 We welcome reproducible bug reports and suggestions through [GitHub Issues](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues). Include the client version, platform, preset, where the model runs (locally or remotely), a minimal example with sensitive data removed, and the expected and actual results. For issues with a tax rule, include the jurisdiction, year, and a link to the original official text.
 
-- Before contributing code or documentation, read the [contributing guide](CONTRIBUTING.zh.md) and [code of conduct](CODE_OF_CONDUCT.zh.md). If you use a coding agent, see [AGENTS.md](AGENTS.md).
-- Report security vulnerabilities privately through the [security reporting process](SECURITY.zh.md). Keep sensitive details out of public issues.
+- Before contributing code or documentation, read the [contributing guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md). If you use a coding agent, see [AGENTS.md](AGENTS.md).
+- Report security vulnerabilities privately through the [security reporting process](SECURITY.md). Keep sensitive details out of public issues.
 
 <details>
 <summary>Upstream project and academic citation</summary>
@@ -205,7 +207,7 @@ This project builds on DeepSeek Harness, developed by [DeepSeek AI](https://deep
 
 ## License and permitted uses
 
-- **Client.** The [LoLR TaxLexis Harness Software License Agreement (Free Edition)](EULA.md) applies. See [LICENSE.md](LICENSE.md) for an overview. You may use the client free of charge for personal study, academic research, and teaching. Organizations may also evaluate it internally free of charge for up to 90 days. Commercial use requires a [written commercial license agreement](COMMERCIAL_LICENSE.md) signed in advance.
+- **Client.** The [LoLR TaxLexis (Harness) Software License Agreement (Free Edition)](EULA.md) applies. See [LICENSE.md](LICENSE.md) for an overview. You may use the client free of charge for personal study, academic research, and teaching. Organizations may also evaluate it internally free of charge for up to 90 days. Commercial use requires a [written commercial license agreement](COMMERCIAL_LICENSE.md) signed in advance.
 - **Domain-specific engine.** LoLR TaxEngine is distributed as a closed-source deployment package. Its use and distribution are subject to the license included in the package. The client source code excludes the engine’s core source code, proprietary skills, and original knowledge base materials.
 - **Model weights.** LoLR TaxLexis is separately licensed under the LoLR Model License Agreement ([Chinese](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)). For the license and provenance of the Qwen4-35B-A3B base model, see the [Apache License 2.0](LICENSE-APACHE-2.0.txt) and [NOTICE](NOTICE).
 - **Upstream and third-party components.** Portions derived from DeepSeek Harness retain the MIT License. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the original copyright and license notices and details of third-party dependencies.

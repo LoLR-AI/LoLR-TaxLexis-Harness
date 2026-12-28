@@ -46,6 +46,7 @@ import type { ModelLabelOwner, ModelMenuControls, ModelMenuPaneRef, ModelSelectI
 import css from './ModelSelect.module.css'
 import { TextSearchIndex } from '@deepseek-ai/dsh-util-text-search'
 import { orderModelProviders } from './provider-order.ts'
+import { modelDisplayName, providerDisplayName } from './demo.ts'
 
 /** Which pane the dropdown shows: the root menu, one drilled-in list, or a plugin-owned detail pane. */
 type Pane =
@@ -115,11 +116,14 @@ export function ModelSelect(
   const accountProviderName = t('provider.account')
   const groups = useMemo(() => orderModelProviders(state.groups).map(group => ({
     ...group,
+    // Display-only decoration: the localized demo suffix rides model names
+    // here so choices, search, titles and the trigger all show it; ids stay raw.
+    models: group.models.map(model => ({ ...model, name: modelDisplayName(group.id, model.name, t) })),
     provider: {
       id: group.id,
-      name: group.id === 'deepseek-account' ? accountProviderName : group.name,
+      name: providerDisplayName(group.id, group.id === 'deepseek-account' ? accountProviderName : group.name, t),
     },
-  })), [state.groups, accountProviderName])
+  })), [state.groups, accountProviderName, t])
   const choices = useMemo(() => groups.flatMap(group =>
     group.models.map(model => ({
       group,

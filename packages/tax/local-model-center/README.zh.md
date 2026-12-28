@@ -1,5 +1,5 @@
 ---
-description: "LoLR TaxLexis Harness 的本地 AI 模型管理：实时模型市场、可断点续传的 GGUF 下载、llama-server 加载/卸载、引擎目录与硬件检测，以及设置页「本地推理服务」分区。"
+description: "LoLR TaxLexis（Harness） 的本地 AI 模型管理：实时模型市场、可断点续传的 GGUF 下载、llama-server 加载/卸载、引擎目录与硬件检测，以及设置页「本地推理服务」分区。"
 kind: "package-reference"
 ---
 
@@ -9,7 +9,7 @@ kind: "package-reference"
 
 ## 概述
 
-LoLR TaxLexis Harness 发行版的本地 AI 模型管理：浏览 HuggingFace 与 ModelScope 模型市场、以可断点续传的方式下载 GGUF 模型、导入本地文件、把模型加载/卸载进内置 llama.cpp 推理引擎，并查看硬件与引擎状态。已加载的模型会作为一个 OpenAI 兼容提供方发布到模型选择器，本地 GGUF 因此可以像远端模型一样服务会话。
+LoLR TaxLexis（Harness） 发行版的本地 AI 模型管理：浏览 HuggingFace 与 ModelScope 模型市场、以可断点续传的方式下载 GGUF 模型、导入本地文件、把模型加载/卸载进内置 llama.cpp 推理引擎，并查看硬件与引擎状态。已加载的模型会作为一个 OpenAI 兼容提供方发布到模型选择器，本地 GGUF 因此可以像远端模型一样服务会话。
 
 本包是双面包：Host 半（`src/index.ts`）注册十三个 `ctx.tools` 工具与 `/api/local-model-center/*` HTTP 路由；浏览器半（`src/client/`，经 `dsh.client` 清单发布）注册设置页「本地推理服务」分区，含三个页签——模型市场、我的模型、硬件与引擎。浏览器数据全部经 Host 路由流转，浏览器自身不发起跨域请求。
 

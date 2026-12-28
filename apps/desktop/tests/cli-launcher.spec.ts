@@ -25,7 +25,7 @@ function fixture() {
   const resources = join(application, ...platform === 'darwin' ? ['Contents', 'Resources'] : ['resources'])
   const cli = join(resources, 'runtime', 'cli')
   prepareDesktopCli(cli, platform)
-  const executablePath = { darwin: ['Contents', 'MacOS', 'LoLR TaxLexis Harness'], linux: ['lolr-taxlexis-harness'], win32: ['LoLR TaxLexis Harness.exe'] }[platform]
+  const executablePath = { darwin: ['Contents', 'MacOS', 'LoLR TaxLexis (Harness)'], linux: ['lolr-taxlexis-harness'], win32: ['LoLR TaxLexis (Harness).exe'] }[platform]
   const electron = join(application, ...executablePath)
   mkdirSync(dirname(electron), { recursive: true })
   if (platform === 'win32') copyFileSync(process.execPath, electron)

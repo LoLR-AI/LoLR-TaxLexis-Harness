@@ -18,7 +18,7 @@
   config:
     personaPrefix: >-
       You are a coding agent powered by the {{model}} model.
-    # LoLR TaxLexis Harness branding: restate the base layer's opt-out. A patch replaces
+    # LoLR TaxLexis (Harness) branding: restate the base layer's opt-out. A patch replaces
     # the row's whole config, so omitting this key falls back to the plugin
     # default (true) and injects the "powered by DeepSeek Harness" opener.
     includeHarnessIdentity: false
@@ -250,7 +250,7 @@
     # URL as optional runtime context. A complete agent-preset persona replaces
     # the sections, and a persona that suppresses optional runtime context
     # also drops the two value lines.
-    # LoLR TaxLexis Harness branding: disabled — its sections and runtime context name
+    # LoLR TaxLexis (Harness) branding: disabled — its sections and runtime context name
     # the "DeepSeek Harness" checkout and Web GUI, leaking the upstream brand
     # into identity answers.
     - id: harness-dev-context

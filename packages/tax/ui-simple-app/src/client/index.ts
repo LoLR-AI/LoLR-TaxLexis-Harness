@@ -58,8 +58,8 @@ export function apply(ctx: ClientContext): void {
   // Update document title to reflect the new brand.
   if (typeof document !== 'undefined') {
     const updateTitle = (): void => {
-      if (document.title !== 'LoLR TaxLexis Harness') {
-        document.title = 'LoLR TaxLexis Harness'
+      if (document.title !== 'LoLR TaxLexis (Harness)') {
+        document.title = 'LoLR TaxLexis (Harness)'
       }
     }
     updateTitle()

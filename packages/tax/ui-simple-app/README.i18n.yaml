@@ -3,17 +3,17 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/tax/ui-simple-app/README.md
 /:
-  en: 0303be6bd4603af6
-  zh: 1311c44da5179ec3
+  en: ef01c6e8e340b90a
+  zh: 34c735f4d369776a
 /deepseek-ai-dsh-client-ui-simple-app:
   en: 2a1b1af3f38914c6
   zh: 20f1a8c9484b0c01
 /deepseek-ai-dsh-client-ui-simple-app/summary:
-  en: b1a4ef8da7db1f9e
-  zh: 6e796e764b310ecf
+  en: 978f6ac3ab33c0b5
+  zh: 752ea9116c9e056b
 /deepseek-ai-dsh-client-ui-simple-app/what-it-does:
-  en: c0210940efb8510c
-  zh: 54a47001abda045c
+  en: f9884a7f360a2e4a
+  zh: 8ceb8f0e074cbdcc
 /deepseek-ai-dsh-client-ui-simple-app/companion-patch-overrides:
   en: c0fff7367d7eb5a0
   zh: 7a26acccca54524d

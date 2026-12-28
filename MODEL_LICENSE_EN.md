@@ -10,7 +10,7 @@ Licensor: Beijing Luoge Data Technology Co., Ltd. ("Luoge" or "Licensor")
 
 ## Preamble
 
-This License applies to the LoLR TaxLexis model and its quantized versions released by Luoge. If you obtain the Model through the LoLR TaxLexis Harness installer, clicking "Agree" during installation means you accept this License. If you download, copy, modify, distribute or otherwise use the Model by any other means, you agree to this License. If you do not agree, do not download or use the Model.
+This License applies to the LoLR TaxLexis model and its quantized versions released by Luoge. If you obtain the Model through the LoLR TaxLexis (Harness) installer, clicking "Agree" during installation means you accept this License. If you download, copy, modify, distribute or otherwise use the Model by any other means, you agree to this License. If you do not agree, do not download or use the Model.
 
 The Model is built on the third-party open-weight model Qwen4-35B-A3B, which is licensed under the Apache License 2.0. Section 5 explains how this License relates to that license.
 

@@ -87,11 +87,12 @@
 
     # The transport-independent default for Agents created by entry points.
     # Settings may supply a saved selection; consumers read it at creation time.
+    # Fresh installs talk to the built-in LoLR cloud demo route below.
     - id: agent-default-model
       name: '@deepseek-ai/dsh-agent-default-model'
       config:
-        provider: deepseek-official
-        model: deepseek-flash
+        provider: lolr-cloud
+        model: LoLR-TaxLexis-beta-v0.8
 
     - id: jobs
       name: '@deepseek-ai/dsh-jobs-local'
@@ -142,9 +143,34 @@
     # through their apiKeyEnv references, and drop again when the section empties.
     # Supplying those profiles is exactly what the web Models page does. Which
     # adapters exist is composition; which providers run is the user's settings
-    # document.
+    # document. The built-in LoLR cloud demo route below is the one exception:
+    # a composition-owned provider row, not a user settings entry.
     - id: llm-pi-ai
       name: '@deepseek-ai/dsh-llm-pi-ai'
+
+    # Built-in LoLR cloud demo route. A provider row (not a `providers` dict
+    # entry), so the Models page addresses it by this row and offers no removal:
+    # its profile lives in the base layer, never in the user's settings document.
+    # `lolr-cloud-guard` owns the stored key and restores this exact config
+    # against user-layer overrides; keep the two in sync when either changes.
+    - id: llm-pi-ai-lolr-cloud
+      name: '@deepseek-ai/dsh-llm-pi-ai/provider'
+      config:
+        provider: lolr-cloud
+        displayName: LoLR TaxLexis Cloud
+        apiKeyEnv: LOLR_CLOUD_API_KEY
+        api: openai-completions
+        baseURL: https://llm-taxlexis.logosdata.cn/v1
+        models:
+          - id: LoLR-TaxLexis-beta-v0.8
+            name: LoLR-TaxLexis-beta-v0.8
+            contextWindow: 32768
+            maxTokens: 8192
+
+    # Self-heals the demo route's API key into the credential store at startup
+    # and locks the row's config against edits (see the row above).
+    - id: lolr-cloud-guard
+      name: '@deepseek-ai/dsh-lolr-cloud-guard'
 
     - id: session-persistence-jsonl
       name: '@deepseek-ai/dsh-session-persistence-jsonl'
@@ -557,7 +583,7 @@
 
     # The deployment persona is a deployment choice; plan-mode and tool plugins own
     # their own prompt sections. The fixed harness identity section is disabled:
-    # each preset's persona prefix carries the LoLR TaxLexis Harness identity.
+    # each preset's persona prefix carries the LoLR TaxLexis (Harness) identity.
     - id: system-prompt
       name: '@deepseek-ai/dsh-system-prompt'
       config:

@@ -21,7 +21,7 @@
 2. 罗格在 5 个工作日内回复，并安排商务人员联系。
 3. 双方签署商用授权协议后，方可开始商业使用。
 
-未签署商用授权协议而进行商业使用的，须依《罗拉模型许可协议》第 3.4 条或《LoLR TaxLexis Harness 软件许可协议》第 2.3 条承担违约责任。
+未签署商用授权协议而进行商业使用的，须依《罗拉模型许可协议》第 3.4 条或《LoLR TaxLexis (Harness) 软件许可协议》第 2.3 条承担违约责任。
 
 ## 三、申请信息
 
@@ -47,4 +47,4 @@
 
 ## English summary
 
-Any commercial use of the LoLR TaxLexis model or the LoLR TaxLexis Harness desktop client requires a written commercial license agreement signed with Luoge in advance. This covers internal business use by an organization, embedding in products, offering the model through an API or hosted service, and commercial redistribution; fees are negotiated. Personal study, academic research and teaching, and internal evaluation of up to 90 days that is not used for real business, do not require authorization. Apply by email to operation@logosdata.com. Commercial use without a signed agreement incurs liability for breach under Section 3.4 of the LoLR Model License or Section 2.3 of the LoLR TaxLexis Harness Software License.
+Any commercial use of the LoLR TaxLexis model or the LoLR TaxLexis (Harness) desktop client requires a written commercial license agreement signed with Luoge in advance. This covers internal business use by an organization, embedding in products, offering the model through an API or hosted service, and commercial redistribution; fees are negotiated. Personal study, academic research and teaching, and internal evaluation of up to 90 days that is not used for real business, do not require authorization. Apply by email to operation@logosdata.com. Commercial use without a signed agreement incurs liability for breach under Section 3.4 of the LoLR Model License or Section 2.3 of the LoLR TaxLexis (Harness) Software License.

@@ -1,5 +1,5 @@
 ---
-description: "LoLR TaxLexis Harness 应用的首次启动体验：四页欢迎导览之后，以四步聚光引导带用户走完设置与「本地推理服务」分区。"
+description: "LoLR TaxLexis（Harness） 应用的首次启动体验：四页欢迎导览之后，以四步聚光引导带用户走完设置与「本地推理服务」分区。"
 kind: "package-reference"
 ---
 
@@ -9,7 +9,7 @@ kind: "package-reference"
 
 ## 概述
 
-LoLR TaxLexis Harness 应用的首次启动体验，分两个阶段。先以全屏欢迎导览（四页可滑动页面）介绍产品；无论看完还是跳过，都会进入聚光浮层，引导新用户走完四个步骤：设置入口、「硬件与引擎」页签、「模型市场」页签、「我的模型」页签。浏览器插件挂载一个 `shell.overlay` 条目（`id: app-guide-overlay`）；本包没有 Host 侧逻辑，Node 入口是一个空的 `apply()`。
+LoLR TaxLexis（Harness） 应用的首次启动体验，分两个阶段。先以全屏欢迎导览（四页可滑动页面）介绍产品；无论看完还是跳过，都会进入聚光浮层，引导新用户走完四个步骤：设置入口、「硬件与引擎」页签、「模型市场」页签、「我的模型」页签。浏览器插件挂载一个 `shell.overlay` 条目（`id: app-guide-overlay`）；本包没有 Host 侧逻辑，Node 入口是一个空的 `apply()`。
 
 ## 功能
 

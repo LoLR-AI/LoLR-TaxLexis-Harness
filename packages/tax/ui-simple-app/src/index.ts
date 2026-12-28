@@ -1,5 +1,5 @@
 /**
- * Host loader entry for the LoLR TaxLexis Harness brand plugin.
+ * Host loader entry for the LoLR TaxLexis (Harness) brand plugin.
  * The browser half owns all rendering; this gives the Loader a valid Host row.
  */
 

@@ -3,8 +3,8 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write SECURITY.md
 /security-policy:
-  en: fe10a478b9848e13
-  zh: 4ff6b0def94fb98f
+  en: 71f16419421eeefd
+  zh: 6befe4eb5489e001
 /security-policy/supported-versions:
   en: 85c867e7412b0b51
   zh: 6b1438e7a4a16bde

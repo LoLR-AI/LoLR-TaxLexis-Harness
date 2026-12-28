@@ -1,6 +1,6 @@
-LoLR TaxLexis Harness
-LoLR TaxLexis Harness
-Welcome to LoLR TaxLexis Harness
+LoLR TaxLexis (Harness)
+LoLR TaxLexis (Harness)
+Welcome to LoLR TaxLexis (Harness)
 Build potential. Explore intelligence.
 Sign in
 Add API Key

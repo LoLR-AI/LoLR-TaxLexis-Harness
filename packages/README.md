@@ -67,7 +67,7 @@ Every package lives in exactly one group; new packages join existing groups, and
 | [`guard/`](guard/README.md) | Loop-hygiene guards: advisory repeat-call reminders + the `tools/execute` deadline enforcer |
 | [`bundle/`](bundle/README.md) | Installable `dsh --profile` patch layers |
 | [`extensions/`](extensions/README.md) | Agent runtime self-modification: live plugin/service inspection and model-written mount/unmount |
-| [`tax/`](tax/README.md) | LoLR TaxLexis Harness fork-specific plugins shipped built-in: local model management and LoLR TaxLexis Harness branding |
+| [`tax/`](tax/README.md) | LoLR TaxLexis (Harness) fork-specific plugins shipped built-in: local model management and LoLR TaxLexis (Harness) branding |
 | [`mcp/`](mcp/README.md) | External Model Context Protocol servers exposed as native tools |
 | [`session/`](session/README.md) | Durable session data plane: persistence seam + backends, projection seam, log-backed titles, session reporting |
 | [`session-query/`](session-query/README.md) | Session retrieval family: logical corpus, bounded reads, lineage, semantic filtering, SQLite full-text search |

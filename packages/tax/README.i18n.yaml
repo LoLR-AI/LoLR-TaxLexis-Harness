@@ -3,17 +3,17 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write packages/tax/README.md
 /:
-  en: ed206a840f89e946
-  zh: 8ae545d9388ea40c
+  en: bf2ce84ff3e33b07
+  zh: d50d85270f534442
 /tax-lolr-taxlexis-harness-fork-specific-plugins:
-  en: 4bba2bfa543b6ad6
-  zh: 3341e19e9a10557b
+  en: f85af0914e3af8cc
+  zh: 10a06e63b0d6a2ae
 /tax-lolr-taxlexis-harness-fork-specific-plugins/overview:
-  en: de4ddd88e537e897
-  zh: 2afd9a99f12cbb96
+  en: a33a04e299c9e0f4
+  zh: 3228200fdfdb4746
 /tax-lolr-taxlexis-harness-fork-specific-plugins/packages:
-  en: c6470e94ac6d16c7
-  zh: 381ff86f1d18f40f
+  en: 9bd2dd741391f4b9
+  zh: 3c185d2e5e464a17
 /tax-lolr-taxlexis-harness-fork-specific-plugins/related-documentation:
   en: 563bdc327cdeb84b
   zh: d370b1310b5bab12

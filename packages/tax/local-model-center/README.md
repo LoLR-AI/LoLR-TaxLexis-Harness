@@ -1,5 +1,5 @@
 ---
-description: "Local AI model management for LoLR TaxLexis Harness: live model market, resumable GGUF downloads, llama-server load/unload, engine catalog and hardware detection, plus the Settings Local inference section."
+description: "Local AI model management for LoLR TaxLexis (Harness): live model market, resumable GGUF downloads, llama-server load/unload, engine catalog and hardware detection, plus the Settings Local inference section."
 kind: "package-reference"
 ---
 
@@ -9,7 +9,7 @@ English | [中文](README.zh.md)
 
 ## Summary
 
-Local AI model management for the LoLR TaxLexis Harness distribution: browse the HuggingFace and ModelScope model markets, download GGUF models with resumable transfers, import local files, load/unload models into the built-in llama.cpp inference engine, and inspect hardware and engine status. Loaded models are published to the model picker as one OpenAI-compatible provider, so a local GGUF can serve a conversation like any remote model.
+Local AI model management for the LoLR TaxLexis (Harness) distribution: browse the HuggingFace and ModelScope model markets, download GGUF models with resumable transfers, import local files, load/unload models into the built-in llama.cpp inference engine, and inspect hardware and engine status. Loaded models are published to the model picker as one OpenAI-compatible provider, so a local GGUF can serve a conversation like any remote model.
 
 The package is dual-face: the Host half (`src/index.ts`) registers thirteen `ctx.tools` tools and the `/api/local-model-center/*` HTTP routes; the browser half (`src/client/`, shipped through the `dsh.client` manifest) registers the Settings「Local inference」section with three tabs — Model market, My models, and Hardware and engine. All browser data flows through the Host routes, so the browser never makes cross-origin requests.
 

@@ -115,10 +115,10 @@ export function unpackedDesktopPaths(artifacts, target) {
     const windows = target !== 'linux-x64'
     // electron-builder names the arm64 Windows directory target after its architecture.
     const root = join(artifacts, windows ? (target === 'win-arm64' ? 'win-arm64-unpacked' : 'win-unpacked') : 'linux-unpacked')
-    return { executable: join(root, windows ? 'LoLR TaxLexis Harness.exe' : 'lolr-taxlexis-harness'), resources: join(root, 'resources') }
+    return { executable: join(root, windows ? 'LoLR TaxLexis (Harness).exe' : 'lolr-taxlexis-harness'), resources: join(root, 'resources') }
   }
-  const root = join(artifacts, target === 'mac-arm64' ? 'mac-arm64' : 'mac', 'LoLR TaxLexis Harness.app', 'Contents')
-  return { executable: join(root, 'MacOS', 'LoLR TaxLexis Harness'), resources: join(root, 'Resources') }
+  const root = join(artifacts, target === 'mac-arm64' ? 'mac-arm64' : 'mac', 'LoLR TaxLexis (Harness).app', 'Contents')
+  return { executable: join(root, 'MacOS', 'LoLR TaxLexis (Harness)'), resources: join(root, 'Resources') }
 }
 
 /**

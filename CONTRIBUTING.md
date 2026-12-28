@@ -2,7 +2,7 @@
 
 English | [中文](CONTRIBUTING.zh.md)
 
-Thank you for your interest in contributing to LoLR TaxLexis Harness! This project is an open-source fork of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), distributed under the [LoLR TaxLexis Harness Software License](EULA.md) (upstream DeepSeek Harness portions remain under MIT). Issues, documentation improvements, plugins, and code contributions are all welcome.
+Thank you for your interest in contributing to LoLR TaxLexis (Harness)! This project is an open-source fork of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), distributed under the [LoLR TaxLexis (Harness) Software License](EULA.md) (upstream DeepSeek Harness portions remain under MIT). Issues, documentation improvements, plugins, and code contributions are all welcome.
 
 ## Ways to contribute
 

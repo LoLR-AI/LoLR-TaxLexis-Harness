@@ -1,15 +1,15 @@
 ---
-description: "LoLR TaxLexis Harness fork-specific plugins shipped built-in: local model management, pre-boot wiring for the shipped international tax engine payload, the first-launch guide, and LoLR TaxLexis Harness branding."
+description: "LoLR TaxLexis (Harness) fork-specific plugins shipped built-in: local model management, pre-boot wiring for the shipped international tax engine payload, the first-launch guide, and LoLR TaxLexis (Harness) branding."
 kind: "package-group"
 ---
 
-# tax/ — LoLR TaxLexis Harness fork-specific plugins
+# tax/ — LoLR TaxLexis (Harness) fork-specific plugins
 
 English | [中文](README.zh.md)
 
 ## Overview
 
-This group collects plugins owned by the LoLR TaxLexis Harness fork rather than upstream deepseek-harness. The grouping principle is ownership, not capability — like `experimental/` groups by status, `tax/` groups by provenance: every package here is a fork addition that ships built-in with the tax-harness distribution through the `base` and `web-app` bundle rows. Keeping fork additions in one subtree minimizes the merge surface when syncing upstream.
+This group collects plugins owned by the LoLR TaxLexis (Harness) fork rather than upstream deepseek-harness. The grouping principle is ownership, not capability — like `experimental/` groups by status, `tax/` groups by provenance: every package here is a fork addition that ships built-in with the tax-harness distribution through the `base` and `web-app` bundle rows. Keeping fork additions in one subtree minimizes the merge surface when syncing upstream.
 
 Capabilities that are generic or intended for upstream contribution belong in their capability groups instead; this group only holds what upstream will not have. Package names are unchanged from their original locations, so bundle patches and dependency rows keep resolving by name. Client dependency policy still covers these packages through their `dsh.client` manifests even outside `packages/client/`.
 
@@ -20,7 +20,7 @@ Capabilities that are generic or intended for upstream contribution belong in th
 | [`intl-tax-engine-host`](intl-tax-engine-host/README.md) | Pre-boot wiring for the shipped LoLR international tax engine payload: resolves the staged resource directory, appends the engine's Cordis rows to a profile's patch list, and runs its restricted-worker readiness probe | library only; registers nothing and mounts through no bundle row |
 | [`local-model-center`](local-model-center/README.md) | Local AI model management: live HuggingFace/ModelScope market, resumable GGUF downloads, import/load/unload on the built-in llama.cpp engine, hardware detection and engine catalog, plus the Settings Local inference section | registers into `ctx.tools` |
 | [`ui-app-guide`](ui-app-guide/README.md) | First-launch experience: a four-page welcome tour followed by a four-step spotlight guide through Settings and the Local inference section | registers into `ctx.slots` (`shell.overlay`) |
-| [`ui-simple-app`](ui-simple-app/README.md) | LoLR TaxLexis Harness brand occupants for the sidebar brand, hero brand mark, hero frame and document title; companion patch rows disable the official brand, account and feedback surfaces | registers into `ctx.slots` |
+| [`ui-simple-app`](ui-simple-app/README.md) | LoLR TaxLexis (Harness) brand occupants for the sidebar brand, hero brand mark, hero frame and document title; companion patch rows disable the official brand, account and feedback surfaces | registers into `ctx.slots` |
 
 ## Related documentation
 

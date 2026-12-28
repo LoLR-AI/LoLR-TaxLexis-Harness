@@ -3092,6 +3092,9 @@ importers:
       '@deepseek-ai/dsh-local-model-center':
         specifier: workspace:*
         version: link:../../tax/local-model-center
+      '@deepseek-ai/dsh-lolr-cloud-guard':
+        specifier: workspace:*
+        version: link:../../tax/lolr-cloud-guard
       '@deepseek-ai/dsh-mcp-resources':
         specifier: workspace:*
         version: link:../../mcp/mcp-resources
@@ -23152,6 +23155,12 @@ importers:
       react:
         specifier: ^18.2.0
         version: 18.3.1
+
+  packages/tax/lolr-cloud-guard:
+    devDependencies:
+      '@deepseek-ai/cordis':
+        specifier: workspace:~
+        version: link:../../../vendor/cordis
 
   packages/tax/ui-app-guide:
     devDependencies:

@@ -1,6 +1,6 @@
 [
   {
-    "label": "About LoLR TaxLexis Harness",
+    "label": "About LoLR TaxLexis (Harness)",
     "role": "about"
   },
   {
@@ -29,7 +29,7 @@
   },
   {
     "role": "hide",
-    "label": "Hide LoLR TaxLexis Harness"
+    "label": "Hide LoLR TaxLexis (Harness)"
   },
   {
     "role": "hideOthers",
@@ -44,6 +44,6 @@
   },
   {
     "role": "quit",
-    "label": "Quit LoLR TaxLexis Harness"
+    "label": "Quit LoLR TaxLexis (Harness)"
   }
 ]

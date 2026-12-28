@@ -1,5 +1,5 @@
-LoLR TaxLexis Harness
-LoLR TaxLexis Harness
+LoLR TaxLexis (Harness)
+LoLR TaxLexis (Harness)
 Sign in timed out
 Sign in again
 Add API Key

@@ -2,7 +2,7 @@
 
 English | [中文](SECURITY.zh.md)
 
-LoLR TaxLexis Harness is an agent workbench: it can run shell commands, operate browsers and desktop applications, and download models and plugins. Read the [safety notice](SAFETY.md) before running it, and keep approval prompts enabled for sensitive operations.
+LoLR TaxLexis (Harness) is an agent workbench: it can run shell commands, operate browsers and desktop applications, and download models and plugins. Read the [safety notice](SAFETY.md) before running it, and keep approval prompts enabled for sensitive operations.
 
 ## Supported versions
 

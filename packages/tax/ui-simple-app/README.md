@@ -1,5 +1,5 @@
 ---
-description: "LoLR TaxLexis Harness brand occupants: sidebar mark and wordmark, hero brand mark, an empty home hero frame, and the LoLR TaxLexis Harness document title; companion patch rows disable the official brand, account, and feedback surfaces."
+description: "LoLR TaxLexis (Harness) brand occupants: sidebar mark and wordmark, hero brand mark, an empty home hero frame, and the LoLR TaxLexis (Harness) document title; companion patch rows disable the official brand, account, and feedback surfaces."
 kind: "package-reference"
 ---
 
@@ -9,14 +9,14 @@ English | [中文](README.zh.md)
 
 ## Summary
 
-Simple app brand for the LoLR TaxLexis Harness distribution: replaces the official DeepSeek sidebar brand and home hero decoration with custom branding, and keeps the browser document title on "LoLR TaxLexis Harness". The package is browser-only; its Node entry exists to satisfy the build system and does no Host-side work.
+Simple app brand for the LoLR TaxLexis (Harness) distribution: replaces the official DeepSeek sidebar brand and home hero decoration with custom branding, and keeps the browser document title on "LoLR TaxLexis (Harness)". The package is browser-only; its Node entry exists to satisfy the build system and does no Host-side work.
 
 ## What it does
 
-- **Replaces sidebar brand**: injects into the `sidebar.brand.mark` and `sidebar.brand.name` slots with a custom butterfly mark (inline SVG: white butterfly on a teal rounded tile) and the "LoLR TaxLexis Harness" wordmark.
+- **Replaces sidebar brand**: injects into the `sidebar.brand.mark` and `sidebar.brand.name` slots with a custom butterfly mark (inline SVG: white butterfly on a teal rounded tile) and the "LoLR TaxLexis (Harness)" wordmark.
 - **Replaces the hero brand mark**: occupies `conversation.hero.brand.mark` with the same butterfly mark on the conversation home.
 - **Removes whale animation**: replaces the `conversation.hero.frame` pixel whale decoration with a layout-neutral `display: contents` wrapper, so the official canvas layer never mounts.
-- **Updates document title**: sets the browser window title to "LoLR TaxLexis Harness" and keeps it there through a `MutationObserver` on the `<title>` element, reverting any later write by other plugins.
+- **Updates document title**: sets the browser window title to "LoLR TaxLexis (Harness)" and keeps it there through a `MutationObserver` on the `<title>` element, reverting any later write by other plugins.
 - **Owns its copy**: the wordmark resolves through the `simple-app` locale namespace (eight languages), so the brand name stays translatable.
 
 ## Companion patch overrides

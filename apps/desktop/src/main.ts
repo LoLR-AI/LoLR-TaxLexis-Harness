@@ -74,10 +74,10 @@ import { DesktopQuitConfirmation } from './quit-confirmation.ts'
 import { DesktopTray } from './tray.ts'
 import { DesktopBackgroundNotice } from './background-notice.ts'
 
-// LoLR TaxLexis Harness fork: a unique app.name separates this application's userData
+// LoLR TaxLexis (Harness) fork: a unique app.name separates this application's userData
 // directory and Electron single-instance lock from the upstream DeepSeek build.
 // Must run before the first app.getPath('userData') call below.
-app.setName('LoLR TaxLexis Harness')
+app.setName('LoLR TaxLexis (Harness)')
 
 // Under Prism emulation (the x64 build running on ARM64 Windows) the GPU process
 // sandbox fails to initialize; Chromium hits its GPU crash limit and aborts startup
@@ -820,7 +820,7 @@ async function main(): Promise<void> {
   let cachedBundledDshVersion: string | undefined
   const readBundledDshVersion = (): string =>
     cachedBundledDshVersion ??= app.isPackaged ? readDesktopRuntime(resources.dsh).release.version : app.getVersion()
-  // LoLR TaxLexis Harness ships without an update service on every platform.
+  // LoLR TaxLexis (Harness) ships without an update service on every platform.
   // The whole update feature stays off unconditionally: no menu entry, no manual
   // prompt, no feed polling, and no mandatory-policy requests, even if a future
   // build accidentally embeds app-update.yml.
@@ -1330,7 +1330,7 @@ async function main(): Promise<void> {
   const applicationIconPath = development ? join(app.getAppPath(), 'resources', 'icon-windows.png')
     : join(process.resourcesPath, 'icon.png')
   app.setAboutPanelOptions({
-    applicationName: 'LoLR TaxLexis Harness',
+    applicationName: 'LoLR TaxLexis (Harness)',
     applicationVersion: app.getVersion(),
     // The release has no separate build number; omit Electron's bundle version.
     version: '',

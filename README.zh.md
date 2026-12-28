@@ -1,10 +1,12 @@
-# LoLR TaxLexis Harness
+# LoLR TaxLexis（Harness）
 
-[English](README.md) · **简体中文**　｜　**Beta v0.8**　｜　[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
+[English](README.md) | 中文
+
+**Beta v0.8**　｜　[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
 
 **面向跨境家庭、财税专业人士、师生和研究人员的国际税 AI 工作台。**
 
-在两地工作生活，怎样判断自己的税收居民身份？收到银行发来的共同申报准则（CRS）自我证明表，哪几栏还要核实？LoLR TaxLexis Harness 把这些问题整理成一份可追问、可更正的核对单，列出**判断依据、待核实事项和下一步建议**。
+在两地工作生活，怎样判断自己的税收居民身份？收到银行发来的共同申报准则（CRS）自我证明表，哪几栏还要核实？LoLR TaxLexis（Harness） 把这些问题整理成一份可追问、可更正的核对单，列出**判断依据、待核实事项和下一步建议**。
 
 工作台基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建。进入「国际税模式」后，LoLR TaxEngine 负责核对事实、规则和计算。遇到需要理解语境或比较方案的问题，经你允许，可以调用 LoLR TaxLexis 或你选用的其他兼容模型。
 
@@ -55,7 +57,7 @@
 
 | 组件 | 分工 | 交付方式 |
 | --- | --- | --- |
-| **LoLR TaxLexis Harness** | 提供会话、工作区、表单、结果卡片、模型选择与本地推理管理 | 本仓库提供客户端源码，使用范围见[软件许可](#license) |
+| **LoLR TaxLexis（Harness）** | 提供会话、工作区、表单、结果卡片、模型选择与本地推理管理 | 本仓库提供客户端源码，使用范围见[软件许可](#license) |
 | **LoLR TaxEngine** | 识别任务、组织事实，调用场景技能与知识库，执行规则判断和计算，核对交付结果 | 闭源部署包。专有的核心引擎模型 |
 | **LoLR TaxLexis** | 国际税领域大语言模型，负责复杂语义理解、方案分析和自然语言解释 | 模型权重单独获取、单独授权，也可以选用其他兼容模型 |
 
@@ -142,9 +144,9 @@ pnpm dsh web
 在仓库根目录按需执行以下命令。
 
 ```sh
-pnpm run dev:web         # Web 开发，支持热更新
-pnpm run dev:desktop     # 桌面开发
-pnpm run start:desktop   # 运行已构建的桌面端
+pnpm run dev:web         # Run the web app with hot reload
+pnpm run dev:desktop     # Run the desktop app in development mode
+pnpm run start:desktop   # Run the built desktop app
 ```
 
 本机开发可按目标平台选择对应的未签名构建命令。macOS 需要 Xcode 命令行工具，Windows 构建需要 Windows x64 环境。
@@ -205,7 +207,7 @@ pnpm run package:desktop:win:x64:unsigned
 
 ## 许可与使用边界
 
-- **客户端**　适用 [LoLR TaxLexis Harness 软件许可协议（免费版）](EULA.md)，概览见 [LICENSE.md](LICENSE.md)。个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用。商业使用须事先签署[书面商用授权协议](COMMERCIAL_LICENSE.md)。
+- **客户端**　适用 [LoLR TaxLexis（Harness） 软件许可协议（免费版）](EULA.md)，概览见 [LICENSE.md](LICENSE.md)。个人学习、学术研究、教学及不超过 90 日的机构内部评估可免费使用。商业使用须事先签署[书面商用授权协议](COMMERCIAL_LICENSE.md)。
 - **领域引擎**　LoLR TaxEngine 以闭源部署包提供，使用与分发请遵守随包许可。客户端源码不包含引擎核心源码、专有 Skills 和知识库原件。
 - **模型权重**　LoLR TaxLexis 单独适用《罗拉模型许可协议》（[中文](MODEL_LICENSE.md) / [English](MODEL_LICENSE_EN.md)）。基座模型 Qwen4-35B-A3B 的许可与来源见 [Apache License 2.0](LICENSE-APACHE-2.0.txt) 和 [NOTICE](NOTICE)。
 - **上游与第三方**　源自 DeepSeek Harness 的部分保留 MIT 许可。原版权与许可声明及第三方依赖说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

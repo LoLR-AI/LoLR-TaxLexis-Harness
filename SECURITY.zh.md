@@ -2,7 +2,7 @@
 
 [English](SECURITY.md) | 中文
 
-LoLR TaxLexis Harness 是一个 agent 工作台：它可以执行 shell 命令、操作浏览器与桌面应用，并下载模型和插件。运行前请阅读[安全说明](SAFETY.zh.md)，并对敏感操作保持审批提示开启。
+LoLR TaxLexis（Harness） 是一个 agent 工作台：它可以执行 shell 命令、操作浏览器与桌面应用，并下载模型和插件。运行前请阅读[安全说明](SAFETY.zh.md)，并对敏感操作保持审批提示开启。
 
 ## 受支持的版本
 

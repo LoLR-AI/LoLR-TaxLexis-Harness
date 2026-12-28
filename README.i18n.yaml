@@ -3,59 +3,50 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write README.md
 /lolr-taxlexis-harness:
-  en: 7f77f79e8506b0a1
-  zh: 421cc69532ec5b41
-/lolr-taxlexis-harness/features:
-  en: 9eb55e137a031f4b
-  zh: 85c66c2a5a523e44
-/lolr-taxlexis-harness/features/international-tax-law-agent:
-  en: f11ca411c18f3274
-  zh: a9c15f5e8204865c
-/lolr-taxlexis-harness/features/local-model-center-fully-offline-inference:
-  en: 28a291d0ce8ebba3
-  zh: ba5196e5507e1c49
-/lolr-taxlexis-harness/features/general-agent-capabilities:
-  en: b5c952841d8f0d37
-  zh: 16b54e016c52231c
-/lolr-taxlexis-harness/features/office-document-workflows:
-  en: 609c6510d78d99b6
-  zh: 5f1a4f4aa97ded83
-/lolr-taxlexis-harness/features/one-product-four-form-factors:
-  en: 001ef685deac0107
-  zh: 7743c5d1207eea5d
-/lolr-taxlexis-harness/features/plugin-ecosystem-and-clean-experience:
-  en: d0c6a6ba91bed7e3
-  zh: 6ab27f085c37d215
-/lolr-taxlexis-harness/run:
-  en: dc880ba9e0b42b47
-  zh: 35a706aa6332f150
-/lolr-taxlexis-harness/run/run-from-source:
-  en: d08a906795964ad0
-  zh: 259329dce8b93e0a
-/lolr-taxlexis-harness/run/desktop-packaging:
-  en: f7cb28dac3eb7417
-  zh: 30861c3ead4fbcb9
-/lolr-taxlexis-harness/run/configure-a-model:
-  en: f6114ca78489a0b9
-  zh: 716a65cbd14aa69a
-/lolr-taxlexis-harness/run/environment-variables:
-  en: 543897d186fe740e
-  zh: 20622ac122150a57
-/lolr-taxlexis-harness/repository-layout:
-  en: f55d59c95654f64c
-  zh: 45d609a3499cf803
-/lolr-taxlexis-harness/relationship-with-upstream:
-  en: 513c01430439158b
-  zh: 8f0bc596ded3f489
-/lolr-taxlexis-harness/documentation:
-  en: a190cfd3e2df502e
-  zh: 4fcf99a7c333fa36
-/lolr-taxlexis-harness/community-and-contributing:
-  en: d3672897df4aeda0
-  zh: ff636d389f5d82cd
-/lolr-taxlexis-harness/citation:
-  en: a059ec823fbec403
-  zh: 181372be80ebdca0
-/lolr-taxlexis-harness/license:
-  en: 046ce3001624495b
-  zh: ec9b2ed9149565ca
+  en: a002464da678be4f
+  zh: 73167bfd5d8e4f98
+/lolr-taxlexis-harness/quick-start:
+  en: 88b6763ad01cb94c
+  zh: 5fa1f058d97f7ea6
+/lolr-taxlexis-harness/quick-start/try-it-with-a-letter-from-your-bank:
+  en: bf150352feb98c4a
+  zh: 2862a7f5a79d9653
+/lolr-taxlexis-harness/quick-start/other-questions-to-try:
+  en: 7ebcf6ed7fb0c94d
+  zh: 022cc61d05727f4d
+/lolr-taxlexis-harness/lolr-s-domain-specific-engine-architecture:
+  en: 16073b5c390b11b7
+  zh: b4b233ca1db2f1f1
+/lolr-taxlexis-harness/lolr-s-domain-specific-engine-architecture/how-the-three-components-work-together:
+  en: 4f2f5bbf784faa45
+  zh: 7c55d0033ae8d87a
+/lolr-taxlexis-harness/lolr-s-domain-specific-engine-architecture/from-question-to-result:
+  en: de932d1c0ebbceeb
+  zh: f9ffa45493ac293e
+/lolr-taxlexis-harness/lolr-s-domain-specific-engine-architecture/two-operating-modes:
+  en: 3e07cb85deb2fc74
+  zh: 6c7d5d637d2acd7e
+/lolr-taxlexis-harness/lolr-s-domain-specific-engine-architecture/beta-coverage-and-performance:
+  en: 1384530172872eb2
+  zh: 4a034f045527805d
+/lolr-taxlexis-harness/models-and-data:
+  en: a0f96724ddc75a0f
+  zh: 166db97756d74832
+/lolr-taxlexis-harness/models-and-data/choose-how-to-run-the-workbench:
+  en: 1e22fdfc20ea8687
+  zh: 5029e5fc854146b8
+/lolr-taxlexis-harness/models-and-data/control-where-your-data-goes:
+  en: 0fc8b802628a0f73
+  zh: 8f97a068017a8a07
+/lolr-taxlexis-harness/run-from-source:
+  en: 3c36b4333938d16c
+  zh: db96fa5caf855cbe
+/lolr-taxlexis-harness/architecture-and-developer-documentation:
+  en: 54b530619a97c838
+  zh: 73e898a72f9c7d31
+/lolr-taxlexis-harness/contributing:
+  en: e54212a22dd2214e
+  zh: 24d8eca7c656012b
+/lolr-taxlexis-harness/license-and-permitted-uses:
+  en: a432f16b4788a933
+  zh: b5938c54502a7e26

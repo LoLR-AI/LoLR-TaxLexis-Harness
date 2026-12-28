@@ -3,7 +3,7 @@
   "version": "0.3.0-rc.2",
   "description": "Open-source agent workbench for international tax law work: tax-law agent preset, fully local model center, and general agent capabilities on the DeepSeek Harness plugin architecture.",
   "license": "SEE LICENSE IN EULA.md",
-  "author": "LoLR TaxLexis Harness contributors",
+  "author": "LoLR TaxLexis (Harness) contributors",
   "homepage": "https://github.com/LoLR-AI/LoLR-TaxLexis-Harness",
   "repository": {
     "type": "git",
@@ -50,6 +50,7 @@
     "build:web": "pnpm --filter @deepseek-ai/dsh-web-frontend run build",
     "build:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run build",
     "upgrade:intl-tax": "pnpm --filter lolr-taxlexis-harness-desktop run upgrade:intl-tax",
+    "integrate:rc64": "pnpm --filter lolr-taxlexis-harness-desktop run integrate:rc64",
     "dev:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run dev",
     "start:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run start",
     "prepare:desktop": "pnpm --filter lolr-taxlexis-harness-desktop run prepare:package",
