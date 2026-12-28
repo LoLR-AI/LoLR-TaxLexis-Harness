@@ -1,6 +1,26 @@
 # LoLR TaxLexis Harness
 
-[English](README.md) · **简体中文**　｜　**Beta v0.8**　｜　[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
+**[English](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.md)　·　[简体中文](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/blob/main/README.zh.md)　·　[日本語](README.ja.md)**　·　Beta v0.8
+
+> **[↓ Download · 下载桌面版 · ダウンロード](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)**  
+> **Windows 或 Mac** · 根据电脑类型选一份安装包。跳过「Source code」，那是给开发者的源码。
+
+**收到银行来信，要确认自己的税收居民地？** 用模拟来信试一次，看看哪些资料还需要核实。只看示例无需下载模型，也不用填写 API 密钥。
+
+1. **打开示例。** 新建会话，选择「国际税模式」，点「CRS 辅助申报」，打开[模拟银行来信](#quick-start)。
+2. **查看待核实的栏目。** 想先体验，到这里就可以了。要提交核对单或继续追问，请先在当前会话里[选择可用模型](#models)。
+
+**已经有模型服务？** 在「设置 → 模型」里连接。想在本机运行模型，可以从 [Hugging Face](https://huggingface.co/LoLR-AI/LoLR-TaxLexis-beta-v0.8/tree/main) 或[魔搭社区](https://www.modelscope.cn/models/LoLRAI/LoLR-TaxLexis-beta-v0.8/files)选一份兼容的模型文件。
+
+**[遇到困难，来这里提问](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/issues)** · 浏览无需登录，发帖需要登录 GitHub。告诉我们你的电脑系统和卡在哪一步即可。请用虚构资料举例，别发税号、银行来信或密钥。
+
+桌面版内含未开源的 LoLR TaxLexis（Engine）。模型权重另有许可。[开发说明](#run-from-source) · [许可与使用边界](#license)
+
+---
+
+[English](README.md) | 中文
+
+[快速开始](#quick-start) · [领域能力引擎](#taxengine) · [从源码运行](#run-from-source) · [参与贡献](#contributing) · [许可](#license)
 
 **面向跨境家庭、财税专业人士、师生和研究人员的国际税 AI 工作台。**
 
@@ -14,7 +34,7 @@
 
 ## 快速开始
 
-从[版本发布页](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases)选择与你的操作系统匹配、已集成 TaxEngine 的桌面版。已有客户端可直接试用下方案例。开发者也可以[从源码运行](#run-from-source)。
+从[版本发布页](https://github.com/LoLR-AI/LoLR-TaxLexis-Harness/releases/latest)选择与你的操作系统匹配、已集成 TaxEngine 的桌面版。已有客户端可直接试用下方案例。开发者也可以[从源码运行](#run-from-source)。
 
 ### 用一封银行来函试一次
 
@@ -92,7 +112,7 @@
 
 **合成案例 · 更正一项事实**　在税收居民核对记录中，输入「内地居住改为 160 天」会更新原来的 155 天，新加坡受雇天数保持 210 天。若随后误填 430 天，引擎会提示更正无效，并保留 160 天。
 
-Beta v0.8 的两组[本机核对示例](docs/taxengine.zh.md#examples)记录了 16 轮操作，涵盖假设、事实更正、异常输入和结果重看。示例使用虚构资料，未调用外部大模型。
+Beta v0.8 的两组本机核对示例记录了 16 轮操作，涵盖假设、事实更正、异常输入和结果重看。示例使用虚构资料，未调用外部大模型。
 
 <a id="models"></a>
 
@@ -139,12 +159,12 @@ pnpm dsh web
 <details>
 <summary>开发、桌面打包和环境变量</summary>
 
-在仓库根目录按需执行以下命令。
+在仓库根目录按需执行。第一条用于支持热更新的 Web 开发，第二条用于桌面开发，第三条运行已构建的桌面端。
 
 ```sh
-pnpm run dev:web         # Web 开发，支持热更新
-pnpm run dev:desktop     # 桌面开发
-pnpm run start:desktop   # 运行已构建的桌面端
+pnpm run dev:web
+pnpm run dev:desktop
+pnpm run start:desktop
 ```
 
 本机开发可按目标平台选择对应的未签名构建命令。macOS 需要 Xcode 命令行工具，Windows 构建需要 Windows x64 环境。
@@ -168,7 +188,7 @@ pnpm run package:desktop:win:x64:unsigned
 | 想了解什么 | 从这里开始 |
 | --- | --- |
 | Web、桌面应用及 CLI | `apps/` · [开发指南](docs/development.zh.md) |
-| 国际税模式与本地模型中心 | [TaxEngine 工作说明](docs/taxengine.zh.md) · [工作台扩展](packages/tax/README.zh.md) |
+| 国际税模式与本地模型中心 | [TaxEngine 工作说明](#taxengine) · [工作台扩展](packages/tax/README.zh.md) |
 | 通用插件、技能与 MCP | `packages/` · [插件开发指南](docs/user/develop/basic/index.zh.md) |
 | 应用如何装配 | `packages/bundle/` · [系统架构](docs/architecture.zh.md) |
 | 构建与发布 | `scripts/` · [桌面端打包](apps/desktop/packaging/README.zh.md) |
