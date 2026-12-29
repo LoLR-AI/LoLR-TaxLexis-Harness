@@ -7,7 +7,7 @@
 
 **Has your bank asked where you’re a tax resident?** Try a sample letter to see which details you still need to check. You can view the example without a model download or an API key.
 
-<p align="center"><img src="./taxlexis-bank-letter.jpg" width="600" alt="Harness and its built-in Engine turn a sample bank letter into a tax checklist. The TaxLexis model helps with complex questions. The 56.7B design covers reasoning, knowledge and memory. Each GGUF contains model weights only."></p>
+<p align="center"><img src="./taxlexis-bank-letter.jpg" width="600" alt="From a sample bank letter to a checklist. Harness includes a closed-source Engine and uses the TaxLexis model as needed. GGUF files contain weights only. The 56.7B design covers reasoning, knowledge and memory. RSI updates are reviewed, tested and approved offline."></p>
 
 1. **Open the sample.** Start a chat, choose **International Tax Mode**, then open **CRS Filing Assistant** and select the [sample bank letter](#quick-start).
 2. **Review the fields.** Look for details that need checking. You can stop here. To submit the checklist or ask a follow-up question, first [select a model](#models) in the chat.

@@ -7,7 +7,7 @@
 
 **收到银行来信，要确认自己的税收居民地？** 用模拟来信试一次，看看哪些资料还需要核实。只看示例无需下载模型，也不用填写 API 密钥。
 
-<p align="center"><img src="./taxlexis-bank-letter.jpg" width="600" alt="用模拟银行来信生成税务核对单。桌面版 Harness 内置 Engine，复杂问题可由 TaxLexis 模型辅助分析。56.7B 是推理、知识和记忆三部分的整体设计规模。每份 GGUF 仅含模型权重。"></p>
+<p align="center"><img src="./taxlexis-architecture-zh.jpg" width="600" alt="从模拟银行来信到核对清单。Harness 内置闭源 Engine，按需调用 TaxLexis 模型。GGUF 仅含模型权重，56.7B 是推理、知识与记忆的整体设计规模。RSI 改进经离线复核、测试和审批后发布。"></p>
 
 1. **打开示例。** 新建会话，选择「国际税模式」，点「CRS 辅助申报」，打开[模拟银行来信](#quick-start)。
 2. **查看待核实的栏目。** 想先体验，到这里就可以了。要提交核对单或继续追问，请先在当前会话里[选择可用模型](#models)。
